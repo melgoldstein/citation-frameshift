@@ -1,0 +1,458 @@
+{
+ "PMC10134131.1": {
+  "class": "not clear",
+  "text: same number": [
+   14,
+   65
+  ],
+  "list: same number, number of the text, another": [
+   1,
+   0,
+   0
+  ]
+ },
+ "PMC11201268.1": {
+  "class": "same shift",
+  "text: same number": [
+   6,
+   6
+  ],
+  "list: same number, number of the text, another": [
+   6,
+   0,
+   0
+  ]
+ },
+ "PMC11301683.1": {
+  "class": "not clear",
+  "text: same number": [
+   23,
+   23
+  ],
+  "list: same number, number of the text, another": [
+   6,
+   2,
+   16
+  ]
+ },
+ "PMC11764635.1": {
+  "class": "same shift",
+  "text: same number": [
+   17,
+   18
+  ],
+  "list: same number, number of the text, another": [
+   11,
+   0,
+   0
+  ]
+ },
+ "PMC11897672.1": {
+  "class": "same shift",
+  "text: same number": [
+   33,
+   35
+  ],
+  "list: same number, number of the text, another": [
+   21,
+   0,
+   2
+  ]
+ },
+ "PMC11901633.1": {
+  "class": "same shift",
+  "text: same number": [
+   32,
+   34
+  ],
+  "list: same number, number of the text, another": [
+   18,
+   0,
+   0
+  ]
+ },
+ "PMC12108513.1": {
+  "class": "same shift",
+  "text: same number": [
+   32,
+   37
+  ],
+  "list: same number, number of the text, another": [
+   30,
+   0,
+   0
+  ]
+ },
+ "PMC12293732.1": {
+  "class": "same shift",
+  "text: same number": [
+   6,
+   6
+  ],
+  "list: same number, number of the text, another": [
+   6,
+   0,
+   0
+  ]
+ },
+ "PMC12308253.1": {
+  "class": "same shift",
+  "text: same number": [
+   29,
+   30
+  ],
+  "list: same number, number of the text, another": [
+   27,
+   0,
+   0
+  ]
+ },
+ "PMC12448335.1": {
+  "class": "same shift",
+  "text: same number": [
+   47,
+   55
+  ],
+  "list: same number, number of the text, another": [
+   13,
+   0,
+   5
+  ]
+ },
+ "PMC12451751.1": {
+  "class": "same shift",
+  "text: same number": [
+   43,
+   46
+  ],
+  "list: same number, number of the text, another": [
+   34,
+   0,
+   0
+  ]
+ },
+ "PMC12566188.1": {
+  "class": "same shift",
+  "text: same number": [
+   16,
+   16
+  ],
+  "list: same number, number of the text, another": [
+   12,
+   0,
+   0
+  ]
+ },
+ "PMC12653454.1": {
+  "class": "same shift",
+  "text: same number": [
+   79,
+   90
+  ],
+  "list: same number, number of the text, another": [
+   42,
+   0,
+   0
+  ]
+ },
+ "PMC13119257.1": {
+  "class": "same shift",
+  "text: same number": [
+   38,
+   47
+  ],
+  "list: same number, number of the text, another": [
+   31,
+   0,
+   0
+  ]
+ },
+ "PMC13207077.1": {
+  "class": "same shift",
+  "text: same number": [
+   13,
+   13
+  ],
+  "list: same number, number of the text, another": [
+   10,
+   0,
+   0
+  ]
+ },
+ "PMC13510202.1": {
+  "class": "same shift",
+  "text: same number": [
+   77,
+   77
+  ],
+  "list: same number, number of the text, another": [
+   72,
+   0,
+   0
+  ]
+ },
+ "PMC6029569.1": {
+  "class": "only in the XML",
+  "text: same number": [
+   51,
+   59
+  ],
+  "list: same number, number of the text, another": [
+   0,
+   42,
+   0
+  ]
+ },
+ "PMC6057441.1": {
+  "class": "only in the XML",
+  "text: same number": [
+   34,
+   40
+  ],
+  "list: same number, number of the text, another": [
+   0,
+   21,
+   0
+  ]
+ },
+ "PMC6413066.1": {
+  "class": "same shift",
+  "text: same number": [
+   6,
+   7
+  ],
+  "list: same number, number of the text, another": [
+   18,
+   0,
+   0
+  ]
+ },
+ "PMC6879282.1": {
+  "class": "same shift",
+  "text: same number": [
+   15,
+   15
+  ],
+  "list: same number, number of the text, another": [
+   10,
+   0,
+   1
+  ]
+ },
+ "PMC7037722.1": {
+  "class": "same shift",
+  "text: same number": [
+   11,
+   11
+  ],
+  "list: same number, number of the text, another": [
+   10,
+   0,
+   0
+  ]
+ },
+ "PMC7337292.1": {
+  "class": "same shift",
+  "text: same number": [
+   25,
+   25
+  ],
+  "list: same number, number of the text, another": [
+   18,
+   2,
+   0
+  ]
+ },
+ "PMC7584968.1": {
+  "class": "same shift",
+  "text: same number": [
+   10,
+   11
+  ],
+  "list: same number, number of the text, another": [
+   11,
+   0,
+   0
+  ]
+ },
+ "PMC7870451.1": {
+  "class": "same shift",
+  "text: same number": [
+   6,
+   8
+  ],
+  "list: same number, number of the text, another": [
+   5,
+   0,
+   2
+  ]
+ },
+ "PMC8198580.1": {
+  "class": "same shift",
+  "text: same number": [
+   35,
+   35
+  ],
+  "list: same number, number of the text, another": [
+   30,
+   0,
+   0
+  ]
+ },
+ "PMC8227029.1": {
+  "class": "same shift",
+  "text: same number": [
+   53,
+   64
+  ],
+  "list: same number, number of the text, another": [
+   49,
+   0,
+   1
+  ]
+ },
+ "PMC8432684.1": {
+  "class": "same shift",
+  "text: same number": [
+   42,
+   161
+  ],
+  "list: same number, number of the text, another": [
+   146,
+   0,
+   0
+  ]
+ },
+ "PMC8470406.1": {
+  "class": "same shift",
+  "text: same number": [
+   8,
+   9
+  ],
+  "list: same number, number of the text, another": [
+   8,
+   0,
+   0
+  ]
+ },
+ "PMC8835959.1": {
+  "class": "same shift",
+  "text: same number": [
+   9,
+   11
+  ],
+  "list: same number, number of the text, another": [
+   11,
+   0,
+   0
+  ]
+ },
+ "PMC8835995.1": {
+  "class": "same shift",
+  "text: same number": [
+   45,
+   50
+  ],
+  "list: same number, number of the text, another": [
+   39,
+   0,
+   0
+  ]
+ },
+ "PMC8946942.1": {
+  "class": "same shift",
+  "text: same number": [
+   139,
+   151
+  ],
+  "list: same number, number of the text, another": [
+   150,
+   0,
+   0
+  ]
+ },
+ "PMC9137888.1": {
+  "class": "same shift",
+  "text: same number": [
+   20,
+   20
+  ],
+  "list: same number, number of the text, another": [
+   13,
+   0,
+   0
+  ]
+ },
+ "PMC9138741.1": {
+  "class": "same shift",
+  "text: same number": [
+   9,
+   13
+  ],
+  "list: same number, number of the text, another": [
+   9,
+   0,
+   0
+  ]
+ },
+ "PMC9225363.1": {
+  "class": "same shift",
+  "text: same number": [
+   41,
+   42
+  ],
+  "list: same number, number of the text, another": [
+   41,
+   0,
+   0
+  ]
+ },
+ "PMC9227659.1": {
+  "class": "same shift",
+  "text: same number": [
+   15,
+   15
+  ],
+  "list: same number, number of the text, another": [
+   12,
+   0,
+   0
+  ]
+ },
+ "PMC9424018.1": {
+  "class": "same shift",
+  "text: same number": [
+   62,
+   69
+  ],
+  "list: same number, number of the text, another": [
+   38,
+   0,
+   3
+  ]
+ },
+ "PMC9781272.1": {
+  "class": "same shift",
+  "text: same number": [
+   71,
+   72
+  ],
+  "list: same number, number of the text, another": [
+   183,
+   0,
+   1
+  ]
+ },
+ "PMC9815568.1": {
+  "class": "same shift",
+  "text: same number": [
+   29,
+   34
+  ],
+  "list: same number, number of the text, another": [
+   24,
+   0,
+   0
+  ]
+ }
+}

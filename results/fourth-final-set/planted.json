@@ -1,0 +1,105 @@
+{
+ "papers": 600,
+ "methods": {
+  "sum over all walks": {
+   "no false alarm": {
+    "limit": 7.722,
+    "found when an entry is lost": 0.6866666666666666,
+    "found when an entry is added": 0.6683333333333333
+   },
+   "1% false alarms": {
+    "limit": -0.382,
+    "found when an entry is lost": 0.845,
+    "found when an entry is added": 0.815
+   }
+  },
+  "only the best walk": {
+   "no false alarm": {
+    "limit": 4.402,
+    "found when an entry is lost": 0.71,
+    "found when an entry is added": 0.68
+   },
+   "1% false alarms": {
+    "limit": 0.0,
+    "found when an entry is lost": 0.78,
+    "found when an entry is added": 0.7533333333333333
+   }
+  },
+  "author names": {
+   "no false alarm": {
+    "limit": 20,
+    "found when an entry is lost": 0.015,
+    "found when an entry is added": 0.013333333333333334
+   },
+   "1% false alarms": {
+    "limit": 8,
+    "found when an entry is lost": 0.06166666666666667,
+    "found when an entry is added": 0.06833333333333333
+   }
+  },
+  "each citation alone": {
+   "no false alarm": {
+    "limit": 0.389,
+    "found when an entry is lost": 0.015,
+    "found when an entry is added": 0.011666666666666667
+   },
+   "1% false alarms": {
+    "limit": 0.286,
+    "found when an entry is lost": 0.09,
+    "found when an entry is added": 0.12833333333333333
+   }
+  },
+  "one loop over offsets": {
+   "no false alarm": {
+    "limit": 1.5,
+    "found when an entry is lost": 0.7066666666666667,
+    "found when an entry is added": 0.7316666666666667
+   },
+   "1% false alarms": {
+    "limit": 0.964,
+    "found when an entry is lost": 0.7666666666666667,
+    "found when an entry is added": 0.81
+   }
+  },
+  "list only": {
+   "no false alarm": {
+    "limit": 4.51,
+    "found when an entry is lost": 0.0,
+    "found when an entry is added": 0.0016666666666666668
+   },
+   "1% false alarms": {
+    "limit": 2.0,
+    "found when an entry is lost": 0.006666666666666667,
+    "found when an entry is added": 0.013333333333333334
+   }
+  }
+ },
+ "program as it is": {
+  "limit": 3.0,
+  "false alarms": 0,
+  "found when an entry is lost": 0.7283333333333334,
+  "found when an entry is added": 0.7116666666666667
+ },
+ "program as it is, by cited numbers after the place": {
+  "0 to 4": [
+   0,
+   10
+  ],
+  "5 to 9": [
+   14,
+   76
+  ],
+  "10 to 19": [
+   257,
+   432
+  ],
+  "20 to 39": [
+   410,
+   484
+  ],
+  "40 to 9999": [
+   183,
+   198
+  ]
+ }
+}
