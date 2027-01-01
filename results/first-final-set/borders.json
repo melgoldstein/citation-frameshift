@@ -1,0 +1,32 @@
+{
+ "papers with a found slip": 888,
+ "begin of the slip, distance in numbers": {
+  "half of them at most": 1.0,
+  "nine of ten at most": 5.0,
+  "too early": 286,
+  "exact": 313,
+  "too late": 289
+ },
+ "right numbers by the probability that the program gives": {
+  "from 0.0": [
+   99,
+   256
+  ],
+  "from 0.5": [
+   1648,
+   2771
+  ],
+  "from 0.7": [
+   3429,
+   4219
+  ],
+  "from 0.9": [
+   7083,
+   7356
+  ],
+  "from 0.99": [
+   40447,
+   40489
+  ]
+ }
+}

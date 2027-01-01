@@ -1,0 +1,62 @@
+{
+ "papers": 600,
+ "methods": {
+  "sum over all walks": {
+   "limit": 0.864,
+   "found when an entry is lost": 0.8116666666666666,
+   "found when an entry is added": 0.7466666666666667
+  },
+  "only the best walk": {
+   "limit": 0.0,
+   "found when an entry is lost": 0.79,
+   "found when an entry is added": 0.7116666666666667
+  },
+  "author names": {
+   "limit": 12,
+   "found when an entry is lost": 0.008333333333333333,
+   "found when an entry is added": 0.008333333333333333
+  },
+  "each citation alone": {
+   "limit": 0.386,
+   "found when an entry is lost": 0.006666666666666667,
+   "found when an entry is added": 0.013333333333333334
+  },
+  "one loop over offsets": {
+   "limit": 75.862,
+   "found when an entry is lost": 0.5033333333333333,
+   "found when an entry is added": 0.57
+  },
+  "list only": {
+   "limit": 6.6,
+   "found when an entry is lost": 0.0,
+   "found when an entry is added": 0.0
+  }
+ },
+ "program at its own limit 3.0": {
+  "false alarms": 0,
+  "found when an entry is lost": 0.78,
+  "found when an entry is added": 0.7
+ },
+ "by cited numbers after the place": {
+  "0 to 4": [
+   0,
+   12
+  ],
+  "5 to 9": [
+   18,
+   106
+  ],
+  "10 to 19": [
+   258,
+   398
+  ],
+  "20 to 39": [
+   388,
+   454
+  ],
+  "40 to 9999": [
+   224,
+   230
+  ]
+ }
+}
