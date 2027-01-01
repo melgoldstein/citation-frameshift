@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citation frameshift</title>
+<style>
+:root{--page:#f9f9f9;--card:#fff;--ink:#191919;--soft:#666;--line:#c2c2c2;--hair:#e7e7e7;--bad:#dc3c3d;--good:#257de0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--page:#0b0b0b;--card:#191919;--ink:#efefef;--soft:#9c9c9c;--line:#474747;--hair:#303030;--bad:#eb6263;--good:#338ced;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:30px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+h2{font-size:19px;margin:34px 0 4px}
+p{margin:4px 0 12px;max-width:76ch}
+.soft{color:var(--soft)}
+.card{background:var(--card);border:1px solid var(--hair);border-radius:10px;padding:18px}
+#title{font-size:18px;font-weight:600;margin:0}
+#finding{margin:6px 0 0}
+#finding b{color:var(--bad)}
+.bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:12px 0 2px}
+button.main{font-family:inherit;font-size:15px;font-weight:600;line-height:1;padding:11px 16px;border-radius:8px;border:0;background:var(--ink);color:var(--card);cursor:pointer}
+button:focus-visible{outline:3px solid var(--good);outline-offset:2px}
+.key{display:flex;gap:16px;flex-wrap:wrap;color:var(--soft);font-size:14px}
+.key i{display:inline-block;width:18px;height:12px;vertical-align:-1px;margin-right:6px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+text{fill:var(--soft);font:12px system-ui,"Segoe UI",sans-serif}
+.rung{stroke:var(--line);stroke-width:2;stroke-linecap:round}
+.rung.off{stroke:var(--bad)}
+.rung.fixed{stroke:var(--good)}
+.rung.unsure{stroke-dasharray:1 5}
+.dot{fill:var(--soft)}.dot.off{fill:var(--bad)}.dot.fixed{fill:var(--good)}.dot.none{fill:var(--card);stroke:var(--bad);stroke-width:2}
+.hit{fill:transparent}
+#tip{position:fixed;z-index:3;max-width:360px;background:var(--ink);color:var(--card);padding:9px 12px;border-radius:8px;font-size:13px;line-height:1.4;pointer-events:none;display:none}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:12px}
+.tile{font:inherit;color:inherit;text-align:left;background:var(--card);border:1px solid var(--hair);border-radius:10px;padding:10px 12px;cursor:pointer}
+.tile:hover,.tile[aria-pressed=true]{border-color:var(--ink)}
+.tile b{display:block;font-size:14px}.tile span{display:block;font-size:12.5px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45;margin-top:8px}
+th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;padding:6px 12px 6px 0}
+td{vertical-align:top;border-top:1px solid var(--hair);padding:10px 14px 10px 0;width:33%;min-width:210px}
+mark{background:none;color:inherit;font-weight:700}
+.printed::before{content:"\2715  wrong: ";color:var(--bad);font-weight:600}
+.meant::before{content:"\2713  meant: ";color:var(--good);font-weight:600}
+a{color:var(--good)}
+</style>
+<main>
+<h1>Citation frameshift</h1>
+<p id="lead"></p>
+<section class="card">
+<p id="title"></p>
+<p class="soft" id="source" style="margin:2px 0 0;font-size:14px"></p>
+<p id="finding"></p>
+<div class="bar"><button class="main" id="fix" type="button">Repair the numbers</button>
+<div class="key"><span><i style="border-left:3px solid var(--line)"></i>number fits its entry</span><span><i style="border-left:3px solid var(--bad);transform:skewX(-28deg)"></i>number points to the wrong entry</span><span id="keyunsure"><i style="border-left:3px dotted var(--soft)"></i>not sure</span><span id="keylost"><i style="border:2px solid var(--bad);border-radius:50%;width:11px;height:11px"></i>number without an entry</span></div></div>
+<svg id="big" role="img" aria-label="Ladder: numbers in the text above, entries of the reference list below"></svg>
+</section>
+<div id="proof"><h2>Read it yourself</h2>
+<p class="soft">The clearest sentences of the shifted part. Left the sentence, then the source under its printed number, then the source that is meant.</p>
+<div class="wrap"><table><thead><tr><th>The paper says</th><th>Source under the printed number</th><th>Source that is meant</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div id="more"><h2 id="walltitle"></h2><p class="soft">Each small ladder is one published paper. Choose one.</p><div class="wall" id="wall"></div></div>
+</main>
+<div id="tip" role="status"></div>
+<script>
+const PAPERS = /*PAPERS*/[];
+const $ = id => document.getElementById(id), NS = "http://www.w3.org/2000/svg";
+const el = (name, attrs, parent) => { const e = document.createElementNS(NS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.append(e); return e };
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let current, repaired = false, frame = 0;
+
+// One ladder. Returns a function that moves the lower strand: 0 = as printed, 1 = repaired.
+function ladder(svg, p, width, height, big) {
+  svg.replaceChildren(); svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+  const side = big ? 16 : 3, top = big ? 46 : 4, low = height - (big ? 46 : 4), x = n => side + (n - 0.5) * (width - 2 * side) / p.size, r = Math.min(big ? 5 : 2, (width - 2 * side) / p.size / 2.6);
+  const cited = new Set(p.cited), unsure = new Set(p.unsure), moving = [];
+  if (big) { el("text", { x: side, y: 14 }, svg).textContent = "numbers in the text"; el("text", { x: side, y: height - 4 }, svg).textContent = "entries of the reference list"; }
+  const every = [5, 10, 20, 50, 100, 200].find(k => k * (width - 2 * side) / p.size >= 30) || 500;
+  p.means.forEach((s, i) => {
+    const n = i + 1, off = s !== 0, m = s === null ? null : n + s, strong = cited.has(n) ? 0.35 + 0.65 * Math.min(1, p.bits[i] / 6) : 0.12;
+    if (m !== null && m >= 1 && m <= p.size) {
+      const line = el("line", { x1: x(n), y1: top, x2: x(m), y2: low, class: "rung" + (off ? " off" : "") + (big && unsure.has(n) ? " unsure" : ""), opacity: off ? Math.max(.45, strong) : strong }, svg);
+      if (!big) { line.style.strokeWidth = 1.3; if (unsure.has(n)) line.setAttribute("opacity", .3); }
+      if (off) moving.push([line, x(m), x(n)]);
+    }
+    if (big) {
+      el("circle", { cx: x(n), cy: top, r, class: "dot" + (s === null ? " none" : off ? " off" : "") }, svg);
+      if (n % every === 0) el("text", { x: x(n), y: top - 12, "text-anchor": "middle" }, svg).textContent = n;
+      const dot = el("circle", { cx: x(n), cy: low, r, class: "dot" }, svg), hit = el("rect", { x: x(n) - (width - 2 * side) / p.size / 2, y: top - 10, width: (width - 2 * side) / p.size, height: low - top + 20, class: "hit" }, svg);
+      if (n % every === 0) el("text", { x: x(n), y: low + 22, "text-anchor": "middle" }, svg).textContent = n;
+      hit.addEventListener("pointermove", e => { const t = $("tip"); t.textContent = s === null ? `[${n}] has no entry in the list` : off ? `[${n}] in the text means entry ${m}, ${Math.abs(s)} ${Math.abs(s) === 1 ? "place" : "places"} ${s < 0 ? "before" : "after"} the printed number` : !cited.has(n) ? `[${n}] is not cited in the text` : p.verdict === "cannot tell" ? `[${n}]: cannot tell` : `[${n}] fits entry ${n}`; if (unsure.has(n)) t.textContent += " (not sure)"; t.style.display = "block"; t.style.left = Math.min(innerWidth - 380, e.clientX + 14) + "px"; t.style.top = e.clientY + 16 + "px" });
+      hit.addEventListener("pointerleave", () => $("tip").style.display = "none");
+    }
+  });
+  return t => { for (const [line, from, to] of moving) { line.setAttribute("x2", from + (to - from) * t); line.classList.toggle("fixed", t === 1) } };
+}
+let move = () => {};
+function slide(to) {
+  cancelAnimationFrame(frame); const from = 1 - to, start = performance.now(), long = still ? 1 : 1100;
+  const tick = now => { const t = Math.min(1, (now - start) / long), e = t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; move(from + (to - from) * e); if (t < 1) frame = requestAnimationFrame(tick) };
+  frame = requestAnimationFrame(tick); repaired = to === 1; $("fix").textContent = repaired ? "Show it as printed" : "Repair the numbers";
+}
+function draw() { move = ladder($("big"), current, Math.max(280, $("big").parentElement.clientWidth - 36), 250, true); repaired = false; $("fix").textContent = "Repair the numbers"; }
+let last = innerWidth;
+addEventListener("resize", () => { if (current && innerWidth !== last) { last = innerWidth; draw(); } });
+function show(p) {
+  current = p; $("title").textContent = p.title; const src = $("source"); src.replaceChildren();
+  if (p.citation) src.append(p.citation + " ");
+  if (p.link) { const a = document.createElement("a"); a.href = p.link; a.textContent = p.id; src.append(a); }
+  $("finding").textContent = [...p.finding, p.note].filter(Boolean).join(" ");
+  $("fix").hidden = !p.stretches.length; $("keylost").hidden = !p.means.includes(null); $("keyunsure").hidden = !p.unsure.length;
+  draw();
+  $("rows").replaceChildren(...p.sentences.map(s => { const tr = document.createElement("tr"), a = document.createElement("td"), b = document.createElement("td"), c = document.createElement("td"); const m = document.createElement("mark"); m.textContent = s.cited; a.append(s.before, m, s.behind); b.textContent = `${s.n}. ${s.printed}`; b.className = "printed"; c.textContent = `${s.entry}. ${s.meant}`; c.className = "meant"; tr.append(a, b, c); return tr }));
+  $("proof").hidden = !p.sentences.length;
+  document.querySelectorAll(".tile").forEach(t => t.setAttribute("aria-pressed", t.dataset.id === p.id));
+}
+$("fix").onclick = () => slide(repaired ? 0 : 1);
+const many = PAPERS.length > 1;
+$("lead").textContent = many ? `${PAPERS.length} published papers whose reference numbers slip in the version of PubMed Central. A red rung is a printed number that, according to the program, leads to the wrong source. AI readers who did not know which sources were printed confirmed each of these papers.` : "Each rung joins a number in the text with an entry of the list. The darker it is, the more the sentences say about it. A red rung is a number that, according to the program, leads to the wrong source.";
+$("more").hidden = !many; $("walltitle").textContent = `All ${PAPERS.length} papers`;
+if (many) for (const p of PAPERS) {
+  const b = document.createElement("button"); b.className = "tile"; b.type = "button"; b.dataset.id = p.id; const s = document.createElementNS(NS, "svg"); b.append(s); ladder(s, p, 240, 44, false);
+  const main = p.stretches.filter(q => q[2]).sort((a, c) => (c[1] - c[0]) - (a[1] - a[0]))[0], t = document.createElement("b"), u = document.createElement("span"); t.textContent = `${Math.abs(main[2])} ${Math.abs(main[2]) === 1 ? "place" : "places"} off, from [${main[0]}] to ${main[1] === p.size ? "the end" : `[${main[1]}]`}`; u.textContent = p.title; b.append(t, u);
+  b.onclick = () => { show(p); scrollTo({ top: 0, behavior: still ? "auto" : "smooth" }) }; $("wall").append(b);
+}
+if (PAPERS.length) show(PAPERS[0]);
+</script>
+</html>
