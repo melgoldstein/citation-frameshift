@@ -148,7 +148,7 @@ python experiment/blind.py make data results/again.jsonl results/again 10       
 [`experiment/`](experiment) also holds the planted slips, the PDF check and the reading test. [`results/`](results) holds every count, every answer of
 the readers and the recordings of the reading runs. In them folder names are replaced by `<folder>`, and long tool results are cut.
 
-Tested on Windows 11 with Python 3.12. Linux: not tested yet, the GitHub checks for it are prepared.
+Tested on Windows 11 with Python 3.12. GitHub runs the tests on Windows and Linux with Python 3.10 and 3.13, and all pass.
 
 ## Who made this
 
