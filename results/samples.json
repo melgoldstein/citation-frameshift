@@ -1,0 +1,7 @@
+{
+ "building-set": {"numbers of the sample": [0, 3386], "articles": 2052},
+ "first-final-set": {"numbers of the sample": [6000, 14999], "articles": 5336},
+ "second-final-set": {"numbers of the sample": [15000, 23999], "articles": 5342},
+ "third-final-set": {"numbers of the sample": [24000, 32999], "articles": 5358},
+ "fourth-final-set": {"numbers of the sample": [33000, 41999], "articles": 5309}
+}

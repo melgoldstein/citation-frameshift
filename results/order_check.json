@@ -1,0 +1,16 @@
+{
+ "slipped papers": {
+  "papers": 29,
+  "no answer": 4,
+  "something reported": 22,
+  "nothing reported": 3,
+  "median number of reported places": 6
+ },
+ "healthy papers": {
+  "papers": 600,
+  "something reported": 438,
+  "nothing reported": 81,
+  "no answer": 81,
+  "median number of reported places": 6
+ }
+}
