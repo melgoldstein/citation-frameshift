@@ -1,0 +1,39 @@
+{
+ "papers with a found slip": 890,
+ "begin of the slip, distance in numbers": {
+  "half of them at most": 1.0,
+  "nine of ten at most": 4.0,
+  "too early": 237,
+  "exact": 354,
+  "too late": 299
+ },
+ "right numbers by the probability that the program gives": {
+  "from 0.0": [
+   114,
+   245
+  ],
+  "from 0.5": [
+   1482,
+   2543
+  ],
+  "from 0.7": [
+   3021,
+   3782
+  ],
+  "from 0.9": [
+   6479,
+   6779
+  ],
+  "from 0.99": [
+   43217,
+   43251
+  ]
+ },
+ "after the repair, papers that both report": {
+  "papers": 854,
+  "numbers": 55164,
+  "wrong before": 29380,
+  "wrong after the program": 2150,
+  "wrong after the loop": 3058
+ }
+}
