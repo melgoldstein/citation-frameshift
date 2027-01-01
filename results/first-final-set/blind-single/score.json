@@ -1,0 +1,408 @@
+{
+ "PMC10050392.1": {
+  "kind": "healthy",
+  "other": 2,
+  "printed": 13,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC10527244.1": {
+  "kind": "healthy",
+  "other": 0,
+  "printed": 16,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC10814517.1": {
+  "kind": "healthy",
+  "other": 7,
+  "printed": 9,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC11167802.1": {
+  "kind": "healthy",
+  "other": 6,
+  "printed": 10,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC11844649.1": {
+  "kind": "healthy",
+  "other": 0,
+  "printed": 16,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC12063144.1": {
+  "kind": "healthy",
+  "other": 1,
+  "printed": 15,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC12167179.1": {
+  "kind": "healthy",
+  "other": 2,
+  "printed": 14,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC12590661.1": {
+  "kind": "healthy",
+  "other": 5,
+  "printed": 10,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC12691097.1": {
+  "kind": "healthy",
+  "other": 0,
+  "printed": 16,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC13488840.1": {
+  "kind": "healthy",
+  "other": 3,
+  "printed": 11,
+  "cannot tell": 2,
+  "confirmed": false
+ },
+ "PMC13539906.1": {
+  "kind": "healthy",
+  "other": 0,
+  "printed": 15,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC6110481.1": {
+  "kind": "healthy",
+  "other": 2,
+  "printed": 14,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC6521501.1": {
+  "kind": "healthy",
+  "other": 0,
+  "printed": 16,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC6611632.1": {
+  "kind": "healthy",
+  "other": 0,
+  "printed": 16,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC7211788.1": {
+  "kind": "healthy",
+  "other": 3,
+  "printed": 12,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC7408355.1": {
+  "kind": "healthy",
+  "other": 6,
+  "printed": 10,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC7490670.1": {
+  "kind": "healthy",
+  "other": 2,
+  "printed": 14,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC7513294.1": {
+  "kind": "healthy",
+  "other": 4,
+  "printed": 11,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC7541266.1": {
+  "kind": "healthy",
+  "other": 3,
+  "printed": 12,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC7914431.1": {
+  "kind": "healthy",
+  "other": 1,
+  "printed": 14,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC8038248.1": {
+  "kind": "healthy",
+  "other": 0,
+  "printed": 15,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC8052420.1": {
+  "kind": "healthy",
+  "other": 0,
+  "printed": 16,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC8123854.1": {
+  "kind": "healthy",
+  "other": 3,
+  "printed": 13,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC8358553.1": {
+  "kind": "healthy",
+  "other": 1,
+  "printed": 15,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC8570007.1": {
+  "kind": "healthy",
+  "other": 3,
+  "printed": 12,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC8853506.1": {
+  "kind": "healthy",
+  "other": 4,
+  "printed": 12,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC8952325.1": {
+  "kind": "healthy",
+  "other": 2,
+  "printed": 14,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC9038171.1": {
+  "kind": "healthy",
+  "other": 2,
+  "printed": 14,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC9570083.1": {
+  "kind": "healthy",
+  "other": 2,
+  "printed": 14,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC10264214.1": {
+  "kind": "reported",
+  "other": 16,
+  "printed": 0,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC10469982.1": {
+  "kind": "reported",
+  "other": 10,
+  "printed": 2,
+  "cannot tell": 4,
+  "confirmed": true
+ },
+ "PMC10526256.1": {
+  "kind": "reported",
+  "other": 16,
+  "printed": 0,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC10812930.1": {
+  "kind": "reported",
+  "other": 9,
+  "printed": 7,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC10833649.1": {
+  "kind": "reported",
+  "other": 16,
+  "printed": 0,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC11112765.1": {
+  "kind": "reported",
+  "other": 13,
+  "printed": 3,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC11538058.1": {
+  "kind": "reported",
+  "other": 14,
+  "printed": 0,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC11588357.1": {
+  "kind": "reported",
+  "other": 8,
+  "printed": 8,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC11597561.1": {
+  "kind": "reported",
+  "other": 11,
+  "printed": 4,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC11679579.1": {
+  "kind": "reported",
+  "other": 8,
+  "printed": 8,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC12114522.1": {
+  "kind": "reported",
+  "other": 15,
+  "printed": 1,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC12381539.1": {
+  "kind": "reported",
+  "other": 12,
+  "printed": 4,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC12536622.1": {
+  "kind": "reported",
+  "other": 14,
+  "printed": 0,
+  "cannot tell": 2,
+  "confirmed": true
+ },
+ "PMC13263465.1": {
+  "kind": "reported",
+  "other": 4,
+  "printed": 8,
+  "cannot tell": 4,
+  "confirmed": false
+ },
+ "PMC13763110.1": {
+  "kind": "reported",
+  "other": 13,
+  "printed": 0,
+  "cannot tell": 3,
+  "confirmed": true
+ },
+ "PMC6024853.1": {
+  "kind": "reported",
+  "other": 8,
+  "printed": 6,
+  "cannot tell": 2,
+  "confirmed": false
+ },
+ "PMC6680585.1": {
+  "kind": "reported",
+  "other": 10,
+  "printed": 5,
+  "cannot tell": 1,
+  "confirmed": false
+ },
+ "PMC6682923.1": {
+  "kind": "reported",
+  "other": 10,
+  "printed": 6,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC6788429.1": {
+  "kind": "reported",
+  "other": 8,
+  "printed": 4,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC8037335.1": {
+  "kind": "reported",
+  "other": 12,
+  "printed": 4,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC8574176.1": {
+  "kind": "reported",
+  "other": 10,
+  "printed": 2,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC8929027.1": {
+  "kind": "reported",
+  "other": 10,
+  "printed": 2,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC8962612.1": {
+  "kind": "reported",
+  "other": 10,
+  "printed": 6,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC9342147.1": {
+  "kind": "reported",
+  "other": 16,
+  "printed": 0,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC9456419.1": {
+  "kind": "reported",
+  "other": 9,
+  "printed": 7,
+  "cannot tell": 0,
+  "confirmed": false
+ },
+ "PMC9503437.1": {
+  "kind": "reported",
+  "other": 7,
+  "printed": 7,
+  "cannot tell": 2,
+  "confirmed": false
+ },
+ "PMC9504786.1": {
+  "kind": "reported",
+  "other": 6,
+  "printed": 8,
+  "cannot tell": 2,
+  "confirmed": false
+ },
+ "PMC9620809.1": {
+  "kind": "reported",
+  "other": 13,
+  "printed": 3,
+  "cannot tell": 0,
+  "confirmed": true
+ },
+ "PMC9861138.1": {
+  "kind": "reported",
+  "other": 12,
+  "printed": 3,
+  "cannot tell": 1,
+  "confirmed": true
+ }
+}
