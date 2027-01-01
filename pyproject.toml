@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "citation-frameshift"
+version = "0.1.0"
+description = "Finds papers whose reference numbers point to the wrong entries of the list, and repairs the numbers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+frameshift = "frameshift.__main__:main"
+
+[tool.setuptools]
+packages = ["frameshift"]
+
+[tool.setuptools.package-data]
+frameshift = ["table.json", "found.json", "page.html"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
