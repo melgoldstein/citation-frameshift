@@ -1,0 +1,1809 @@
+{
+ "papers": {
+  "PMC12114522.1": {
+   "rows": [
+    {
+     "number": 13,
+     "means": 13,
+     "sentence": "In general, concerns about the use of biological control agents are related to the possible impacts of using these products on the environment and on the exposed population."
+    },
+    {
+     "number": 156,
+     "means": 155,
+     "sentence": "Currently, morphology still assists in genus-level identification, but species differentiation is primarily achieved through DNA sequencing, by comparing specific genomic regions with reference databases."
+    },
+    {
+     "number": 178,
+     "means": 177,
+     "sentence": "In addition, these species have shown potential in suppressing post-harvest diseases, such as anthracnose in tomatoes."
+    },
+    {
+     "number": 157,
+     "means": 156,
+     "sentence": "Entomopathogenic fungi require environmental conditions of high relative humidity, moderate temperatures, and protection from solar radiation in order to germinate and consequently cause disease in susceptible hosts."
+    },
+    {
+     "number": 75,
+     "means": 75,
+     "sentence": "P. tenuipes, also known as I. tenuipes, is a pathogenic fungus that infects pupae or larvae of various insects."
+    },
+    {
+     "number": 181,
+     "means": 180,
+     "sentence": "In addition to the risks to pollinators and entomovectors, entomopathogenic fungi can also affect predators and parasitoids, particularly when they come into contact with prey or hosts previously treated with these microorganisms."
+    },
+    {
+     "number": 133,
+     "means": 132,
+     "sentence": "The commercial entomopathogens M. anisopliae and B. bassiana reduced the survival of A. mellifera worker bees in four bioassays tested (spraying, contact on smooth surfaces, contact on soybean leaves, and mixing with jam paste), and the concentrations applied were higher than the dose recommended for use in the field."
+    },
+    {
+     "number": 188,
+     "means": 187,
+     "sentence": "In humans with immunodepression or immunosuppression, fungi are at an advantage when it comes to developing an infection."
+    }
+   ],
+   "entries": [
+    "Saath, Fachinello (2018). Crescimento da demanda mundial de alimentos e restrições do fator terra no Brasil. RESR",
+    "Frota, Siqueira (2021). Agrotóxicos: Os venenos ocultos na nossa mesa. Cad. Saúde Pública",
+    "Gazzoni (2017). Como alimentar 10 bilhões de cidadãos na década de 2050?. Ciência Cult.",
+    "Abreu, Berbert, Teodoro et al. (2022). Alternativa sustentável de uso da bacillus amyloliquefaciens no biocontrole de fungos fitopatogênicos: Uma revisão. Rev. Ciências Ambient.",
+    "Silva, Santos, Santos et al. (2023). Controle biológico de patógenos pós-colheita em videira. Sci. Electron. Arch.",
+    "Fontes, Pires, Sujii et al. (2020). Estratégias de uso e histórico. Controle Biológico de Pragas da Agricultura",
+    "Parra (2015). Controle Biológico. Revista Cultivar. ",
+    "Filho, Ciociola, Parra (2002). Parasitoides ou Predadores? Vantagens e desvantagens. Controle Biológico no Brasil: Parasitóides e Predadores",
+    "Alves, Lopes, Vielra et al. (2008). Fungos entomopatogênicos usados no controle de pragas na América Latina. ln Controle Microbiano de Pragas na América Latina: Avanços e Desafios. Fungos entomopatogênicos usados no controle de pragas na América Latina. ln Controle Microbiano de Pragas na América Latina: Avanços e Desafios",
+    "Mascarin, Quintela (2013). Técnica de Produção do Fungo Entomopatogênico Metarhizium Anisopliae Para Uso em Controle Biológico. Técnica de Produção do Fungo Entomopatogênico Metarhizium Anisopliae Para Uso em Controle Biológico",
+    "Alves, Faria (2010). Pequeno Manual Sobre Fungos Entomopatogênicos. Pequeno Manual Sobre Fungos Entomopatogênicos",
+    "Oliveira Filho, Faria, Castro (2004). Regulamentação de Produtos Biológicos Para o Controle de Pragas Agrícolas. Regulamentação de Produtos Biológicos Para o Controle de Pragas Agrícolas",
+    "Oliveira-Filho, Monnerat (2006). Fundamentos Para a Regulação de Semioquímicos, Inimigos Naturais e Agentes Microbiológicos de Controle de Pragas. Fundamentos Para a Regulação de Semioquímicos, Inimigos Naturais e Agentes Microbiológicos de Controle de Pragas",
+    "Centers for Disease Control and Prevention (CDC) National Center for Emerging and Zoonotic Infectious Diseases (NCEZID). Outubro2023Available online: https://www.cdc.gov/onehealth/index.html(accessed on 18 November 2023)",
+    "Carneiro, Pettan-Brewer, Miranda (2021). One Health: Conceito, História e Questões Relacionadas Revisão e Reflexão Liliane. Pesquisa em Saúde & Ambiente na Amazônia: Perspectivas Para Sustentabilidade Humana e Ambiental na Região",
+    "Sundh, Del Giudice, Cembalo (2021). Reaping the Benefits of Microorganisms in Cropping Systems: Is the Regulatory Policy Adequate?. Microorganisms",
+    "Page, McKenzie, Bossuyt et al. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ",
+    "Tricco, Lillie, Zarin et al. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and explanation. American College of Physicians. Ann. Intern. Med.",
+    "Sampaio, Mancini (2007). Estudos de revisão sistemática: Um guia para síntese criteriosa da evidência científica. Rev. Bras. Fisioter.",
+    "Brasil. Ministério da Saúde. Secretaria de Ciência, Tecnologia e Insumos Estratégicos. Departamento de Ciência e Tecnologia Diretrizes metodológicas: Elaboração de revisão sistemática e metanálise de ensaios clínicos randomizadosMinistério da SaúdeBrasília, Brazil2012Available online: https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_metodologicas_elaboracao_sistematica.pdf(accessed on 5 May 2025)",
+    "Silva, Hayashi, Hayashi (2011). Análise bibliométrica e cientométrica: Desafios para especialistas que atuam no campo. Rev. Ci. Inf. Doc.",
+    "Barbieri, Croce, Gandra et al. (2005). Allergenic extracts from Metarhizium anisopliae: Obtainment and characterization. J. Investig. Allergol. Clin. Immunol.",
+    "Westwood, Huang, Keyhani (2005). Allergens of the entomopathogenic fungus Beauveria bassiana. Clin. Mol. Allergy",
+    "Westwood, Huang, Keyhani (2006). Molecular and immunological characterization of allergens from the entomopathogenic fungus Beauveria bassiana. Clin. Mol. Allergy",
+    "Celik, Aksoy, Yilmaz (2010). Evaluation of beauvericin genotoxicity with the chromosomal aberrations, sister-chromatid exchanges and micronucleus assays. Ecotoxicol. Environ. Saf.",
+    "Sachs, Baum, Mies (1985). Beauveria bassiana keratitis. Br. J. Ophthalmol.",
+    "García, Arboleda, Barraquer et al. (1997). Fungal keratitis caused by Metarhizium anisopliae var. anisopliae. J. Med. Vet. Mycol.",
+    "Furukawa, Kusne, Sutton et al. (1998). Acute invasive sinusitis due to Trichoderma longibrachiatum in a liver and small bowel transplant recipient. Clin. Infect. Dis.",
+    "Burgner, Eagles, Burgess et al. (1998). Disseminated invasive infection due to Metarrhizium anisopliae in an immunocompromised child. J. Clin. Microbiol.",
+    "Revankar, Sutton, Sanche et al. (1999). Metarrhizium anisopliae as a cause of sinusitis in immunocompetent hosts. J. Clin. Microbiol.",
+    "Kisla, Cu-Unjieng, Sigler et al. (2000). Medical management of Beauveria bassiana keratitis. Cornea",
+    "Jani, Rinaldi, Reinhart (2001). An unusual case of fungal keratitis: Metarrhizium anisopliae. Cornea",
+    "Henke, De Hoog, Gross et al. (2002). Human deep tissue infection with an entomopathogenic Beauveria species. J. Clin. Microbiol.",
+    "Tucker, Beresford, Sigler et al. (2004). Disseminated Beauveria bassiana infection in a patient with acute lymphoblastic leukemia. J. Clin. Microbiol.",
+    "Doekes, Larsen, Sigsgaard et al. (2004). IgE sensitization to bacterial and fungal biopesticides in a cohort of Danish greenhouse workers: The BIOGART study. Am. J. Ind. Med.",
+    "Gürcan, Tuğrul, Yörük et al. (2006). First case report of empyema caused by Beauveria bassiana. Mycoses",
+    "Tu, Park (2007). Recalcitrant Beauveria bassiana keratitis: Confocal microscopy findings and treatment with posaconazole (Noxafil). Cornea",
+    "Amiel, Chohan, Snibson et al. (2008). Atypical fungal sclerokeratitis. Cornea",
+    "Sonoyama, Araki-Sasaki, Kazama et al. (2008). The characteristics of keratomycosis by Beauveria bassiana and its successful treatment with antimycotic agents. Clin. Ophthalmol.",
+    "Marsh, Lucky, Walsh et al. (2008). Cutaneous infection with Metarhizium anisopliae in a patient with hypohidrotic ectodermal dysplasia and immune deficiency. Pediatr. Infect. Dis. J.",
+    "Oh, Lee, Wee et al. (2009). A case of necrotizing sclerokeratitis and endophthalmitis caused by Beauveria bassiana. Jpn. J. Ophthalmol.",
+    "Pariseau, Nehls, Ogawa et al. (2010). Beauveria keratitis and biopesticides: Case histories and a random amplification of polymorphic DNA comparison. Cornea.",
+    "Motley, Melson, Mortensen (2011). Pediatric Metarrhizium anisopliae keratitis. J. Am. Assoc. Pediatr. Ophthalmol. Strabismus",
+    "Figueira, Pinheiro, Moreira et al. (2012). Beauveria bassiana keratitis in bullous keratopathy: Antifungal sensitivity testing and management. Eur. J. Ophthalmol.",
+    "Molnár-Gábor, Dóczi, Hatvani et al. (2013). Isolated sinusitis sphenoidalis caused by Trichoderma longibrachiatum in an immunocompetent patient with headache. J. Med. Microbiol.",
+    "Ligozzi, Maccacaro, Passilongo et al. (2014). A case of Beauveria bassiana keratitis confirmed by internal transcribed spacer and LSU rDNA D1-D2 sequencing. New Microbes New Infect.",
+    "Mitani, Shiraishi, Miyamoto et al. (2014). Fungal keratitis caused by Beauveria bassiana: Drug and temperature sensitivity profiles: A case report. BMC Res. Notes.",
+    "Dorin, Debourgogne, Zaïdi et al. (2015). First unusual case of keratitis in Europe due to the rare fungus Metarhizium anisopliae. Int. J. Med. Microbiol.",
+    "Ogawa, Matsumoto, Yaguchi et al. (2016). Successful treatment of Beauveria bassiana fungal keratitis with topical voriconazole. J. Infect. Chemother.",
+    "Eguchi, Toibana, Hotta et al. (2015). Severe fungal sclerokeratitis caused by Metarhizium anisopliae: A case report and literature review. Mycoses",
+    "Lara Oya, Medialdea Hurtado, Rojo Martín et al. (2016). Fungal Keratitis Due to Beauveria bassiana in a Contact Lenses Wearer and Review of Published Reports. Mycopathologia.",
+    "Showail, Kus, Tsui et al. (2017). Fungal keratitis caused by Metarhizium anisopliae complex. Med. Mycol. Case Rep.",
+    "Derhy, Sauer, Sabou et al. (2017). Surgical treatment of Metarhizium anisopliae sclerokeratitis and endophthalmitis. Indian J. Ophthalmol.",
+    "Gunn, Tavassoli, Darcy (2018). Treatment of Metarhizium fungal keratitis in the United Kingdom. Eye",
+    "Ducange, Verdina, Stiro et al. (2021). Beauveria bassiana keratitis: Management of an atypical clinical presentation. Med. Mycol. Case Rep.",
+    "Georg, Williamson, Tilden et al. (1963). Mycotic pulmonary disease of captive giant tortoises due to Beauvaria bassiana and Paecilomyces fumoso-roseus. Med. Mycol.",
+    "Fromtling, Jensen, Robinson et al. (1979). Fatal mycotic pulmonary disease of captive American alligators. Vet. Pathol.",
+    "González Cabo, Espejo Serrano, Bárcena Asensio (1995). Mycotic pulmonary disease by Beauveria bassiana in a captive tortoise. Mycoses",
+    "Muir, Martin, Kendall et al. (1998). Invasive hyphomycotic rhinitis in a cat due to Metarhizium anisopliae. Med. Mycol.",
+    "Hall, Conley, Berry et al. (2011). Computed tomography of granulomatous pneumonia with oxalosis in an American alligator (Alligator mississippiensis) associated with Metarhizium anisopliae var anisopliae. J. Zoo. Wildl. Med.",
+    "Hartmann, Wasti, Hendrickson (1979). Murine Safety of Two Species of Entomogenous Fungi, Cordyceps militaris (FRIES) LINK and Paecilomyces fumoso-roseus (WIZE) BROWN and SMITH. Appl. Entomol. Zool.",
+    "Wasti, Hartmann, Rousseau (1980). Gypsy moth mycoses by two species of entomogenous fungi and an assessment of their avian toxicity. Parasitology",
+    "Donovan Peluso, Wasti, Hartmann (1980). Safety of entomogenous fungi to vertebrate hosts. Appl. Entomol. Zool.",
+    "Mccoy, Heimpel (1980). Safety of the Potential Mycoacaricide, Hirsutella thompsonii, to Vertebrates. Environ. Entomol.",
+    "Shadduck, Roberts, Lause (1982). Mammalian Safety Tests of Metarhizium anisopliae: Preliminary results. Environ. Entomol.",
+    "Siegel, Shadduck (1987). Safety of the entomopathogenic fungus Lagenidium giganteum (Oomycetes: Lagenidiales) to mammals. J. Econ. Entomol.",
+    "Genthner, Middaugh (1992). Effects of Beauveria bassiana on embryos of the inland silverside fish (Menidia beryllina). Appl. Environ. Microbiol.",
+    "Johnson, Smits, Jaronski et al. (2002). Assessment of health and growth of ring-necked pheasants following consumption of infected insects or conidia of entomopathogenic fungi, Metarhizium anisopliae var. acridum and Beauveria bassiana, from Madagascar and North America. J. Toxicol. Environ. Health",
+    "Milner, Lim, Hunter (2002). Risks to the aquatic ecosystem from the application of Metarhizium anisopliae for locust control in Australia. Pest Manag. Sci.",
+    "Peveling, Demba (2003). Toxicity and pathogenicity of Metarhizium anisopliae var. acridum (Deuteromycotina, Hyphomycetes) and fipronil to the fringe-toed lizard Acanthodactylus dumerili (Squamata: Lacertidae). Environ. Toxicol. Chem.",
+    "Mier, Olivares-Redonda, Navarro-Barranco et al. (2005). Acute oral intragastric pathogenicity and toxicity in mice of Paecilomyces fumosoroseus isolated from whiteflies. Antonie Van. Leeuwenhoek",
+    "Instanes, Ward, Hetland (2006). The fungal biopesticide Metarhizium anisopliae has an adjuvant effect on the allergic response to ovalbumin in mice. Toxicol. Lett.",
+    "Ward, Chung, Copeland et al. (2011). Allergic Responses Induced by a Fungal Biopesticide Metarhizium anisopliae and House Dust Mite Are Compared in a Mouse Model. J. Toxicol.",
+    "Alves-Filho, Maioli, Faria et al. (2011). The biocontrol fungus Trichoderma stromaticum downregulates respiratory burst and nitric oxide in phagocytes and IFN-gamma and IL-10. J. Toxicol. Environ. Health",
+    "Du, Liu, Liu et al. (2015). Acute and subchronic toxicity studies on safety assessment of Paecilomyces tenuipes N45 extracts. Comb. Chem. High. Throughput Screen.",
+    "Brunner-Mendoza, Navarro-Barranco, León-Mancilla et al. (2016). Biosafety of an entomopathogenic fungus Isaria fumosorosea in an acute dermal test in rabbits. Cutan. Ocul. Toxicol.",
+    "Schmidt, Klasen, Schneider et al. (2017). Characterization of Metarhizium viride Mycosis in Veiled Chameleons (Chamaeleo calyptratus), Panther Chameleons (Furcifer pardalis), and Inland Bearded Dragons (Pogona vitticeps). J. Clin. Microbiol.",
+    "Fu, Hsu, Li et al. (2020). Safety assessment of HEA-enriched Cordyceps cicadae mycelia on the central nervous system (CNS), cardiovascular system, and respiratory system in ICR male mice. Food Sci. Nutr.",
+    "Sayed Ali, El-Saadany, Kotb et al. (2022). Biosafety evaluation of two Beauveria bassiana products on female albino rats using acute oral test. Saudi J. Biol. Sci.",
+    "Abrar, Abbas, Mehmood et al. (2022). Scanning electron microscopy for identification of local strain of Aspergillus parasiticus and its larvicidal efficacy against Aedes Aegypti and non-target toxicity testing on fingerlings of Hypophthalmichthys Molitrix. Microsc. Res. Tech.",
+    "Pell, Vandenberg (2002). Interactions Among the Aphid Diuraphis noxia, the Entomopathogenic Fungus Paecilomyces fumosoroseus and the Coccinellid Hippodamia convergens. Biocontrol Sci. Technol.",
+    "Wu, Xie, Li et al. (2016). Highly virulent Beauveria bassiana strains against the two-spotted spider mite, Tetranychus urticae, show no pathogenicity against five phytoseiid mite species. Exp. Appl. Acarol.",
+    "Karthi, Senthil-Nathan, Kalaivani et al. (2019). Comparative efficacy of two mycotoxins against Spodoptera litura Fab. And their non-target activity against Eudrilus eugeniae Kinb. Ecotoxicol. Environ. Saf.",
+    "Vasantha-Srinivasan, Karthi, Chellappandian et al. (2019). Aspergillus flavus (Link) toxins reduces the fitness of dengue vector Aedes aegypti (Linn.) and their non-target toxicity against aquatic predator. Microb. Pathog.",
+    "Mei, Chen, Shang et al. (2020). Population genomics and evolution of a fungal pathogen after releasing exotic strains to control insect pests for 20 years. ISME J.",
+    "Cantwell, Lehnert (1979). Lack of effect of certain microbial insecticides on the honeybee. J. Invertebr. Pathol.",
+    "Vandenbergi (1990). Safety of Four Entomopathogens for Caged Adult Honey Bees (Hymenoptera: Apidae). J. Econ. Entomol.",
+    "Nuutinen, Tyni-juslin, Vänninen et al. (1991). The effects of four entomopathogenic fungi and an entomoparasitic nematode on the hatching of earthworm (Aporrectodea caliginosa) cocoons in laboratory. J. Invertebr. Pathol.",
+    "Lipa (1992). Safety of Nosema meligethi I. and R. (Microsporida) to Apis mellifera L. and Coccinella septempunctata L.. J. Invertebr. Pathol.",
+    "Butt, Ibrahim, Ball et al. (1994). Pathogenicity of the entomogenous fungi Metarhizium anisopliae and Beauveria bassiana against crucifer pests and the honey bee. Biocontrol Sci. Technol.",
+    "Ball, Pye, Carreck et al. (1994). Laboratory testing of amycopesticide on non-target organisms: The effects of an oil formulation of Metarhizium flavoviride applied to Apis mellifera. Biocontrol Sci. Technol.",
+    "Genthner, Foss, Fisher (1994). Testing of the insect pest control fungus Beauveria bassiana in grass shrimp Pslaemonetes pugic. Dis. Aquat. Org.",
+    "Rath, Worledge, Koen et al. (1995). Long-term Field Efficacy of the Entomogenous Fungus Metarhizium anisopliae against the Subterranean Scarab, Adoryphorus couloni. Biocontrol Sci. Technol.",
+    "Alves, Marchini, Pereira et al. (1996). Effects of some insect pathogens on the Africanized honey bee, Apis mellifera L. (Hym., Apidae). J. Appl. Entomol.",
+    "Genthner, Foss, Glas (1997). Virulence of Metarhizium anisopliae to Embryos of the Grass Shrimp Palaemonetes pugio. J. Invertebr. Pathol.",
+    "Sitch, Jackson (1997). Pre-penetration events affecting host specificity of Verticillium lecanii. Mycol. Res.",
+    "Danfa, Van Der Valk (1999). Laboratory Testing of Metarhizium spp. and Beauveria bassiana on Sahelian Non-target Arthropods. Biocontrol Sci. Technol.",
+    "Wang, Crocker, Wilson et al. (2001). Effect of Nematode and Fungal Treatments on Nontarget Turfgrass-Inhabiting Arthropod and Nematode Populations. Environ. Entomol.",
+    "Ivie, Pollock, Gustafson et al. (2002). Field-Based Evaluation of Biopesticide Impacts on Native Biodiversity: Malagasy coleoptera and anti-locust entomopathogenic fungi. J. Econ. Entomol.",
+    "Dromph, Vestergaard (2002). Pathogenicity and attractiveness of entomopathogenic hyphomycete fungi to collembolans. Appl. Soil Ecol.",
+    "Arthurs, Thomas, Langewald (2003). Field observations of the effects of fenitrothion and Metarhizium anisopliae var. acridum on non-target ground dwelling arthropods in the Sahel. Biol. Control",
+    "Wang, Fan, Li et al. (2004). Molecular monitoring and evaluation of the application of the insect-pathogenic fungus Beauveria bassiana in southeast China. J. Appl. Microbiol.",
+    "Traugott, Weissteiner, Strasser (2005). Effects of the entomopathogenic fungus Beauveria brongniartii on the non-target predator Poecilus versicolor (Coleoptera: Carabidae). Biol. Control",
+    "Al Mazra’awi, Shipp, Broadbent et al. (2006). Dissemination of Beauveria bassiana by Honey Bees (Hymenoptera: Apidae) for Control of Tarnished Plant Bug (Hemiptera: Miridae) on Canola. Environ. Entomol.",
+    "Favilla, Macchia, Gallo et al. (2006). Toxicity assessment of metabolites of fungal biocontrol agents using two different (Artemia salina and Daphnia magna) invertebrate bioassays. Food Chem. Toxicol.",
+    "Kapongo, Shipp, Kevan et al. (2008). Optimal concentration of Beauveria bassiana vectored by bumble bees in relation to pest and bee mortality in greenhouse tomato and sweet pepper. BioControl",
+    "Thungrabeab, Tongma (2007). Effect of Entomopathogenic Fungi, Beauveria bassiana (Balsam) and Metarhizium anisopliae (Metsch) on non Target Insect. KMITL Sci. Tech. J.",
+    "Mommaerts, Platteau, Boulet et al. (2008). Trichoderma-based biological control agents are compatible with the pollinator Bombus terrestris: A laboratory study. Biol. Control",
+    "García-Fernández, Santiago-Álvarez, Quesada-Moraga (2008). Pathogenicity and thermal biology of mitosporic fungi as potential microbial control agents of Varroa destructor (Acari: Mesostigmata), an ectoparasitic mite of honey bee, Apis melífera (hymenoptera). Apidologie",
+    "Mommaerts, Sterk, Hoffmann et al. (2009). A laboratory evaluation to determine the compatibility of microbiological control agents with the pollinator Bombus terrestris. Pest Manag. Sci.",
+    "Rodríguez, Gerding, France et al. (2009). Evaluation of Metarhizium anisopliae var. anisopliae Qu-M845 Isolate to Control Varroa destructor (Acari: Varroidae) in Laboratory and Field Trials. Chil. J. Agric. Res.",
+    "Mao, Huang, Yang et al. (2010). Separation and determination of the bioactivity of oosporein from Chaetomium cupreum. Afr. J. Biotechnol.",
+    "Soni, Thakur (2011). Effect of Biopathogens on Honey Bees. Pest Technol.",
+    "Luan, Zhang, Cai et al. (2011). Identification of the molecular origin and development of a panzootic caused by Beauveria bassiana in praying mantis populations in eastern China. J. Invertebr. Pathol.",
+    "James, Mcguire, Leland (2012). Susceptibility of Adulo Alfalfa Leafcutting Bees1and Honey Bees to a Microbial Control Agent, Beauveria bassiana. Southwest. Entomol.",
+    "Ramanaidu, Cutler (2013). Different toxic and hormetic responses of Bombus impatiens to Beauveria bassiana, Bacillus subtilis and spirotetramat. Pest Manag. Sci.",
+    "Abdel Rasoul, Eid, Marei (2013). Impacts of multiple applications with biofly (Beauveria bassiana) and spintor® (spinosad) on honey bee (Apis mellifera) larvae. J. Plant Prot. Pathol.",
+    "Luan, Zhang, Wang et al. (2013). Genetic diversity of the fungal pathogen Metarhizium spp., causing epizootics in Chinese burrower bugs in the Jingting Mountains, eastern China. Mol. Biol. Rep.",
+    "Smagghe, De Meyer, Meeus et al. (2013). Safety and acquisition potential of Metarhizium anisopliae in entomovectoring with bumble bees, Bombus terrestris. J. Econ. Entomol.",
+    "Conceição, Neves Cynthia, Sodré et al. (2014). Susceptibility of Melipona scutellaris Latreille, 1811 (Hymenoptera: Apidae) worker bees to Beauveria bassiana (bals.) vuill. Sociobiology",
+    "Chen, Huang, He et al. (2015). Molecular tracing of white muscardine in the silkworm, Bombyx mori (Linn.) II. Silkworm white muscardinas is not caused by artificial release or natural epizootic of Beauveria bassiana in China. J. Invertebr. Pathol.",
+    "Karise, Muljar, Smagghe et al. (2015). Sublethal effects of kaolin and the biopesticides Prestop-Mix and BotaniGard on metabolic rate, water loss and longevity in bumble bees (Bombus terrestris). J. Pest Sci.",
+    "Seiedy, Tork, Deyhim (2015). Effect of the entomopathogenic fungus Beauveria bassiana on the predatory mite Amblyseius swirskii (Acari: Phytoseiidae) as a non-target organism. Syst. Appl. Acarol.",
+    "Rännbäck, Cotes, Anderson et al. (2015). Mortality risk from entomopathogenic fungi affects oviposition behavior in the parasitoid wasp Trybliographa rapae. J. Invertebr. Pathol.",
+    "Bajya, Ranjith, Raza (2015). Evaluation of Beauveria bassiana against chickpea pod borer, Helicoverpa armigera and its safety to natural enemies. Indian J. Agric. Sci.",
+    "Babendreier, Jeannere, Pilz et al. (2015). Non-target effects of insecticides, entomopathogenic fungi and nematodes applied against western corn rootworm larvae in maize. J. Appl. Entomol.",
+    "Toledo-Hernández, Ruíz-Toledo, Toledo et al. (2016). Effect of Three Entomopathogenic Fungi on Three Species of Stingless Bees (Hymenoptera: Apidae) Under Laboratory Conditions. J. Econ. Entomol.",
+    "Portilla, Luttrell, Snodgrass et al. (2017). Lethality of the Entomogenous Fungus Beauveria bassiana Strain NI8 on Lygus lineolaris (Hemiptera: Miridae) and its Possible Impact on Beneficial Arthropods. J. Entomol. Sci.",
+    "Ríos-Moreno, Garrido-Jurado, Raya-Ortega et al. (2017). Quantification of fungal growth and destruxin A during infection of Galleria mellonella larvae by Metarhizium brunneum. J. Invertebr. Pathol.",
+    "Karise, Raimets, Dreyersdorff et al. (2018). Using respiratory physiology techniques in assessments of pesticide effects. Jul. Kühn Arch.",
+    "Bilgo, Lovett, St Leger et al. (2018). Native entomopathogenic Metarhizium spp. from Burkina Faso and their virulence against the malaria vector Anopheles coluzzii and non-target insects. Parasit. Vectors",
+    "Potrich, Silva, Maia et al. (2018). Effect of entomopathogens on Africanized Apis mellifera L. (Hymenoptera: Apidae). Rev. Bras. Entomol.",
+    "Cappa, Petrocelli, Dani et al. (2019). Natural biocide disrupts nestmate recognition in honeybees. Sci. Rep.",
+    "Akkoc, Karaca, Karaca (2019). Effects of Some Entomopathogen Fungi on Apis mellifera L. and Bombus terrestris L. Süleyman Demirel Üniversitesi Fen Bilimleri Enstitüsü Dergisi. J. Nat. Appl. Sci.",
+    "Challa, Firake, Behere (2019). Bio-pesticide applications may impair the pollination services and survival of foragers of honey bee, Apis cerana Fabricius in oilseed brassica. Environ. Pollut.",
+    "Peng, Tong, Zeng et al. (2020). Colony leasing protects honey bee populations from a risk of contact with wide-spectrum Beauveria bassiana insecticides applied in the field. Pest Manag. Sci.",
+    "Carlesso, Smargiassi, Sassoli et al. (2020). Exposure to a biopesticide interferes with sucrose responsiveness and Lear Ning in honey bees. Sci. Rep.",
+    "Colombo, Maciel, Abati et al. (2020). Do Beauveria bassiana and Metarhizium anisopliae affect worker survival and the production of Africanized Apis mellifera queens?. J. Apic. Res.",
+    "Bordalo, Gravato, Beleza et al. (2020). Lethal and sublethal toxicity assessment of Bacillus thuringiensis var. israelensis and Beauveria bassiana based bioinsecticides to the aquatic insect Chironomus riparius. Sci. Total Environ.",
+    "Omuse, Niassy, Wagacha et al. (2021). Susceptibility of the Western Honey Bee Apis mellifera and the African Stingless Bee Meliponula ferruginea (Hymenoptera: Apidae) to the Entomopathogenic Fungi Metarhizium anisopliae and Beauveria bassiana. J. Econ. Entomol.",
+    "Almeida, Magalhães, Favaris et al. (2021). Side effects of a fungus-based biopesticide on stingless bee guarding behaviour. Chemosphere",
+    "Reinbacher, Bacher, Praprotnik et al. (2021). Standard non-target tests for risk assessment of plant protection products are unsuitable for entomopathogenic fungi a proposal for a new protocol. J. Soils Sediments",
+    "Leite, Alves, Lecocq et al. (2022). Laboratory Risk Assessment of Three Entomopathogenic Fungi Used for Pest Control toward Social Bee Pollinators. Microorganisms",
+    "Kerwin, Dritz, Washino (1988). Nonmammalian safety tests for Lagenidium giganteum (Oömycetes: Lagenidiales). J. Econ. Entomol.",
+    "Nestrud, Anderson (1994). Aquatic safety of Lagenidium giganteum: Effects on freshwater fish and invertebrates. J. Invertebr. Pathol.",
+    "Genthner, Chancy, Couch et al. (1998). Toxicity and Pathogenicity Testing of the Insect Pest Control Fungus Metarhizium anisopliae. Arch. Environ. Contam. Toxicol.",
+    "Skrobek, Boss, Défago et al. (2006). Evaluation of different biological test systems to assess the toxicity of metabolites from fungal biocontrol agents. Toxicol. Lett.",
+    "Tanner, Pollard, Varia et al. (2015). First release of a fungal classical biocontrol agent against an invasive alien weed in Europe: Biology of the rust, Puccinia komarovii var. glanduliferae. Plant Pathol.",
+    "Kaur, Chadha, Kaur et al. (2021). Aspergillus flavus induced oxidative stress and immunosuppressive activity in Spodoptera litura as well as safety for mammals. BMC Microbiol.",
+    "Darbro, Thomas (2009). Spore persistence and likelihood of aeroallergenicity of entomopathogenic fungi used for mosquito control. Am. J. Trop. Med. Hyg.",
+    "Hansen, Winding, Madsen (2010). Exposure to bioaerosols during the growth season of tomatoes in an organic greenhouse using Supresivit (Trichoderma harzianum) and Mycostop (Streptomyces griseoviridis). Appl. Environ. Microbiol.",
+    "Seger, Erlebach, Stuppner et al. (2005). Physicochemical Properties of Oosporein, the Major Secreted Metabolite of the Entomopathogenic Fungus Beauveria brongniartii. Helv. Chim. Acta",
+    "Kouvelis, Wang, Skrobek et al. (2011). Assessing the cytotoxic and mutagenic effects of secondary metabolites produced by several fungal biological control agents with the Ames assay and the VITOTOX (®) test. Mutat. Res.",
+    "Moreira (2018). Perspectivas para uso de fungos entomopatogênicos no território da Transamazônica e Xingu—Pará—Brasil. Rev. Agron. Bras.",
+    "Faria, Mascarin, Souza et al. (2022). Controle de Qualidade de Produtos Comerciais à Base de Fungos Para Manejo de Invertebrados (Insetos, Ácaros, Nematoides) em Sistemas Agropecuários. Controle de Qualidade de Produtos Comerciais à Base de Fungos Para Manejo de Invertebrados (Insetos, Ácaros, Nematoides) em Sistemas Agropecuários",
+    "Valadares-Inglis, Lopes, Faria et al. (2020). Controle de artrópodes-praga com fungos entomopatogênicos. Controle Biológico de Pragas da Agricultura",
+    "Sá, Capalbo (2021). Regulamentações. Agricultura e Meio ambiente. Embrapa. ",
+    "De la Cruz Quiroz, Cruz Maldonado, Rostro Alanis et al. (2019). Fungi-based biopesticides: Shelf-life preservation technologies used in commercial products. J. Pest Sci.",
+    "Islam, Adnan, Shabbir et al. (2021). Insect-fungal-interactions: A detailed review on entomopathogenic fungi pathogenicity to combat insect pests. Microb. Pathog.",
+    "Kaushal, Ajoy, Priyanka (2016). Entomopathogenic Fungi. Omkar. Ecofriendly Pest Management for Food Security",
+    "Tiago, Oliveira, Lima (2014). Biological insect control using Metarhizium anisopliae: Morphological, molecular, and ecological aspects. Cienc. Rural.",
+    "Kepler, Luangsa-Ard, Hywel-Jones et al. (2017). A phylogenetically-based nomenclature for Cordycipitaceae (Hypocreales). IMA Fungus",
+    "Harris-Shultz, Knoll, Punnuri et al. (2020). Evaluation of strains of Beauveria bassiana and Isaria fumosorosea to control sugarcane aphids on grain sorghum. Agrosyst. Geosci. Environ.",
+    "Vivian, Quirino, Fontes et al. (2020). Mercado de Agentes de Controle Biológico. Controle Biológico de Pragas da Agricultura",
+    "Bettiol, Medeiros (). Como o Brasil se Tornou o Maior Produtor e Consumidor de Produtos de Biocontrole. 17/03/2023. ",
+    "Ministério da Agricultura, Pecuária e Abastecimento Agrofit: System of Phytosanitary PesticidesAvailable online: http://agrofit.agricultura.gov.br/agrofit_cons/principal_agrofit_cons(accessed on 5 April 2025)",
+    "Ortiz-Urquiza, Luo, Keyhani (2015). Improving mycoinsecticides for insect biological control. Appl. Microbiol. Biotechnol.",
+    "Oliveira, Monteiro, Junior et al. (2016). Sensibilidade de isolados de fungos entomopatogênicos às radiações solar, ultravioleta e à temperatura. Arq. Inst. Biol.",
+    "Centro de Microcirurgia Ocular (CEMO) Entendendo a Ceratite: Causas, Sintomas e Tratamentos. Brasil2023Available online: https://oftalmologiacemo.com.br/2023/07/05/entendendo-a-ceratite/(accessed on 27 December 2023)",
+    "Murray, Rosenthal, Pfaller (2009). Microbiologia médica. Microbiologia médica",
+    "Ortiz-martinez, Fajardo-Rivero, Mendoza-Herrera et al. (2022). Epidemiologia e fatores preditivos de infecções fúngicas invasivas em pacientes com leucemia. Braz. J. Infect. Dis.",
+    "Valadares-Inglis, Martins, Silva et al. (2018). Seleção in vitro de Linhagens de Trichoderma Para Controle da Podridão-branca Doa Alho e da Cebola. Seleção in vitro de Linhagens de Trichoderma Para Controle da Podridão-branca Doa Alho e da Cebola",
+    "Camargo, Leite, Zaleski et al. (2004). Impacto do Fungo Entomopatogênico Verticillium lecanii (Zimm.) Viègas Sobre Larvas do Predador Syrphus Phaeostigma Wiedemann (Diptera: Syrphidae). Impacto do Fungo Entomopatogênico Verticillium lecanii (Zimm.) Viègas Sobre Larvas do Predador Syrphus Phaeostigma Wiedemann (Diptera: Syrphidae)",
+    "Castillo, Rojas, Villalta (2016). Gliocladium sp., important biocontrol agent with promising applications. Rev. Tecnol. Marcha.",
+    "Juariyah, Tondok, Sinaga (2018). Trichoderma dan Gliocladium untuk mengendalikan penyakit busuk akar Fusarium pada bibit kelapa sawit. J. Fitopatol. Indones.",
+    "Tyśkiewicz, Nowak, Ozimek et al. (2022). Trichoderma: The current status of its application in agriculture for the biocontrol of fungal phytopathogens and stimulation of plant growth. Int. J. Mol. Sci.",
+    "Hassine, Aydi-Ben-Abdallah, Jabnoun-Khireddine et al. (2022). Soil-borne and compost-borne Penicillium sp. and Gliocladium spp. as potential microbial biocontrol agents for the suppression of anthracnose-induced decay on tomato fruits. Egypt. J. Biol. Pest. Control",
+    "Isah, Ahmad (2020). Microorganisms as bioinsecticides; short review. BAJOPAS",
+    "Luccâs, Santos, Furlanetti (2021). Abelhas polinizadoras, agricultura sustentável e segurança alimentar no brasil: Refletindo os ODS 2 à luz da ciência pós-normal. Rev. Bras. Meio Ambiente Sustentabilidade",
+    "Půža, Tarasco (2023). Interactions between entomopathogenic fungi and entomopathogenic nematodes. Microorganisms",
+    "Abbas (2020). Interactions between entomopathogenic fungi and entomophagous insects. Adv. Entomol.",
+    "Draganova, Donkova, Georgieva (2008). Impact of strains of entomopathogenic fungi on some main groups of soil microorganisms. J. Plant Prot. Res.",
+    "Canfora, Tartanus, Manfredini et al. (2022). The impact of Beauveria species bioinocula on the soil microbial community structure in organic strawberry plantations. Front. Microbiol.",
+    "World Health Organization (WHO) Environmental Health2024Available online: https://www.who.int/health-topics/environmental-health#tab=tab_1(accessed on 14 January 2024)",
+    "World Health Organization (WHO) One Health2024Available online: https://www.who.int/health-topics/one-health#tab=tab_1(accessed on 14 January 2024)",
+    "Weihs, Mertens (2013). Os desafios da geração do conhecimento em saúde ambiental: Uma perspectiva ecossistêmica. Ciência Saúde Coletiva",
+    "Vivekanandhan, Swathy, Shivakumar (2022). Identification of insecticidal molecule aucubin from Metarhizium anisopliae ethyl acetate crude extract against disease mosquito vector. Int. J. Trop. Insect Sci.",
+    "Santos (2019). Atualizações Sobre o Diagnóstico Laboratorial das Infecções Fúngicas. Atualizações Sobre o Diagnóstico Laboratorial das Infecções Fúngicas",
+    "Brasil Classificação de risco dos agentes biológicos3rd ed. Ministério da Saúde, Secretaria de Ciência, Tecnologia e Insumos Estratégicos, Departamento do Complexo Industrial e Inovação em Saúde Ministério da SaúdeBrasília, Brazil2017",
+    "Lim, Hj Awg Besar, Kean et al. (2014). ASEAN Guidelines on the Regulation, Use, and Trade of Biological Control Agents (BCA). ASEAN Guidelines on the Regulation, Use, and Trade of Biological Control Agents (BCA)"
+   ]
+  },
+  "PMC10812930.1": {
+   "rows": [
+    {
+     "number": 28,
+     "means": 28,
+     "sentence": "In another adult murine model study, the vagus nerve electroneurogram was shown to encode glucose levels corroborating the notion that the vagus nerve carries information about glucose homeostasis."
+    },
+    {
+     "number": 4,
+     "means": 4,
+     "sentence": "The VNS settings were as follows: DC rectangular 5 V, 100 uA, 2 ms, 1 Hz according to."
+    },
+    {
+     "number": 35,
+     "means": 34,
+     "sentence": "The CD11c+ cells (M1 macrophages’) were increased in the LPS group (main effect LPS, p = 0.003), as demonstrated in an earlier report, as well as in the Vx + LPS800 group (p = 0.001), but not in the Vx + LPS400 or efferent VNS groups (Figure 4)."
+    },
+    {
+     "number": 39,
+     "means": 38,
+     "sentence": "Anorexic or food intake-increasing signals are those that predict future energy requirements."
+    },
+    {
+     "number": 40,
+     "means": 39,
+     "sentence": "The emphasis on “prediction” is of great importance as it recapitulates the notions of the predictive brain put forward by Peters et al. in other system regulatory contexts."
+    },
+    {
+     "number": 39,
+     "means": 38,
+     "sentence": "Reviewing the evidence of the past ~15 years, Meyers et al. proposed most recently that the brain systems that control various peripheral metabolic systems, such as the activities of the adipose tissues and glucose control systems, should be viewed, together, as the components of a larger, highly integrated, ‘fuel homeostasis’ control system."
+    },
+    {
+     "number": 55,
+     "means": 54,
+     "sentence": "More long-term, there is a well-established need for preventive early-life interventions to stem the epidemics of obesity."
+    },
+    {
+     "number": 56,
+     "means": 55,
+     "sentence": "That endotoxin dose–response pattern was compatible with the hormetic behavior of complex systems and was thought to reflect an adaptive or computationally predictive response observed widely in biological systems."
+    }
+   ],
+   "entries": [
+    "Wang, Rousset, Hagberg et al. (2006). Lipopolysaccharide-Induced Inflammation and Perinatal Brain Injury. Semin. Fetal Neonatal Med.",
+    "Rees, Inder (2005). Fetal and Neonatal Origins of Altered Brain Development. Early Hum. Dev.",
+    "Hagberg, Mallard, Ferriero et al. (2015). The Role of Inflammation in Perinatal Brain Injury. Nat. Rev. Neurol.",
+    "Borovikova, Ivanova, Zhang et al. (2000). Vagus Nerve Stimulation Attenuates the Systemic Inflammatory Response to Endotoxin. Nature",
+    "Frasch, Szynkaruk, Prout et al. (2016). Decreased Neuroinflammation Correlates to Higher Vagus Nerve Activity Fluctuations in near-Term Ovine Fetuses: A Case for the Afferent Cholinergic Anti-Inflammatory Pathway?. J. Neuroinflamm.",
+    "Garzoni, Faure, Frasch (2013). Fetal Cholinergic Anti-Inflammatory Pathway and Necrotizing Enterocolitis: The Brain-Gut Connection Begins in Utero. Front. Integr. Neurosci.",
+    "Castel, Burns, Benito et al. (2021). Recording and Manipulation of Vagus Nerve Electrical Activity in Chronically Instrumented Unanesthetized near Term Fetal Sheep. J. Neurosci. Methods",
+    "Morrison, Berry, Botting et al. (2018). Improving Pregnancy Outcomes in Humans through Studies in Sheep. Am. J. Physiol. Regul. Integr. Comp. Physiol.",
+    "Grabauskas, Zhou, Lu et al. (2013). Essential Elements for Glucosensing by Gastric Vagal Afferents: Immunocytochemistry and Electrophysiology Studies in the Rat. Endocrinology",
+    "Lopez-Barneo (2003). Oxygen and Glucose Sensing by Carotid Body Glomus Cells. Curr. Opin. Neurobiol.",
+    "Levin (2006). Metabolic Sensing Neurons and the Control of Energy Homeostasis. Physiol. Behav.",
+    "Thayer, Sternberg (2006). Beyond Heart Rate Variability: Vagal Regulation of Allostatic Systems. Ann. N. Y. Acad. Sci.",
+    "Lahra, Jeffery (2004). A Fetal Response to Chorioamnionitis Is Associated with Early Survival after Preterm Birth. Am. J. Obstet. Gynecol.",
+    "Gotsch, Romero, Kusanovic et al. (2007). The Fetal Inflammatory Response Syndrome. Clin. Obstet. Gynecol.",
+    "Joseph, Shimojo, Li et al. (2019). Glucose Activates Vagal Control of Hyperglycemia and Inflammation in Fasted Mice. Sci. Rep.",
+    "Dhillon, Lear, Galinsky et al. (2018). The Fetus at the Tipping Point: Modifying the Outcome of Fetal Asphyxia. J. Physiol.",
+    "Kao, Morris, Lally et al. (2006). Hyperglycemia and Morbidity and Mortality in Extremely Low Birth Weight Infants. J. Perinatol.",
+    "van der Lugt, Smits-Wintjens, van Zwieten et al. (2010). Short and Long Term Outcome of Neonatal Hyperglycemia in Very Preterm Infants: A Retrospective Follow-up Study. BMC Pediatr.",
+    "Hall, Peters, Eaton et al. (2004). Hyperglycemia Is Associated with Increased Morbidity and Mortality Rates in Neonates with Necrotizing Enterocolitis. J. Pediatr. Surg.",
+    "LeBlanc, Huang, Vig et al. (1993). Glucose Affects the Severity of Hypoxic-Ischemic Brain Injury in Newborn Pigs. Stroke",
+    "Liao, Cai, Brancati et al. (1995). Association of Vagal Tone with Serum Insulin, Glucose, and Diabetes Mellitus—The ARIC Study. Diabetes Res. Clin. Pract.",
+    "Thayer, Fischer (2005). Heart Rate Variability during Sleep Is Inversely Associated with Glycosylated Haemoglobin and Fasting Glucose in Apparently Healthy Adults. Psychosom. Med.",
+    "Singh, Larson, O’Donnell et al. (2000). Association of Hyperglycemia with Reduced Heart Rate Variability (The Framingham Heart Study). Am. J. Cardiol.",
+    "Panzer, Lauer, Brieke et al. (2002). Association of Fasting Plasma Glucose with Heart Rate Recovery in Healthy Adults: A Population-Based Study. Diabetes",
+    "Liu, Zhan, Meng et al. (2020). Chronic Vagus Nerve Stimulation for Drug-Resistant Epilepsy May Influence Fasting Blood Glucose Concentration. Biomed. Eng. Online",
+    "Stauss, Stangl, Clark et al. (2018). Cervical Vagal Nerve Stimulation Impairs Glucose Tolerance and Suppresses Insulin Release in Conscious Rats. Physiol. Rep.",
+    "Meyers, Kronemberger, Lira et al. (2016). Contrasting Effects of Afferent and Efferent Vagal Nerve Stimulation on Insulin Secretion and Blood Glucose Regulation. Physiol. Rep.",
+    "Masi, Levy, Tsaava et al. (2019). Identification of Hypoglycemia-Specific Neural Signals by Decoding Murine Vagus Nerve Activity. Bioelectron. Med.",
+    "Antonelli, Frasch, Rumi et al. (2022). Early Biomarkers and Intervention Programs for the Infant Exposed to Prenatal Stress. Curr. Neuropharmacol.",
+    "Cerritelli, Frasch, Antonelli et al. (2021). A Review on the Vagus Nerve and Autonomic Nervous System during Fetal Development: Searching for Critical Windows. Front. Neurosci.",
+    "Burns, Liu, Kuthiala et al. (2015). Instrumentation of Near-Term Fetal Sheep for Multivariate Chronic Non-Anesthetized Recordings. J. Vis. Exp.",
+    "Nitsos, Rees, Duncan et al. (2006). Chronic Exposure to Intra-Amniotic Lipopolysaccharide Affects the Ovine Fetal Brain. J. Soc. Gynecol. Investig.",
+    "Durosier, Herry, Cortes et al. (2015). Does Heart Rate Variability Reflect the Systemic Inflammatory Response in a Fetal Sheep Model of Lipopolysaccharide-Induced Sepsis?. Physiol. Meas.",
+    "Liu, Garzoni, Herry et al. (2016). Can Monitoring Fetal Intestinal Inflammation Using Heart Rate Variability Analysis Signal Incipient Necrotizing Enterocolitis of the Neonate?. Pediatr. Crit. Care Med.",
+    "Frasch, Mueller, Wicher et al. (2007). Fetal Body Weight and the Development of the Control of the Cardiovascular System in Fetal Sheep. J. Physiol.",
+    "Rurak, Bessette (2013). Changes in Fetal Lamb Arterial Blood Gas and Acid-Base Status with Advancing Gestation. Am. J. Physiol. Regul. Integr. Comp. Physiol.",
+    "Herry, Burns, Desrochers et al. (2019). Vagal Contributions to Fetal Heart Rate Variability: An Omics Approach. Physiol. Meas.",
+    "Myers, Affinati, Richardson et al. (2021). Central Nervous System Regulation of Organismal Energy and Glucose Homeostasis. Nat. Metab.",
+    "Peters, McEwen, Friston (2017). Uncertainty and Stress: Why It Causes Diseases and How It Is Mastered by the Brain. Prog. Neurobiol.",
+    "Frohman, Ezdinli, Javid (1967). Effect of Vagotomy and Vagal Stimulation on Insulin Secretion. Diabetes",
+    "Lee, Miller (1985). The Hepatic Vagus Nerve and the Neural Regulation of Insulin Secretion. Endocrinology",
+    "Frasch, Burns, Benito et al. (2018). Sculpting the Sculptors: Methods for Studying the Fetal Cholinergic Signaling on Systems and Cellular Scales. Methods Mol. Biol.",
+    "Frasch, Lobmaier, Stampalija et al. (2020). Non-Invasive Biomarkers of Fetal Brain Development Reflecting Prenatal Stress: An Integrative Multi-Scale Multi-Species Perspective on Data Collection and Analysis. Neurosci. Biobehav. Rev.",
+    "Lajqi, Marx, Hudalla et al. (2021). The Role of the Pathogen Dose and PI3Kγ in Immunometabolic Reprogramming of Microglia for Innate Immune Memory. Int. J. Mol. Sci.",
+    "Desplats, Gutierrez, Antonelli et al. (2019). Microglial Memory of Early Life Stress and Inflammation: Susceptibility to Neurodegeneration in Adulthood. Neurosci. Biobehav. Rev.",
+    "Lang, Ndongson-Dongmo, Lajqi et al. (2020). Impact of Ambient Temperature on Inflammation-Induced Encephalopathy in Endotoxemic Mice-Role of Phosphoinositide 3-Kinase Gamma. J. Neuroinflamm.",
+    "Cao, Cortes, Moore et al. (2015). Fetal Microglial Phenotype In Vitro Carries Memory of Prior in Vivo Exposure to Inflammation. Front. Cell. Neurosci.",
+    "Cortes, Cao, Liu et al. (2017). α7 Nicotinic Acetylcholine Receptor Signaling Modulates the Inflammatory Phenotype of Fetal Brain Microglia: First Evidence of Interference by Iron Homeostasis. Sci. Rep.",
+    "Cao, MacDonald, Liu et al. (2019). α7 Nicotinic Acetylcholine Receptor Signaling Modulates Ovine Fetal Brain Astrocytes Transcriptome in Response to Endotoxin. Front. Immunol.",
+    "Lee, Wollam, Olefsky (2018). An Integrated View of Immunometabolism. Cell",
+    "Yang, Heinemann, Howard et al. (2021). Physical Bioenergetics: Energy Fluxes, Budgets, and Constraints in Cells. Proc. Natl. Acad. Sci. USA",
+    "Friston (2010). The Free-Energy Principle: A Unified Brain Theory?. Nat. Rev. Neurosci.",
+    "Bhat, Parr, Ramstead et al. (2021). Immunoceptive Inference: Why Are Psychiatric Disorders and Immune Responses Intertwined?. Biol. Philos.",
+    "Levin (2006). Metabolic Imprinting: Critical Impact of the Perinatal Environment on the Regulation of Energy Homeostasis. Philos. Trans. R. Soc. Lond. B Biol. Sci.",
+    "Calabrese, Mattson (2017). How Does Hormesis Impact Biology, Toxicology, and Medicine?. NPJ Aging Mech. Dis.",
+    "Lin, Stoll (2006). Necrotising Enterocolitis. Lancet",
+    "Caplan, Hsueh (1990). Necrotizing Enterocolitis: Role of Platelet Activating Factor, Endotoxin, and Tumor Necrosis Factor. J. Pediatr.",
+    "Harris, Costarino, Sullivan et al. (1994). Cytokine Elevations in Critically Ill Infants with Sepsis and Necrotizing Enterocolitis. J. Pediatr.",
+    "Edelson, Bagwell, Rozycki (1999). Circulating pro- and Counterinflammatory Cytokine Levels and Severity in Necrotizing Enterocolitis. Pediatrics",
+    "Sharma, Tepas, Hudak et al. (2007). Neonatal Gut Barrier and Multiple Organ Failure: Role of Endotoxin and Proinflammatory Cytokines in Sepsis and Necrotizing Enterocolitis. J. Pediatr. Surg.",
+    "Zhu, Hu, Wang et al. (2018). Anti-Inflammatory and Organ Protective Effect of Insulin in Scalded MODS Rats without Controlling Hyperglycemia. Am. J. Emerg. Med.",
+    "Jafar, Edriss, Nugent (2016). The Effect of Short-Term Hyperglycemia on the Innate Immune System. Am. J. Med. Sci."
+   ]
+  },
+  "PMC9456419.1": {
+   "rows": [
+    {
+     "number": 27,
+     "means": 26,
+     "sentence": "DNA and mRNA have been observed transferring oncogene mutations from cancerous to healthy cells."
+    },
+    {
+     "number": 33,
+     "means": 32,
+     "sentence": "The optimal treatment consists in surgical resection, typically at the time of biopsy, followed by concomitant radiation/chemotherapy and adjuvant therapy with temozolomide ± bevacizumab."
+    },
+    {
+     "number": 47,
+     "means": 46,
+     "sentence": "At baseline, ADP-bound HSP70 exists in a closed state wherein the SBD pocket is self-sealed by its α-helical cap (Figure 2)."
+    },
+    {
+     "number": 59,
+     "means": 58,
+     "sentence": "Its transcription increases exponentially in the presence of the promoter HSF1, with positive feedback by Bag3 increasing the role of autophagy during prolonged stress."
+    },
+    {
+     "number": 146,
+     "means": 144,
+     "sentence": "The combination chloroquine/hydroxychloroquine, which was first FDA-approved for its anti-malarial properties, inhibits the fusion of the autophagosome and the lysosome."
+    },
+    {
+     "number": 154,
+     "means": 152,
+     "sentence": "This increases the relevance of Bag3 compared to other Bag proteins, as inhibition of apoptosis by autophagy is central to tumor resilience."
+    }
+   ],
+   "entries": [
+    "Neftel, Laffy, Filbin et al. (2019). An Integrative Model of Cellular States, Plasticity, and Genetics for Glioblastoma. Cell",
+    "The Cancer Genome Atlas Research Network Comprehensive genomic characterization defines human glioblastoma genes and core pathwaysNature20084551061106810.1038/nature0738518772890PMC2671642",
+    "Barbaro, Fine, Magge (2021). Scientific and Clinical Challenges within Neuro-Oncology. World Neurosurg.",
+    "Hanna, Lawrie, Rogozińska et al. (2020). Treatment of newly diagnosed glioblastoma in the elderly: A network meta-analysis. Cochrane Database Syst. Rev.",
+    "Tian, Ma, Chen et al. (2018). Impact of gender on the survival of patients with glioblastoma. Biosci. Rep.",
+    "Śledzińska, Bebyn, Furtak et al. (2021). Prognostic and Predictive Biomarkers in Gliomas. Int. J. Mol. Sci.",
+    "IJzerman-Korevaar, Snijders, de Graeff et al. (2018). Prevalence of symptoms in glioma patients throughout the disease trajectory: A systematic review. J. Neurooncol.",
+    "Louis, Perry, Wesseling et al. (2021). The 2021 WHO Classification of Tumors of the Central Nervous System: A summary. Neuro. Oncol.",
+    "Gritsch, Batchelor, Gonzalez Castro (2022). Diagnostic, therapeutic, and prognostic implications of the 2021 World Health Organization classification of tumors of the central nervous system. Cancer",
+    "IDH Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information2004Available online: https://www.ncbi.nlm.nih.gov/gene/3417(accessed on 10 April 2022)",
+    "Yan, Parsons, Jin et al. (2009). IDH1 and IDH2 mutations in gliomas. N. Engl. J. Med.",
+    "BRAF Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information2004Available online: https://www.ncbi.nlm.nih.gov/gene/673(accessed on 10 April 2022)",
+    "EGFR Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information2004Available online: https://www.ncbi.nlm.nih.gov/gene/1957(accessed on 10 April 2022)",
+    "Ding, Chen, Bie et al. (2021). HOXA5 Is Recognized as a Prognostic-Related Biomarker and Promotes Glioma Progression Through Affecting Cell Cycle. Front. Oncol.",
+    "HOXA5 Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information2004Available online: https://www.ncbi.nlm.nih.gov/gene/3202(accessed on 10 April 2022)",
+    "ZMIZ1 Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information2004Available online: https://www.ncbi.nlm.nih.gov/gene/57178(accessed on 10 April 2022)",
+    "PTEN Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information2004Available online: https://www.ncbi.nlm.nih.gov/gene/5728(accessed on 10 April 2022)",
+    "TERT Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information2004Available online: https://www.ncbi.nlm.nih.gov/gene/7015(accessed on 10 April 2022)",
+    "Rutkowski, Arnold, Miller et al. (2006). Adaptation to ER Stress Is Mediated by Differential Stabilities of Pro-Survival and Pro-Apoptotic mRNAs and Proteins. PLoS Biol.",
+    "Quail, Joyce (2013). Microenvironmental regulation of tumor progression and metastasis. Nat. Med.",
+    "Kucharzewska, Christianson, Welch et al. (2013). Exosomes reflect the hypoxic status of glioma cells and mediate hypoxia-dependent activation of vascular cells during tumor development. Proc. Natl. Acad. Sci. USA",
+    "Monteran, Erez (2019). The Dark Side of Fibroblasts: Cancer-Associated Fibroblasts as Mediators of Immunosuppression in the Tumor Microenvironment. Front. Immunol.",
+    "Ferrari, Ranftl, Chicherova et al. (2019). Dickkopf-3 links HSF1 and YAP/TAZ signalling to control aggressive behaviours in cancer-associated fibroblasts. Nat. Commun.",
+    "Whiteside (2016). Tumor-Derived Exosomes and Their Role in Cancer Progression. Adv. Clin. Chem.",
+    "Minciacchi, Freeman, Di Vizio (2015). Extracellular vesicles in cancer: Exosomes, microvesicles and the emerging role of large oncosomes. Semin. Cell Dev. Biol.",
+    "Skog, Würdinger, Van Rijn et al. (2008). Glioblastoma microvesicles transport RNA and proteins that promote tumour growth and provide diagnostic biomarkers. Nat. Cell Biol.",
+    "Zhang, Yin, Lu et al. (2019). Exosomal transfer of long non-coding RNA SBF2-AS1 enhances chemoresistance to temozolomide in glioblastoma. J. Exp. Clin. Cancer Res.",
+    "Al-Nedawi, Meehan, Micallef et al. (2008). Intercellular transfer of the oncogenic receptor EGFRvIII by microvesicles derived from tumour cells. Nat. Cell Biol.",
+    "Pavlyukov, Yu, Bastola et al. (2018). Apoptotic Cell-Derived Extracellular Vesicles Promote Malignancy of Glioblastoma Via Intercellular Transfer of Splicing Factors. Cancer Cell",
+    "Miller, Ostrom, Kruchko et al. (2021). Brain and other central nervous system tumor statistics, 2021. CA Cancer J. Clin.",
+    "Chen, Wang, Zhao et al. (2021). Optimal Therapies for Recurrent Glioblastoma: A Bayesian Network Meta-Analysis. Front. Oncol.",
+    "Birzu, French, Caccese et al. (2020). Recurrent Glioblastoma: From Molecular Landscape to New Treatment Perspectives. Cancers",
+    "Stupp, Taillibert, Kanner et al. (2017). Effect of Tumor-Treating Fields Plus Maintenance Temozolomide vs. Maintenance Temozolomide Alone on Survival in Patients With Glioblastoma: A Randomized Clinical Trial. JAMA",
+    "Ou, Yung, Majd (2020). Molecular Mechanisms of Treatment Resistance in Glioblastoma. Int. J. Mol. Sci.",
+    "Hegi, Diserens, Gorlia et al. (2005). MGMT gene silencing and benefit from temozolomide in glioblastoma. N. Engl. J. Med.",
+    "Dunn, Baborie, Alam et al. (2009). Extent of MGMT promoter methylation correlates with outcome in glioblastomas given temozolomide and radiotherapy. Br. J. Cancer",
+    "Comba, Faisal, Varela et al. (2021). Uncovering Spatiotemporal Heterogeneity of High-Grade Gliomas: From Disease Biology to Therapeutic Implications. Front. Oncol.",
+    "Patil, Mahalingam (2019). Comprehensive analysis of Reverse Phase Protein Array data reveals characteristic unique proteomic signatures for glioblastoma subtypes. Gene",
+    "Ferris, Hofmann, Solomon et al. (2017). Characterization of gliomas: From morphology to molecules. Virchows Arch.",
+    "Kityk, Kopp, Sinning et al. (2012). Structure and dynamics of the ATP-bound open conformation of Hsp70 chaperones. Mol. Cell",
+    "Flaherty, DeLuca-Flaherty, McKay (1990). Three-dimensional structure of the ATPase fragment of a 70K heat-shock cognate protein. Nature",
+    "Brocchieri, Conway de Macario, Macario (2008). hsp70 genes in the human genome: Conservation and differentiation patterns predict a wide array of overlapping and specialized functions. BMC Evol. Biol.",
+    "Zhong, Orosz, Wu (1998). Direct sensing of heat and oxidation by Drosophila heat shock transcription factor. Mol. Cell",
+    "Kim, Kim, Yenari (2020). Heat shock protein signaling in brain ischemia and injury. Neurosci. Lett.",
+    "Hashimoto-Torii, Torii, Fujimoto et al. (2014). Roles of heat shock factor 1 in neuronal response to fetal environmental risks and its relevance to brain disorders. Neuron",
+    "Liu, Gierasch, Bahar (2010). Role of Hsp70 ATPase Domain Intrinsic Dynamics and Sequence Evolution in Enabling its Functional Interactions with NEFs. PLoS Comput. Biol.",
+    "Qi, Sarbeng, Liu et al. (2013). Allosteric opening of the polypeptide-binding site when an Hsp70 binds, A.T.P. Nat. Struct. Mol. Biol.",
+    "Takayama, Bimston, Matsuzawa et al. (1997). BAG-1 modulates the chaperone activity of Hsp70/Hsc70. EMBO J.",
+    "Lüders, Demand, Höhfeld (2000). The ubiquitin-related BAG-1 provides a link between the molecular chaperones Hsc70/Hsp70 and the proteasome. J. Biol. Chem.",
+    "Alberti, Esser, Höhfeld (2003). BAG-1—A nucleotide exchange factor of Hsc70 with multiple cellular functions. Cell Stress Chaperones",
+    "Gennaro, Wedegaertner, McMahon (2019). Interaction between the BAG1S isoform and HSP70 mediates the stability of anti-apoptotic proteins and the survival of osteosarcoma cells expressing oncogenic MYC. BMC Cancer",
+    "Xu, Page, Gomes et al. (2008). Structural basis of nucleotide exchange and client binding by the Hsp70 cochaperone Bag2. Nat. Struct. Mol. Biol.",
+    "Qin, Guo, Zheng et al. (2016). BAG2 structure, function and involvement in disease. Cell Mol. Biol. Lett.",
+    "Merabova, Sariyer, Saribas et al. (2015). WW domain of BAG3 is required for the induction of autophagy in glioma cells. J. Cell Physiol.",
+    "Sherman, Gabai (2022). The role of Bag3 in cell signaling. J. Cell Biochem.",
+    "Gamerdinger, Kaya, Wolfrum et al. (2011). BAG3 mediates chaperone-based aggresome-targeting and selective autophagy of misfolded proteins. EMBO Rep.",
+    "Rosati, Graziano, De Laurenzi et al. (2011). BAG3: A multifaceted protein that regulates major cell pathways. Cell Death Dis.",
+    "Franceschelli, Rosati, Lerose et al. (2008). Bag3 gene expression is regulated by heat shock factor 1. J. Cell Physiol.",
+    "Briknarová, Takayama, Homma et al. (2002). BAG4/SODD protein contains a short BAG domain. J. Biol. Chem.",
+    "Jiang, Woronicz, Liu et al. (1999). Prevention of constitutive TNF receptor 1 signaling by silencer of death domains. Science",
+    "Kalia, Lee, Smith et al. (2004). BAG5 inhibits parkin and enhances dopaminergic neuron degeneration. Neuron",
+    "Chen, Lin, Teng (2020). Stress-induced p53 drives BAG5 cochaperone expression to control α-synuclein aggregation in Parkinson’s disease. Aging",
+    "Gupta, Tahrir, Knezevic et al. (2016). GRP78 Interacting Partner Bag5 Responds to ER Stress and Protects Cardiomyocytes From ER Stress-Induced Apoptosis. J. Cell Biochem.",
+    "Chu, Dong, Kang et al. (2020). The Chaperone BAG6 Regulates Cellular Homeostasis between Autophagy and Apoptosis by Holding LC3B. iScience",
+    "Kawahara, Minami, Yokota (2013). BAG6/BAT3: Emerging roles in quality control for nascent polypeptides. J. Biochem.",
+    "Lee, Ye (2013). Bag6/Bat3/Scythe: A novel chaperone activity with diverse regulatory functions in protein biogenesis and degradation. Bioessays",
+    "Schulman, Harper (2009). Ubiquitin-like protein activation by E1 enzymes: The apex for downstream signalling pathways. Nat. Rev. Mol. Cell Biol.",
+    "Connell, Ballinger, Jiang et al. (2001). The co-chaperone CHIP regulates protein triage decisions mediated by heat-shock proteins. Nat. Cell Biol.",
+    "Upadhyay (2021). Natural compounds in the regulation of proteostatic pathways: An invincible artillery against stress, ageing, and diseases. Acta Pharm. Sin. B",
+    "Martinez-Fonts, Davis, Tomita et al. (2020). The proteasome 19S cap and its ubiquitin receptors provide a versatile recognition platform for substrates. Nat. Commun.",
+    "Peth, Uchiki, Goldberg (2010). ATP-dependent steps in the binding of ubiquitin conjugates to the 26S proteasome that commit to degradation. Mol. Cell",
+    "Lee, Lee, Park et al. (2010). Enhancement of proteasome activity by a small-molecule inhibitor of USP14. Nature",
+    "Song, Hazlett, Abeykoon et al. (2021). Branched ubiquitin chain binding and deubiquitination by UCH37 facilitate proteasome clearance of stress-induced inclusions. eLife",
+    "Smith, Chang, Park et al. (2007). Docking of the proteasomal ATPases’ carboxyl termini in the 20S proteasome’s alpha ring opens the gate for substrate entry. Mol. Cell",
+    "Deol, Crowe, Du et al. (2020). Proteasome-Bound UCH37/UCHL5 Debranches Ubiquitin Chains to Promote Degradation. Mol. Cell",
+    "Verma, Aravind, Oania et al. (2002). Role of Rpn11 metalloprotease in deubiquitination and degradation by the 26S proteasome. Science",
+    "Kaushik, Cuervo (2018). The coming of age of chaperone-mediated autophagy. Nat. Rev. Mol. Cell Biol.",
+    "Cuervo, Dice (1996). A receptor for the selective uptake and degradation of proteins by lysosomes. Science",
+    "Xu, Zhang, García-Cañaveras et al. (2020). Chaperone-mediated autophagy regulates the pluripotency of embryonic stem cells. Science",
+    "Dong, Wang, Kao et al. (2021). Chaperone-mediated autophagy sustains haematopoietic stem-cell function. Nature",
+    "Mahapatra, Mishra, Behera et al. (2021). The lysosome as an imperative regulator of autophagy and cell death. Cell. Mol. Life Sci.",
+    "Rapino, Jung, Fulda (2014). BAG3 induction is required to mitigate proteotoxicity via selective autophagy following inhibition of constitutive protein degradation pathways. Oncogene",
+    "Karampa, Goussia, Glantzounis et al. (2022). The Role of Macroautophagy and Chaperone-Mediated Autophagy in the Pathogenesis and Management of Hepatocellular Carcinoma. Cancers",
+    "Arias, Koga, Diaz et al. (2015). Lysosomal mTORC2/PHLPP1/Akt Regulate Chaperone-Mediated Autophagy. Mol. Cell",
+    "Radanović, Ernst (2021). The Unfolded Protein Response as a Guardian of the Secretory Pathway. Cells",
+    "Wu, Li, Zheng et al. (2017). Silencing of both ATF4 and PERK inhibits cell cycle progression and promotes the apoptosis of differentiating chondrocytes. Int. J. Mol. Med.",
+    "Wortel, van der Meer, Kilberg et al. (2017). Surviving Stress: Modulation of ATF4-Mediated Stress Responses in Normal and Malignant Cells. Trends Endocrinol. Metab.",
+    "Qin, Wang, Tao et al. (2010). ER stress negatively regulates AKT/TSC/mTOR pathway to enhance autophagy. Autophagy",
+    "Wang, Kaufman (2014). The impact of the endoplasmic reticulum protein-folding environment on cancer development. Nat. Rev. Cancer",
+    "Vostakolaei, Hatami-Baroogh, Babaei et al. (2021). Hsp70 in cancer: A double agent in the battle between survival and death. J. Cell. Physiol.",
+    "Martinková, Trčka, Vojtěšek et al. (2018). The Role of HSP70 in Cancer and its Exploitation as a Therapeutic Target. Klin. Onkol. Cas. Ceske A Slov. Onkol. Spol.",
+    "Albakova, Armeev, Kanevskiy et al. (2020). HSP70 Multi-Functionality in Cancer. Cells",
+    "Hosfelt, Richards, Zheng et al. (2021). An allosteric inhibitor of bacterial Hsp70 chaperone potentiates antibiotics and mitigates resistance. Cell Chem. Biol.",
+    "Mariotto, Viola, Zanon et al. (2020). A BAG’s life: Every connection matters in cancer. Pharmacol. Ther.",
+    "Aveic, Pigazzi, Basso (2011). BAG1: The guardian of anti-apoptotic proteins in acute myeloid leukemia. PLoS ONE",
+    "Bai, Yi, Li et al. (2007). Clinicopathologic significance of BAG1 & TIMP3 expression in colon carcinoma. World J. Gastroenterol.",
+    "D’Arcangelo, Giampietri, Muscio et al. (2018). WIPI1, BAG1, & PEX3 Autophagy-Related Genes Are Relevant Melanoma Markers. Oxid. Med. Cell. Longev.",
+    "Du, Chen, Luo et al. (2020). Establishment and validation of a novel autophagy-related gene signature for patients with breast cancer. Gene",
+    "Du, Wei, Wei et al. (2021). Pathway Signatures Derived from On-Treatment Tumor Specimens Predict Response to Anti-PD1 Blockade in Metastatic Melanoma. Nat. Commun.",
+    "Mariotto, Corallo, Pantile et al. (2021). BAG1 down-regulation increases chemo-sensitivity of acute lymphoblastic leukaemia cells. J. Cell. Mol. Med.",
+    "Wu, Liu, He et al. (2021). Expression of BAG1 is associated with prognosis in kidney renal clear cell carcinoma based on bioinformatics. BMC Cancer",
+    "Hong, Wang, Peng et al. (2018). BAG2 Overexpression Correlates with Growth & Poor Prognosis of Esophageal Squamous Cell Carcinoma. Open Life Sci.",
+    "Sun, Chen, Sun et al. (2020). BAG2 Promotes Proliferation & Metastasis of Gastric Cancer via ERK1/2 Signaling & Partially Regulated by miR186. Front. Oncol.",
+    "Yue, Zhao, Liu et al. (2015). BAG2 promotes tumorigenesis through enhancing mutant p53 protein levels and function. eLife",
+    "Zhang, Zhang, Liu et al. (2021). Bcl-2 Associated Athanogene 2 (BAG2) is Associated With Progression & Prognosis of Hepatocellular Carcinoma: A Bioinformatics-Based Analysis. Pathol. Oncol. Res.",
+    "Shi, Chen, Dong et al. (2018). BAG3 promotes chondrosarcoma progression by upregulating the expression of β-catenin. Mol. Med. Rep.",
+    "Lee, Koh, Lee et al. (2019). BAG3 contributes to HGF-mediated cell proliferation, migration, & invasion via the Egr1 pathway in gastric cancer. Tumori J.",
+    "Li, Chen, Cao et al. (2018). Bcl-2-associated athanogene 3(BAG3) is associated with tumor cell proliferation, migration, invasion & chemoresistance in colorectal cancer. BMC Cancer",
+    "Linder, Klein, Hoffmann et al. (2022). BAG3 is a negative regulator of ciliogenesis in glioblastoma & triple-negative breast cancer cells. J. Cell. Biochem.",
+    "Wang, Tian (2018). miR-206 Inhibits Cell Proliferation, Migration, & Invasion by Targeting BAG3 in Human Cervical Cancer. Oncol. Res.",
+    "Yunoki, Tabuchi, Hayashi et al. (2015). BAG3 protects against hyperthermic stress by modulating NF-κB & ERK activities in human retinoblastoma cells. Graefes Arch. Clin. Exp. Ophthalmol.",
+    "Du, Huang, Gao et al. (2015). Annexin A7 modulates BAG4 & BAG4-binding proteins in mitochondrial apoptosis. Biomed. Pharmacother.",
+    "Jiang, Chen, Min et al. (2021). Bcl2-associated athanogene 4 promotes the invasion & metastasis of gastric cancer cells by activating the PI3K/AKT/NF-κB/ZEB1 axis. Cancer Lett.",
+    "Rho, Ladd, Li et al. (2018). Protein & glycomic plasma markers for early detection of adenoma & colon cancer. Gut",
+    "Bi, Yang, Yuan et al. (2016). MicroRNA-127-3p acts as a tumor suppressor in epithelial ovarian cancer by regulating the BAG5 gene. Oncol. Rep.",
+    "Bruchmann, Roller, Walther et al. (2013). Bcl-2 associated athanogene 5 (Bag5) is overexpressed in prostate cancer & inhibits ER-stress induced apoptosis. BMC Cancer",
+    "Che, Ng, Wong et al. (2021). PRMT6 deficiency induces autophagy in hostile microenvironments of hepatocellular carcinoma tumors by regulating BAG5-associated HSC70 stability. Cancer Lett.",
+    "Wang, Gao, Zhang et al. (2021). Implication of BAG5 downregulation in metabolic reprogramming of cisplatin-resistant ovarian cancer cells via mTORC2 signaling pathway. Biochim. Biophys. Acta Mol. Cell Res.",
+    "Yan, Fan, Wang et al. (2021). Circ_0008305-mediated miR-660/BAG5 axis contributes to hepatocellular carcinoma tumorigenesis. Cancer Med.",
+    "Zhang, Wang, Wu et al. (2020). BAG5 promotes invasion of papillary thyroid cancer cells via upregulation of fibronectin 1 at the translational level. Biochim. Biophys. Acta Mol. Cell Res.",
+    "Ragimbeau, El Kebriti, Sebti et al. (2021). BAG6 promotes PINK1 signaling pathway & is essential for mitophagy. FASEB J.",
+    "Schuldner, Dörsam, Shatnyeva et al. (2019). Exosome-dependent immune surveillance at the metastatic niche requires BAG6 and CBP/p300-dependent acetylation of p53. Theranostics",
+    "Wang, Fang, Fan et al. (2021). Proteasome Inhibitors and Their Pharmacokinetics, Pharmacodynamics, and Metabolism. Int. J. Mol. Sci.",
+    "Tan, Abdul-Majeed, Cael et al. (2019). Clinical Pharmacokinetics and Pharmacodynamics of Bortezomib. Clin. Pharmacokinet.",
+    "Liu, Xu, Li et al. (2009). BAG3 gene silencing sensitizes leukemic cells to Bortezomib-induced apoptosis. FEBS Lett.",
+    "Bennett, Li, Tea et al. (2022). Resensitising proteasome inhibitor-resistant myeloma with sphingosine kinase 2 inhibition. Neoplasia",
+    "Fernández, Sebti, Wei et al. (2018). Disruption of the beclin 1-BCL2 autophagy regulatory complex promotes longevity in mice. Nature",
+    "Tamrakar, Yashiro, Kawashima et al. (2019). Clinicopathological Significance of Autophagy-related Proteins and its Association with Genetic Alterations in Gliomas. Anticancer Res.",
+    "Cj, Hv, Vijayakurup et al. (2019). High LC3/beclin expression correlates with poor survival in glioma: A definitive role for autophagy as evidenced by in vitro autophagic flux. Pathol. Oncol. Res.",
+    "Yan, Xu, Dai et al. (2016). Targeting autophagy to sensitive glioma to temozolomide treatment. J. Exp. Clin. Cancer Res.",
+    "Feng, Liu, Dong et al. (2021). Identification and validation of an autophagy-related signature for predicting survival in lower-grade glioma. Bioengineered",
+    "Ali, Nin, Tam et al. (2011). Role of chaperone mediated autophagy (CMA) in the degradation of misfolded N-CoR protein in non-small cell lung cancer (NSCLC) cells. PLoS ONE",
+    "Roczniak-Ferguson, Petit, Froehlich et al. (2012). The transcription factor TFEB links mTORC1 signaling to transcriptional control of lysosome homeostasis. Sci. Signal.",
+    "Buratta, Tancini, Sagini et al. (2020). Lysosomal Exocytosis, Exosome Release and Secretory Autophagy: The Autophagic- and Endo-Lysosomal Systems Go Extracellular. Int. J. Mol. Sci.",
+    "Sbano, Bonora, Marchi et al. (2017). TFEB-mediated increase in peripheral lysosomes regulates store-operated calcium entry. Sci. Rep.",
+    "Rao, Huynh, Proux-Gillardeaux et al. (2004). Identification of SNAREs involved in synaptotagmin VII-regulated lysosomal exocytosis. J. Biol. Chem.",
+    "Medina, Fraldi, Bouche et al. (2011). Transcriptional activation of lysosomal exocytosis promotes cellular clearance. Dev. Cell",
+    "New, Thomas (2019). Autophagy-dependent secretion: Mechanism, factors secreted, and disease implications. Autophagy",
+    "Fu, Hong, Gong et al. (2022). Identification of a Nomogram with an Autophagy-Related Risk Signature for Survival Prediction in Patients with Glioma. Int. J. Gen. Med.",
+    "Xu, Li, Li et al. (2020). An Autophagy-Related Gene Signature Associated With Clinical Prognosis and Immune Microenvironment in Gliomas. Front. Oncol.",
+    "Corallo, Pastorino, Pantile et al. (2020). Autophagic flux inhibition enhances cytotoxicity of the receptor tyrosine kinase inhibitor ponatinib. J. Exp. Clin. Cancer Res.",
+    "Briceño, Reyes, Sotelo (2003). Therapy of glioblastoma multiforme improved by the antimutagenic chloroquine. Neurosurg. Focus",
+    "Sotelo, Briceño, López-González (2006). Adding chloroquine to conventional treatment for glioblastoma multiforme: A randomized, double-blind, placebo-controlled trial. Ann. Intern. Med.",
+    "Mauthe, Orhon, Rocchi et al. (2018). Chloroquine inhibits autophagic flux by decreasing autophagosome-lysosome fusion. Autophagy",
+    "Shao, Li, Qin et al. (2014). Spautin-1, a novel autophagy inhibitor, enhances imatinib-induced apoptosis in chronic myeloid leukemia. Int. J. Oncol.",
+    "Jiang, Zhang, Chen et al. (2020). Regorafenib induces lethal autophagy arrest by stabilizing PSAT1 in glioblastoma. Autophagy",
+    "Xie, Xie, Xu et al. (2014). Bafilomycin A1 inhibits autophagy and induces apoptosis in MG63 osteosarcoma cells. Mol. Med. Rep.",
+    "Yan, Jiang, Liu et al. (2016). Bafilomycin A1 induces caspase-independent cell death in hepatocellular carcinoma cells via targeting of autophagy and MAPK pathways. Sci. Rep.",
+    "Yaglom, Wang, Li et al. (2018). Cancer cell responses to Hsp70 inhibitor JG-98: Comparison with Hsp90 inhibitors and finding synergistic drug combinations. Sci. Rep.",
+    "Martin, Delligatti, Muntu et al. (2022). Pharmacological inhibition of BAG3-HSP70 with the proposed cancer therapeutic JG-98 is toxic for cardiomyocytes. J. Cell. Biochem.",
+    "Liu, Yang, Ma et al. (2022). Clinical strategies to manage adult glioblastoma patients without MGMT hypermethylation. J. Cancer",
+    "Li, Chen, Xu et al. (2018). Down-regulation of BAG3 inhibits proliferation and promotes apoptosis of glioblastoma multiforme through BAG3/HSP70/HIF-1α signaling pathway. Int. J. Clin. Exp. Pathol.",
+    "Pasillas, Shields, Reilly et al. (2015). Proteomic analysis reveals a role for Bcl2-associated athanogene 3 and major vault protein in resistance to apoptosis in senescent cells by regulating ERK1/2 activation. Mol. Cell. Proteom.",
+    "Shields, Conroy, O’Grady et al. (2018). BAG3 promotes tumour cell proliferation by regulating EGFR signal transduction pathways in triple negative breast cancer. Oncotarget",
+    "Bai, Chen (2020). BAG3 regulates multiple myeloma cell proliferation through FOXM1/Rb/E2F axis. Cancer Gene Ther.",
+    "Wang, Liu, Du et al. (2020). p53-dependent transcriptional suppression of BAG3 protects cells against metabolic stress via facilitation of p53 accumulation. J. Cell. Mol. Med.",
+    "Kakarla, Hur, Kim et al. (2020). Apoptotic cell-derived exosomes: Messages from dying cells. Exp. Mol. Med.",
+    "Diaz-Hidalgo, Altuntas, Rossin et al. (2016). Transglutaminase type 2-dependent selective recruitment of proteins into exosomes under stressful cellular conditions. Biochim. Biophys. Acta",
+    "Pavlakis, Neumann, Stiewe (2020). Extracellular Vesicles: Messengers of p53 in Tumor-Stroma Communication and Cancer Metastasis. Int. J. Mol. Sci.",
+    "Yu, Harris, Levine (2006). The regulation of exosome secretion: A novel function of the p53 protein. Cancer Res.",
+    "Xiao, Li, Fan et al. (2017). Downregulation of SYT7 inhibits glioblastoma growth by promoting cellular apoptosis. Mol. Med. Rep.",
+    "Zhang, Xia, Lin (2018). Identification of the potential oncogenes in glioblastoma based on bioinformatic analysis and elucidation of the underlying mechanisms. Oncol. Rep.",
+    "Guarino, Rubino, Ballabio (2007). The role of epithelial-mesenchymal transition in cancer pathology. Pathology"
+   ]
+  },
+  "PMC8962612.1": {
+   "rows": [
+    {
+     "number": 1,
+     "means": 1,
+     "sentence": "In humans, changes in skin color are often associated with age."
+    },
+    {
+     "number": 11,
+     "means": 10,
+     "sentence": "However, after 30 years of age, the aging process is tied to a 10 to 20 percent per decade decrease in melanin production by melanocytes."
+    },
+    {
+     "number": 22,
+     "means": 21,
+     "sentence": "found that estrogen can promote the transport of melanocytes to keratinocytes, resulting in the formation of chloasma."
+    },
+    {
+     "number": 23,
+     "means": 22,
+     "sentence": "Moreover, estradiol can induce deeper skin pigmentation at a definite concentration."
+    },
+    {
+     "number": 26,
+     "means": 25,
+     "sentence": "Mutations in any genes related to melanin synthesis and metabolic pathway would affect melanin syntheses, such as MC1R, ENDRB, RAB27A, OA1, PMEL17, MLANA, GPNMB, Melastatin1, Aim1, TYR, TRP-1, TRP-2, and MART-1."
+    },
+    {
+     "number": 34,
+     "means": 33,
+     "sentence": "The clean reads were mapped to the duck reference genome (IASCAAS_PekingDuck_PBH1.5, GCF_003850225.1) with Burrows-Wheeler alignment (BWA aln) using the default parameters."
+    },
+    {
+     "number": 40,
+     "means": 39,
+     "sentence": "The evolutionary relations were inferred using the Maximum Likelihood method based on the Hasegawa-Kishino-Yano model."
+    }
+   ],
+   "entries": [
+    "Glogau (1997). Physiologic and structural changes associated with aging skin. Dermatol Clin",
+    "RittiéL (2015). Fisher Natural and sun-induced aging of human skin. Cold Spring Harb Perspect Med",
+    "Chung (2003). Photoaging in Asians. Photodermatol Photoimmunol Photomed",
+    "Peres (2011). Photoaging and chronological aging profile: Understanding oxidation of the skin. J Photochem Photobiol, B",
+    "Gilchrest, Blog, Szabo (1979). Effects of aging and chronic sun exposure on melanocytes in human skin. J Invest Dermatol",
+    "HAWK (1990). Photosensitivity in the elderly. British Journal of Dermatology",
+    "Lin, Fisher (2007). Melanocyte biology and skin pigmentation. Nature",
+    "Wihlmark (1997). Lipofuscin accumulation in cultured retinal pigment epithelial cells causes enhanced sensitivity to blue light irradiation. Free Radic Biol Med",
+    "Szabo (1967). The regional anatomy of the human integument with special reference to the distribution of hair follicles, sweat glands and melanocytes Philosophical Transactions of the Royal Society of London. Series B Biological Sciences",
+    "Snell, Bischitz (1963). The melanocytes and melanin in human abdominal wall skin: asurvey made at diffenent ages in both sexes and during pregnancy. J Anat",
+    "Ortonne (1990). Pigmentary changes of the ageing skin. Br J Dermatol",
+    "Costin, Hearing (2007). Human skin pigmentation: melanocytes modulate skin color in response to stress. Faseb j",
+    "Tsatmali, Ancans, Thody (2002). Melanocyte function and its control by melanocortin peptides. J Histochem Cytochem.",
+    "Rouzaud (2005). MC1R and the response of melanocytes to ultraviolet radiation. Mutation Research/Fundamental and Molecular Mechanisms of Mutagenesis",
+    "Thody, Graham (1998). Does alpha-MSH have a role in regulating skin pigmentation in humans?. Pigment Cell Res",
+    "Goodman, Bercovich (2008). Melanin directly converts light for vertebrate metabolic use Heuristic thoughts on birds Icarus and dark human skin. Medical hypotheses.",
+    "Lerner (2009). Metabolism of phenylalanine and tyrosine. Advances in Enzymology",
+    "Maddodi, Jayanthy, Setaluri (2012). Shining light on skin pigmentation the darker and the brighter side of effects of UV radiation. Photochem Photobiol",
+    "Hitselberger, Schleicher, Beattie (1988). Effects of estradiol on estrogen receptor, progesterone receptor, and tyrosinase in hamster melanoma transplanted into athymic mice. Cancer Res",
+    "Jee (1994). Effects of estrogen and estrogen receptor in normal human melanocytes. Biochem Biophys Res Commun",
+    "Kim (2012). PDZK1 upregulation in estrogen-related hyperpigmentation in melasma. J Invest Dermatol",
+    "Maranduca (2019). Synthesis and physiological implications of melanic pigments. Oncol Lett",
+    "Scherer, Kumar (2010). Genetics of pigmentation in skin cancer a review. Mutat Res",
+    "Carreira (2006). Mitf regulation of Dia1 controls melanoma proliferation and invasiveness. Genes Dev",
+    "Vachtenheim (2010). Borovanský, \"Transcription physiology\" of pigment formation in melanocytes: Central role of MITF. Exp Dermatol",
+    "Herr (1988). The POU domain: a large conserved region in the mammalian pit-1, oct-1, oct-2, and Caenorhabditis elegans unc-86 gene products. Genes Dev",
+    "Besch, Berking (2014). POU transcription factors in melanocytes and melanoma. Eur J Cell Biol",
+    "Wan, Hu, He (2011). Regulation of melanocyte pivotal transcription factor MITF by some other transcription factors. Molecular and cellular biochemistry",
+    "Rawlings (2006). Ethnic skin types: are there differences in skin structure and function?. Int J Cosmet Sci",
+    "Brenner, Hearing (2008). The protective role of melanin against UV damage in human skin. Photochem Photobiol",
+    "Sturm (2009). Molecular genetics of human pigmentation diversity. Hum Mol Genet",
+    "Patel, Jain (2012). NGS QC Toolkit: A Toolkit for Quality Control of Next Generation Sequencing Data. PLOS ONE",
+    "Li, Durbin (2009). Fast and accurate short read alignment with Burrows-Wheeler transform. Bioinformatics",
+    "DePristo (2011). A framework for variation discovery and genotyping using next-generation DNA sequencing data. Nat Genet",
+    "Danecek (2011). The variant call format and VCFtools. Bioinformatics",
+    "Kang (2010). Variance component model to account for sample structure in genome-wide association studies. Nat Genet",
+    "Eisen (1998). Cluster analysis and display of genome-wide expression patterns. Proc Natl Acad Sci",
+    "Kumar, Stecher, Tamura (2016). Mega7 molecular evolutionary genetics analysis version 7 0 for bigger datasets. Molecular biology and evolution",
+    "Hasegawa, Kishino, Yano (1985). Dating of the human-ape splitting by a molecular clock of mitochondrial DNA. Journal of Molecular Evolution",
+    "Felsenstein (1985). confidence limits on phylogenies: an approach using the bootstrap. Evolution",
+    "du Sert (2020). Reporting animal research: Explanation and elaboration for the ARRIVE guidelines 2 0. PLOS Biology",
+    "Zhou (2018). An intercross population study reveals genes associated with body size and plumage color in ducks. Nat Commun"
+   ]
+  },
+  "PMC12536622.1": {
+   "rows": [
+    {
+     "number": 7,
+     "means": 7,
+     "sentence": "Although several investigational drugs for MASLD have shown promise in clinical trials, obtaining FDA approval remains challenging."
+    },
+    {
+     "number": 24,
+     "means": 20,
+     "sentence": "PPIs and H2RAs were included specifically because of their widespread use in patients with advanced liver disease and their potential impact on the gut–liver axis, including associations with bacterial translocation and altered microbiota, which may influence liver-related complications."
+    },
+    {
+     "number": 26,
+     "means": 22,
+     "sentence": "These criteria included intracranial bleeding, gastrointestinal bleeding, and other critical site bleeding, with detailed descriptions all provided in Supplementary Table 3."
+    },
+    {
+     "number": 18,
+     "means": 14,
+     "sentence": "In contrast, the long-term effects of daily aspirin use in MASLD remain poorly defined, particularly regarding all-cause mortality and liver-related complications."
+    },
+    {
+     "number": 20,
+     "means": 16,
+     "sentence": "A recent randomized clinical trial reported that six months of daily low-dose aspirin substantially reduced hepatic fat content in MASLD patients compared to placebo."
+    },
+    {
+     "number": 19,
+     "means": 15,
+     "sentence": "Beyond ICD codes, we incorporate BMI, blood pressure, and laboratory data to ensure a more metabolically homogeneous MASLD cohort."
+    },
+    {
+     "number": 18,
+     "means": 14,
+     "sentence": "One study reported a significantly lower HCC risk in individuals using aspirin for ≥3 years compared to those with short-term use (<1 year)."
+    },
+    {
+     "number": 40,
+     "means": 40,
+     "sentence": "To mitigate immortal time bias, we matched index dates and balanced baseline clinical characteristics (Figure 1), an approach recognized as an effective method to reduce this bias and ensure comparability between groups."
+    }
+   ],
+   "entries": [
+    "Rinella, Lazarus, Ratziu (2023). A multisociety Delphi consensus statement on new fatty liver disease nomenclature. J Hepatol",
+    "Malhi, Brown, Lim (2023). Precipitous changes in nomenclature and definitions-NAFLD becomes SLD: implications for and expectations of AASLD journals. Hepatology",
+    "Ebrahimi, Hagström, Sun (2023). Familial coaggregation of MASLD with hepatocellular carcinoma and adverse liver outcomes: nationwide multigenerational cohort study. J Hepatol",
+    "Riazi, Azhari, Charette (2022). The prevalence and incidence of NAFLD worldwide: a systematic review and meta-analysis. Lancet Gastroenterol Hepatol",
+    "Huang, Singal, Kono (2022). Changing global epidemiology of liver cancer from 2010 to 2019: NASH is the fastest growing cause of liver cancer. Cell Metab",
+    "Loomba, Wong (2024). Implications of the new nomenclature of steatotic liver disease and definition of metabolic dysfunction-associated steatotic liver disease. Aliment Pharmacol Ther",
+    "Ferguson, Finck (2021). Emerging therapeutic approaches for the treatment of NAFLD and type 2 diabetes mellitus. Nat Rev Endocrinol",
+    "Harrison, Bedossa, Guy (2024). A Phase 3, randomized, controlled trial of Resmetirom in NASH with liver fibrosis. N Engl J Med",
+    "Kokkorakis, Boutari, Hill (2024). Resmetirom, the first approved drug for the management of metabolic dysfunction-associated steatohepatitis: trials, opportunities, and challenges. Metabolism",
+    "Skriver, Maltesen, Dehlendorff (2024). Long-term aspirin use and cancer risk: a 20-year cohort study. J Natl Cancer Inst",
+    "Nafisi, Støer, Veierød (2024). Low-dose aspirin and prevention of colorectal cancer: evidence from a Nationwide Registry-Based Cohort in Norway. Am J Gastroenterol",
+    "Malehmir, Pfister, Gallage (2019). Platelet GPIbalpha is a mediator and potential interventional target for NASH and subsequent liver cancer. Nat Med",
+    "Simon, Henson, Osganian (2019). Daily aspirin use associated with reduced risk for fibrosis progression in patients with nonalcoholic fatty liver disease. Clin Gastroenterol Hepatol",
+    "Vell, Krishnan, Wangensteen (2023). Aspirin is associated with a reduced incidence of liver disease in men. Hepatol Commun",
+    "Simon, Wilechansky, Stoyanova (2024). Aspirin for metabolic dysfunction-associated steatotic liver disease without cirrhosis: a randomized clinical trial. JAMA",
+    "Lee, Hsu, Ho (2023). Daily aspirin associated with a reduced risk of hepatocellular carcinoma in patients with non-alcoholic fatty liver disease: a population-based cohort study. EClinicalMedicine",
+    "Wang, Wu, Lee (2024). Incidences, risk factors, and clinical correlates of severe QT prolongation after the use of quetiapine or haloperidol. Heart Rhythm",
+    "Shao, Chan, Kao Yang (2019). The Chang Gung Research Database—a multi-institutional electronic medical records database for real-world epidemiological studies in Taiwan. Pharmacoepidemiol Drug Saf",
+    "Almuwaqqat, Hui, Liu (2024). Long-Term Body Mass Index variability and adverse cardiovascular outcomes. JAMA Netw Open",
+    "Jackson, Goodrich, Maxan (2016). Proton pump inhibitors alter the composition of the gut microbiota. Gut",
+    "Petroff, Blank, Newsome (2021). Assessment of hepatic steatosis by controlled attenuation parameter using the M and XL probes: an individual patient data meta-analysis. Lancet Gastroenterol Hepatol",
+    "Jun, Lix, Durand (2017). Comparative safety of direct oral anticoagulants and warfarin in venous thromboembolism: multicentre, population based, observational study. BMJ",
+    "Machado, Cortez-Pinto (2013). Non-invasive diagnosis of non-alcoholic fatty liver disease. A critical appraisal. J Hepatol",
+    "Kotronen, Peltonen, Hakkarainen (2009). Prediction of non-alcoholic fatty liver disease and liver fat using metabolic and genetic factors. Gastroenterology",
+    "Lee, Kim, Kim (2010). Hepatic steatosis index: a simple screening tool reflecting nonalcoholic fatty liver disease. Dig Liver Dis",
+    "Angulo, Hui, Marchesini (2007). The NAFLD fibrosis score: a noninvasive system that identifies liver fibrosis in patients with NAFLD. Hepatology",
+    "Harrison, Oliver, Arnold (2008). Development and validation of a simple NAFLD clinical scoring system for identifying patients without advanced disease. Gut",
+    "Armstrong, Rowe (2015). Editorial: would an aspirin a day keep NAFLD and its complications away?. Aliment Pharmacol Ther",
+    "Lee, Chung, Lee (2017). Antiplatelet therapy and the risk of hepatocellular carcinoma in chronic hepatitis B patients on antiviral treatment. Hepatology",
+    "Sitia, Aiolfi, Di Lucia (2012). Antiplatelet therapy prevents hepatocellular carcinoma and improves survival in a mouse model of chronic hepatitis B. Proc Natl Acad Sci USA",
+    "Simon, Duberg, Aleman (2020). Association of aspirin with hepatocellular carcinoma and liver-related mortality. N Engl J Med",
+    "Jang, Lee, Moon (2022). Aspirin use and risk of hepatocellular carcinoma in patients with chronic hepatitis B with or without cirrhosis. Hepatology",
+    "Lee, Hsu, Tseng (2019). Association of daily aspirin therapy with risk of hepatocellular carcinoma in patients with chronic Hepatitis B. JAMA Intern Med",
+    "Zhou, Zhang, Sun (2022). Systematic review and meta-analysis: association of aspirin with incidence of hepatocellular carcinoma. Front Pharmacol",
+    "Liu, Ren, Xu (2022). Association of aspirin and nonaspirin NSAIDs therapy with the incidence risk of hepatocellular carcinoma: a systematic review and meta-analysis on cohort studies. Eur J Cancer Prev",
+    "Bian, Bian, Li (2024). Aspirin in patients with viral hepatitis: systematic review and meta-analysis of observational studies. J Gastrointest Cancer",
+    "Cadroy, Bossavy, Thalamas (2000). Early potent antithrombotic effect with combined aspirin and a loading dose of clopidogrel on experimental arterial thrombogenesis in humans. Circulation",
+    "Senzolo, Garcia-Tsao, García-Pagán (2021). Current knowledge and management of portal vein thrombosis in cirrhosis. J Hepatol",
+    "Loffredo, Pastori, Farcomeni (2017). Effects of anticoagulants in patients with cirrhosis and portal vein thrombosis: a systematic review and meta-analysis. Gastroenterology",
+    "Wu, Yeh, Chen (2024). Syphilis and cardiovascular risk: a Taiwanese registry. Eur Heart J",
+    "Patel, Guzman, Lin (2018). Utilization of aspirin and statin in management of coronary artery disease in patients with cirrhosis undergoing liver transplant evaluation. Liver Transpl",
+    "McNeil, Wolfe, Woods (2018). Effect of aspirin on cardiovascular events and bleeding in the healthy elderly. N Engl J Med",
+    "Ha, Yim, Karagozian (2023). Mortality and liver-related events in lean versus non-lean nonalcoholic fatty liver disease: a systematic review and meta-analysis. Clin Gastroenterol Hepatol",
+    "Yoon, Park, Hong (2025). Distinct characteristics of MetALD (metabolic dysfunction-associated steatotic liver disease with greater alcohol consumption) in the general population. Hepatol Res",
+    "Zheng, Sechi, Navarese (2024). Metabolic dysfunction-associated steatotic liver disease and cardiovascular risk: a comprehensive review. Cardiovasc Diabetol"
+   ]
+  },
+  "PMC12381539.1": {
+   "rows": [
+    {
+     "number": 1,
+     "means": 1,
+     "sentence": "In 2023, a total of 185,000 Australians aged ≥65 years lived in residential aged care homes."
+    },
+    {
+     "number": 15,
+     "means": 15,
+     "sentence": "However, research has identified that appropriately trained staff are often required to enable the effective use of technology in aged care."
+    },
+    {
+     "number": 34,
+     "means": 33,
+     "sentence": "Previous work has argued that creativity can be required when providing enriching technology-mediated activities in care homes."
+    },
+    {
+     "number": 36,
+     "means": 35,
+     "sentence": "It can be difficult to provide stimulating physical activities in residential aged care because of high rates of impairment among the residents."
+    },
+    {
+     "number": 41,
+     "means": 40,
+     "sentence": "It was also perceived as beneficial for the residents who participated as “active audience members”, observing while others engaged with the Tovertafel."
+    },
+    {
+     "number": 34,
+     "means": 33,
+     "sentence": "They also point to a positive feature of the Tovertafel games, whereby the open-ended design of most games allows for creative facilitation by the staff."
+    },
+    {
+     "number": 48,
+     "means": 47,
+     "sentence": "Alternatively, training could focus on developing the key competencies of the staff required for facilitation (particularly communication skills), allowing them to facilitate a range of activities."
+    },
+    {
+     "number": 49,
+     "means": 48,
+     "sentence": "Therefore, we recommend that staff receive general communication partner training, which can equip people with the skills required to respond effectively to the needs of the residents and to facilitate communication strategies."
+    }
+   ],
+   "entries": [
+    "Older AustraliansAustralian Institute of Health and Welfare2025-10-11 https://www.aihw.gov.au/reports/older-people/older-australians/contents/aged-care",
+    "Monro, Mackenzie, O'Loughlin et al. (2023). 'I could no longer cope at home': experiences of clients and families in residential aged care within the context of Australia's aged care reforms. Australas J Ageing",
+    "Scott, Raynor, Dare et al. (2024). Improving the transition of older adults into residential aged care: a scoping review. Clin Gerontol",
+    "Health promotion glossary of terms 2021World Health Organization20212025-05-29 https://www.who.int/publications/i/item/9789240038349",
+    "Siette, Dodds, Surian et al. (2022). Social interactions and quality of life of residents in aged care facilities: a multi-methods study. PLoS One",
+    "Miller (2017). Beyond bingo: a phenomenographic exploration of leisure in aged care. J Leis Res",
+    "Tak, Kedia, Tongumpun et al. (2015). Activity engagement: perspectives from nursing home residents with dementia. Educ Gerontol",
+    "Thach, Lederman, Waycott (2023). Key considerations for the design of technology for enrichment in residential aged care: an ethnographic study. Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+    "Tierney, Beattie (2020). Enjoyable, engaging and individualised: a concept analysis of meaningful activity for older adults with dementia. Int J Older People Nurs",
+    "Thomas, O'Connell, Gaskin (2013). Residents' perceptions and experiences of social interaction and participation in leisure activities in residential aged care. Contemp Nurse",
+    "Waycott, Zhao, Kelly et al. (2022). Technology-mediated enrichment in aged care: survey and interview study. JMIR Aging",
+    "Muñoz, Pedell, Sterling (2022). Evaluating engagement in technology-supported social interaction by people living with dementia in residential care. ACM Trans Comput Hum Interact",
+    "Wilding, Barbosa Neves, Waycott et al. (2024). Introducing virtual reality to older adults: a qualitative analysis of a co-design innovation with care staff. Arch Gerontol Geriatr",
+    "Hodge, Balaam, Hastings et al. (2018). Exploring the design of tailored virtual reality experiences for people with dementia. Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+    "Waycott, Kelly, Baker et al. (2022). The role of staff in facilitating immersive virtual reality for enrichment in aged care: an ethic of care perspective. Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems",
+    "Hegney, Rees, Osseiran-Moisson et al. (2019). Perceptions of nursing workloads and contributing factors, and their impact on implicit care rationing: A Queensland, Australia study. J Nurs Manag",
+    "Kelly, Xing, Baker et al. (2024). \"More than just holding the iPad\": family members' perspectives on the work of video calling in aged care. Proc ACM Hum Comput Interact",
+    "Cavenett, Baker, Waycott et al. (2018). Deploying new technology in residential aged care: staff members' perspectives. Proceedings of the 30th Australian Conference on Computer-Human Interaction",
+    "Zhao, Steven, Jenny (2020). Challenges of deploying VR in aged care: a two-phase exploration study. Proceedings of the 32nd Australian Conference on Human-Computer Interaction",
+    "The power of purposeful playTover2024-10-22 https://www.tover.care/au/",
+    "Good, Omisade, Ancient et al. (2019). The use of interactive tables in promoting wellbeing in specific user groups. Proceedings of the 5th International Conference on Human Aspects of IT for the Aged Population, Held as Part of the 21st HCI International Conference",
+    "Talman, Gustafsson (2020). Evaluation of Tovertafel UP. Academy of Health, Care and Social Welfare",
+    "Why is research so important?Tover2024-10-22 https://www.tover.care/au/research",
+    "Bruil, Adriaansen, Groothuis et al. (2018). [Quality of life of nursing home residents with dementia before, during and after playing with a magic table]. Tijdschr Gerontol Geriatr",
+    "Kelly, Cheng, McKay et al. (2021). “It’s about missing much more than the people”: how students use digital technologies to alleviate homesickness. Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+    "Kelly, Xing, Baker et al. (2023). Video calls as a replacement for family visits during lockdowns in aged care: interview study with family members. JMIR Aging",
+    "Baker, Waycott, Robertson et al. (2020). Evaluating the use of interactive virtual reality technology with older adults living in residential aged care. Inf Process Manag",
+    "Meyer, Ogrin, Golenko et al. (2022). A codesigned fit-for-purpose implementation framework for aged care. J Eval Clin Pract",
+    "Spilsbury, Haunch, Hodge et al. (2024). The opportunities and challenges of conducting observational research in care homes: what a researcher brings, does, and leaves behind?. J Long Term Care",
+    "Braun, Clarke (2022). Thematic Analysis: A Practical Guide. Thematic Analysis: A Practical Guide",
+    "Terry, Hayfield (2021). Essentials of Thematic Analysis. Essentials of Thematic Analysis",
+    "Braun, Clarke (2020). One size fits all? What counts as quality practice in (reflexive) thematic analysis?. Qual Res Psychol",
+    "Müller, Neufeldt, Randall et al. (2012). ICT-development in residential care settings: sensitizing design to the life circumstances of the residents of a care home. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "Waycott, Davidson, Baker et al. (2022). Supporting creativity in aged care: lessons from group singing, music therapy, and immersive virtual reality programs. Proceedings of the 34th Australian Conference on Human-Computer Interaction",
+    "Gerling, Mandryk, Linehan (2015). Long-term use of motion-based video games in care home settings. Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems",
+    "Dahl, Löfström (2018). Supporting social interaction in care environments: exploring stakeholder perspectives on the potential of interactive technology. Int J Hum Comput Interact",
+    "Barbosa Neves, Sanders, Kokanović (2019). \"It's the worst bloody feeling in the world\": experiences of loneliness and social isolation among older people living in care homes. J Aging Stud",
+    "Blythe, Wright, Bowers et al. (2010). Age and experience: ludic engagement in a residential care setting. Proceedings of the 8th ACM Conference on Designing Interactive Systems",
+    "Gaver, Boucher, Bowers et al. (2011). The photostroller: supporting diverse care home residents in engaging with the world. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "Downs, Frank, Wally (2015). Differentiated participation in social videogaming. Proceedings of the Annual Meeting of the Australian Special Interest Group for Computer Human Interaction",
+    "Henkel, Kris, Birney et al. (2017). The functions and value of reminiscence for older adults in long-term residential care facilities. Memory",
+    "Baker, Kelly, Waycott et al. (2021). School's back: scaffolding reminiscence in social virtual reality with older adults. Proc ACM Hum Comput Interact",
+    "Porock, Cain, Young et al. (2025). The careful project: evaluating the acceptability of local virtual reality experiences as a leisure activity for residents in aged care. Australas J Ageing",
+    "Webber, Baker, Waycott (2021). Virtual visits: reminiscence in residential aged care with digital mapping technologies. Australas J Ageing",
+    "Cooney, O'Shea, Casey et al. (2013). Developing a structured education reminiscence-based programme for staff in long-stay care facilities in Ireland. J Clin Nurs",
+    "Perion (2021). Tovertafel: evaluating the benefits of a novel multi-sensory intervention for nursing home residents with dementia [thesis]. The University of Toledo",
+    "Bennett, von Treuer, McCabe et al. (2020). Resident perceptions of opportunity for communication and contribution to care planning in residential aged care. Int J Older People Nurs",
+    "Burton, Shrubsole, Manchha et al. (2025). Communication partner training for aged-care workers: a scoping review. Int J Lang Commun Disord",
+    "Benoit-Dubé, Jean, Aguilar et al. (2023). What facilitates the acceptance of technology to promote social participation in later life? A systematic review. Disabil Rehabil Assist Technol"
+   ]
+  },
+  "PMC10264214.1": {
+   "rows": [
+    {
+     "number": 3,
+     "means": 3,
+     "sentence": "Recently, the European Medicines Agency (EMA) recognized registers as important tools to support regulatory decision-making on medical products."
+    },
+    {
+     "number": 18,
+     "means": 19,
+     "sentence": "In line with the aim of creating an organized multicentre structure to collect data on all Italian MS patients, currently 162 centres have joined the Register, covering about 58% of the estimated 130,000 Italian pwMS."
+    },
+    {
+     "number": 18,
+     "means": 19,
+     "sentence": "Graphically, these indicators are represented as an eight-point figure, each peak representing one of the above indicators, with a scale from 1 to 5 to assess the quality scores based on quintile distribution: 5 points > 80% and ≤ 100%; 4 points > 60% and ≤ 80%; 3 points > 40% and ≤ 60%; 2 points > 20% and ≤ 40%, and 1 point > 0%; ≤ 20%."
+    },
+    {
+     "number": 32,
+     "means": 33,
+     "sentence": "No data on patients reported outcomes are collected in the I-MS&RD Register; another project supported by FISM is collecting these data."
+    },
+    {
+     "number": 3,
+     "means": 3,
+     "sentence": "The validity and reliability of results from the registers may be limited by missing data, selection bias or data quality not evaluated or adequately controlled."
+    },
+    {
+     "number": 34,
+     "means": 35,
+     "sentence": "The Danish Multiple Sclerosis Registry guarantees completeness of data with a regular link with other registers, validity with an integrated data verification tool in the collection software, and monthly feedback to the reporting clinics on the quality indicators, and the plausibility and consistency of data within a dataset and within the longitudinal data of one patient."
+    },
+    {
+     "number": 35,
+     "means": 36,
+     "sentence": "More than 50 research projects are now using the Register data, addressing significant research questions."
+    },
+    {
+     "number": 36,
+     "means": 37,
+     "sentence": "A reliable identification of transition to secondary progressive (SP) MS remains challenging."
+    }
+   ],
+   "entries": [
+    "Hoeijmakers, Beck, Wouters et al. (2018). National quality registries: how to improve the quality of data. J Thorac Dis",
+    "Pop, Fetica, Blaga (2019). The role of medical registries, potential applications and limitations. Med Pharm Rep",
+    "EMA. Guideline on registry-based studies. European Medicines Agency. Published October 15, 2021. Accessed July 12, 2022. https://www.ema.europa.eu/en/guideline-registry-based-studies-0",
+    "Harrison DM (2014) In the clinic. Multiple sclerosis. Ann Intern Med. 160(7):ITC4–2-ITC4–18; quiz ITC4–16. 10.7326/0003-4819-160-7-201404010-0100410.7326/0003-4819-160-7-201404010-0100424763702",
+    "Lublin, Reingold, Cohen (2014). Defining the clinical course of multiple sclerosis. Neurology",
+    "Guidelines of the Italian Society of Neurology for diagnosis and treatment of MS [published on the Italian National Institute of Health site.",
+    "Montalban, Gold, Thompson (2018). ECTRIMS/EAN guideline on the pharmacological treatment of people with multiple sclerosis. Mult Scler Houndmills Basingstoke Engl",
+    "Ghezzi (2018). European and American guidelines for multiple sclerosis treatment. Neurol Ther",
+    "Ezabadi, Sahraian, Maroufi et al. (2022). Global assessment of characteristics of multiple sclerosis registries; a systematic review. Mult Scler Relat Disord",
+    "Cohen, Trojano, Mowry et al. (2020). Leveraging real-world data to investigate multiple sclerosis disease behavior, prognosis, and treatment. Mult Scler Houndmills Basingstoke Engl",
+    "Confavreux, Compston, Hommes et al. (1992). EDMUS, a European database for multiple sclerosis. J Neurol Neurosurg Psychiatry",
+    "Butzkueven, Chapman, Cristiano (2006). MSBase: an international, online registry and platform for collaborative outcomes research in multiple sclerosis. Mult Scler Houndmills Basingstoke Engl",
+    "Trojano, Paolicelli, Lepore (2006). Italian multiple sclerosis database network. Neurol Sci Off J Ital Neurol Soc Ital Soc Clin Neurophysiol",
+    "Myhr, Grytten, Aarseth (2012). The Norwegian Multiple Sclerosis Registry and Biobank. Acta Neurol Scand Suppl",
+    "Flachenecker, Buckow, Pugliatti (2014). Multiple sclerosis registries in Europe - results of a systematic survey. Mult Scler Houndmills Basingstoke Engl",
+    "Hillert, Stawiarz (2015). The Swedish MS registry – clinical support tool and scientific resource. Acta Neurol Scand",
+    "Koch-Henriksen, Magyari, Laursen (2015). Registers of multiple sclerosis in Denmark. Acta Neurol Scand",
+    "EMA. Patient registries. European Medicines Agency. Published September 17, 2018. Accessed July 12, 2022. https://www.ema.europa.eu/en/human-regulatory/post-authorisation/patient-registries",
+    "Trojano, Bergamaschi, Amato (2019). The Italian multiple sclerosis register. Neurol Sci",
+    "Miksad, Abernethy (2018). Harnessing the power of real-world evidence (RWE): a checklist to ensure regulatory-grade data quality. Clin Pharmacol Ther",
+    "Gliklich, Leavy (2020). Assessing real-world data quality: the application of patient registry quality criteria to real-world data and real-world evidence. Ther Innov Regul Sci",
+    "MedDRA. Literature | MedDRA. Accessed July 12, 2022. https://www.meddra.org/literature",
+    "Ministero della Salute. Manuale ICD-9-CM versione italiana 2007. Accessed July 13, 2022. https://www.salute.gov.it/portale/documentazione/p6_2_2_1.jsp?lingua=italiano&id=2251",
+    "Eurocat. European platform on rare disease registration. Accessed July 12, 2022. https://eu-rd-platform.jrc.ec.europa.eu",
+    "Farmadati. Farmadati Italia - Banca Dati del Farmaco, Parafarmaco e Dispositivo Medico. Accessed July 12, 2022. https://www.farmadati.it/",
+    "AISM. SOP Manual of Procedures (MOP) for Italian multiple sclerosis register and related disorders (Version 01–15/07/2021). Accessed July 12, 2022. https://registroitalianosm.it/index.php?page=docprogetto",
+    "Glaser, Stahmann, Meissner (2019). Multiple sclerosis registries in Europe - an updated mapping survey. Mult Scler Relat Disord",
+    "Portaccio, Bellinvia, Fonderico (2022). Progression is independent of relapse activity in early multiple sclerosis: a real-life cohort study. Brain",
+    "Ziemssen, Hillert, Butzkueven (2016). The importance of collecting structured clinical information on multiple sclerosis. BMC Med",
+    "MS International Federation. Putting people with MS at the heart of research. MS International Federation. Accessed January 17, 2023. https://www.msif.org/research/challenges-of-ms-research/ms-registries-putting-people-with-ms-at-the-heart-of-research/",
+    "Trojano, Kalincik, Iaffaldano et al. (2022). Interrogating large multiple sclerosis registries and databases: what information can be gained?. Curr Opin Neurol",
+    "AISM. Barometro sclerosi multipla Italia. Accessed July 12, 2022. https://agenda.aism.it/2022/",
+    "Brichetto, Zaratin (2020). Measuring outcomes that matter most to people with multiple sclerosis: the role of patient-reported outcomes. Curr Opin Neurol",
+    "Alping, Piehl, Langer-Gould et al. (2019). Validation of the Swedish multiple sclerosis register. Epidemiol Camb Mass",
+    "Magyari, Joensen, Laursen et al. (2021). The Danish multiple sclerosis registry. Brain Behav",
+    "AISM. Projects - Registro Italiano Sclerosi Multipla. Accessed July 13, 2022. https://registroitalianosm.it/index.php?page=progetticorrelati",
+    "Vollmer, Nair, Williams et al. (2021). Multiple sclerosis phenotypes as a continuum: the role of neurologic reserve. Neurol Clin Pract",
+    "Iaffaldano, Lucisano, Guerra (2022). Towards a validated definition of the clinical transition to secondary progressive multiple sclerosis: a study from the Italian MS register. Mult Scler Houndmills Basingstoke Engl",
+    "Iaffaldano, Lucisano, Caputo (2021). Long-term disability trajectories in relapsing multiple sclerosis patients treated with early intensive or escalation treatment strategies. Ther Adv Neurol Disord",
+    "Concato, Corrigan-Curay (2022). Real-world evidence - where are we now?. N Engl J Med",
+    "Nelson, Dixon-Woods, Batalden (2016). Patient focused registries can improve health, care, and science. BMJ",
+    "Steinemann, Kuhle, Calabrese (2018). The Swiss multiple sclerosis registry (SMSR): study protocol of a participatory, nationwide registry to promote epidemiological and patient-centered MS research. BMC Neurol",
+    "Teljas, Boström, Marrie (2021). Validating the diagnosis of multiple sclerosis using Swedish administrative data in Värmland County. Acta Neurol Scand",
+    "Blaschke, Ellenberger, Flachenecker (2022). Time to diagnosis in multiple sclerosis: Epidemiological data from the German Multiple Sclerosis Registry. Mult Scler Houndmills Basingstoke Engl"
+   ]
+  },
+  "PMC9504786.1": {
+   "left out": "the repaired program does not report this paper",
+   "rows": [
+    {
+     "number": 4,
+     "means": 4,
+     "sentence": "The probe’s current–voltage characteristic curves can be used to calculate the plasma properties, such as electron temperature and electron density, under the assumption of a Maxwellian velocity distribution."
+    },
+    {
+     "number": 1,
+     "means": 1,
+     "sentence": "Nonthermal plasma has gained a broad interest and is used extensively for surface activation or modification, due to the ions, atoms, and molecules are relatively cold and do not cause any thermal damage to the materials surfaces."
+    },
+    {
+     "number": 30,
+     "means": 27,
+     "sentence": "Additionally, the edge effect causes the Te decreases at the electrode’s edge to be more pronounced than they are at the center."
+    },
+    {
+     "number": 35,
+     "means": 32,
+     "sentence": "The area under the curve of the elastic region AB represents the tensile resilience (RT) as in:"
+    },
+    {
+     "number": 40,
+     "means": 37,
+     "sentence": "Then, more electrons are repelled from the sample, and the positive ions are accelerated towards it."
+    },
+    {
+     "number": 45,
+     "means": 42,
+     "sentence": "Additionally, the etching procedure may be used with the activation procedure for L < R to clean the Ihram cotton fabric surface by bombarding the sample with ions, which eliminates impurities and pollutants."
+    },
+    {
+     "number": 46,
+     "means": 43,
+     "sentence": "Furthermore, the activation process was associated with dusty plasma because there was more scattering due to the greater separation between the two electrodes as in L > R case."
+    },
+    {
+     "number": 47,
+     "means": 44,
+     "sentence": "Due to its high ablation efficiency and chemical inertness with the surface material, argon discharge can change the mechanical properties of textile surfaces."
+    }
+   ],
+   "entries": [
+    "Phelps (2001). Abnormal glow discharges in Ar: Experiments and models. Plasma Sources Sci. Technol.",
+    "Nasser (1971). Fundamentals of Gaseous Ionization and Plasma Electronics. Fundamentals of Gaseous Ionization and Plasma Electronics",
+    "Ghimire, Lee, Mumtaz et al. (2018). Scavenging effects of ascorbic acid and mannitol on hydroxyl radicals generated inside water by an atmospheric pressure plasma jet. AIP Adv.",
+    "Domonkos, Tichá, Trejbal et al. (2021). Applications of Cold Atmospheric Pressure Plasma Technology in Medicine, Agriculture and Food Industry. Appl. Sci.",
+    "Limanowski, Yan, Li et al. (2022). Preclinical Cold Atmospheric Plasma Cancer Treatment. Cancers",
+    "Richards (1984). Energies of particles at the cathode of a glow discharge. Vacuum",
+    "Galaly, Zahran (2013). Inactivation of bacteria using combined effects of magnetic field, low pressure and ultra low frequency plasma discharges (ULFP). J. Phys. Conf. Ser.",
+    "Spasojević, Steflekova, Šišović et al. (2012). Electric field distribution in the cathode-Fall region of an abnormal glow discharge in hydrogen: Experiment and theory. Plasma Sources Sci. Technol.",
+    "Parthasarathi, Thilagavathi (2015). Development of plasma enhanced antiviral surgical gown for healthcare workers. Fash. Text.",
+    "Galaly, Elakshar, Khedr (2013). Study of the Etching Processes of Si [1 0 0] Wafer Using Ultra Low Frequency Plasma. Mater. Sci. Forum",
+    "Chen, Garcia, Arumugaswami et al. (2020). Cold atmospheric plasma for SARS-CoV-2 inactivation. Phys. Fluids",
+    "Zhang, Guo, Chang et al. (2022). In-Duct grating-Like dielectric barrier discharge system for air disinfection. J. Hazard. Mater.",
+    "Morris, Murray (2020). Modeling the effect of weave structure and fabric thread density on the barrier effectiveness of woven surgical gowns Medical textiles. Text. Prog.",
+    "Rani, Sarma, Sarma (2017). Plasma sputtering process of copper on polyester/silk blended fabrics for preparation of multifunctional properties. Vacuum",
+    "Galaly (2021). The Effect of Different Cathode Configurations of the Plasma Cell on the Ion Velocity Distribution Function. IEEE Trans. Plasma Sci.",
+    "Asghar, Galaly (2021). The influence of different plasma cell discharges on the performance quality of surgical gown samples. Materials",
+    "Prakash, Sarma, Gopi et al. (2015). Surface and moisture characteristics of jute using a D.C. glow discharge argon plasma. Instrum. Sci. Technol.",
+    "Raizer (1999). Gas Discharge Physics. Gas Discharge Physics",
+    "Von Engel (1964). Ionized Gases. Ionized Gases",
+    "Lieberman, Lichtenberg (1994). Principles of Plasma Discharges for Materials Processing. Principles of Plasma Discharges for Materials Processing",
+    "Von Engel, Bickerton (1956). The Positive Column in a Longitudinal Magnetic Field. Proc. Phys. Society. Sect. B",
+    "Alexander (2011). Plasma Physics. Plasma Physics",
+    "Chen (1974). Introduction to Plasma Physics. Introduction to Plasma Physics",
+    "Fruchtman (2009). Ambipolar and nonambipolar cross-field diffusions. Plasma Sources Sci. Technol.",
+    "Hutchinson (1990). Principles of Plasma Diagnostics. Principles of Plasma Diagnostics",
+    "Huba (2011). Plasma Formulary. Plasma Formulary",
+    "Clement, Held, Soulem (2002). Polystyrene thin films treatment under DC pulsed discharges conditions in nitrogen-Argon and oxygen-Argon mixtures. Eur. Phys. J. Appl. Phys.",
+    "Druyvesteyn, Penning (1940). The Mechanism of Electrical Discharges in Gases of Low Pressure Reviews of Modern Physics. The Mechanism of Electrical Discharges in Gases of Low Pressure Reviews of Modern Physics",
+    "Rida Galaly, Van Oost (2019). Comparison between Theoretical and Experimental Radial Electron Temperature Profiles in a Low Density Weakly Ionized Plasma. J. Mod. Phys.",
+    "von Engel, Corrigan (1958). The Excitation of Helium by Electrons of Low Energy. Proc. Phys. Soc.",
+    "Cozens, Von Engel (1965). Theory of the double probe at high gas pressure. Int. J. Electron.",
+    "Galaly, Khedr (2015). The edge effect on the EEDF measurements of magnetized DC plasma. Spectroscopy",
+    "Roth (2019). Applications to Nonthermal Plasma processing. Industrial Plasma Engineering",
+    "Grill (1993). Cold Plasma in Material Fabrications. Cold Plasma in Material Fabrications",
+    "Mendhe, Arolkar, Shukla et al. (2016). Low-Temperature plasma processing for the enhancement of surface properties and dyeability of wool fabric. J. Appl. Polym. Sci.",
+    "Sun, Stylios (2004). Effect of Low Temperature Plasma Treatment on the Scouring and Dyeing of Natural Fabrics. Text. Res. J.",
+    "Chen (). Mini-Course on Plasma Diagnostics. Proceedings of the IEEE-ICOPS Meeting",
+    "Galaly, Elakshar (2013). Determination of the cathode fall thickness in the magnetized DC plasma for Argon gas discharge. Phys. Scr.",
+    "Yasuda, Tao, Prelas (1996). Spatial distributions of electron density and electron temperature in direct current glow discharge. J. Vac. Sci. Technol.",
+    "Yasuda (1990). Plasma Polymerization and Plasma Interactions with Polymeric Materials. Plasma Polymerization and Plasma Interactions with Polymeric Materials",
+    "Radmilovic-Radjenovic, Radjenovic, Bojarov et al. (2013). The breakdown mechanisms in electrical discharges: The role of the field emission effect in direct current discharges in microgapsacta. Phys. Slovaca",
+    "Al-Hakary (2016). Effect of Pressure and Hot Filament Cathode on Some Plasma Parameters of Hollow Anode Argon Glow Discharge Plasma. Am. J. Mod. Phys.",
+    "Jelil (2015). A review of low-Temperature plasma treatment of textile materials. J. Mater. Sci.",
+    "Clement, Held, Soulem et al. (2001). Polystyrene thin films treatment under DC pulsed discharges conditions in nitrogen. Eur. Phys. J. Appl. Phys.",
+    "Clement, Held, Soulem et al. (2002). XPS analyses of polystyrene thin films treated under DC pulsed discharges conditions in nitrogen, oxygen and oxygen-argon mixtures. Eur. Phys. J. Appl. Phys.",
+    "Bilek, Newton-McGee, McKenzie et al. (2006). The role of energetic ions from plasma in the creation of nanostructured materials and stable polymer surface treatments. Nucl. Instrum. Methods Phys. Res. Sect. B Beam Interact. Mater. Atoms.",
+    "Kan, Lam (2013). Low Stress Mechanical Properties of Plasma-Treated Surgical gown Subjected to Zinc Oxide-Anti-Microbial Treatment. Materials",
+    "Tadesse, Nagy, Nierstrasz et al. (2018). Low-Stress Mechanical Property Study of Various Functional Fabrics for Tactile Property Evaluation. Materials",
+    "Zille, Oliveira, Souto (2014). Plasma Treatment in Textile Industry. Plasma Process. Polym.",
+    "Reece Roth (2001). Applications to Nonthermal Plasma Processing. Industrial Plasma Engineering"
+   ]
+  },
+  "PMC9342147.1": {
+   "rows": [
+    {
+     "number": 16,
+     "means": 16,
+     "sentence": "For instance, inhibiting miR-301a-3p improves the functions of HUVECs by promoting insulin-like growth factor-1 (IGF-1) expression."
+    },
+    {
+     "number": 17,
+     "means": 17,
+     "sentence": "IGF-1, a peptide hormone, is instrumental in normal pre- and postnatal growth and progression."
+    },
+    {
+     "number": 44,
+     "means": 45,
+     "sentence": "Many microRNAs can modulate gene expression at the post-transcriptional level, influencing the functions of endothelial cells. microRNA-34a-5p (miR-34a-5p) is vigorously up-regulated in vascular endothelial cells treated with LPS."
+    },
+    {
+     "number": 49,
+     "means": 50,
+     "sentence": "For instance, miR-301a-3p overexpression down-regulates connexin 43 (Cx43) to repress astrocytes’ apoptosis and elicit their proliferation, thereby playing a significant part in bacterial meningitis occurrence and progression. miR-301a-3p is considerably up-regulated in HUVECs elicited by oxidized low-density lipoprotein (ox-LDL)."
+    },
+    {
+     "number": 54,
+     "means": 55,
+     "sentence": "Ginsenoside F1 (GF1) initiates the IGF-1/IGF1R pathway to facilitate angiogenesis in human umbilical vein endothelial cells and human microvascular endothelial cells, thereby ameliorating cerebral ischemia."
+    },
+    {
+     "number": 64,
+     "means": 65,
+     "sentence": "For instance, targeting and suppressing MMPs in cells can efficaciously deter tumor metastasis and angiogenesis, thereby favoring the appropriate design of nanodrugs utilized for cancer treatment."
+    },
+    {
+     "number": 65,
+     "means": 66,
+     "sentence": "In contrast with patients without ulcers, the contents of MMP-9 and NGAL are obviously heightened in the plasma and wound fluids of those with venous ulcers."
+    },
+    {
+     "number": 66,
+     "means": 67,
+     "sentence": "By contrast to subjects without venous ulcers, those with varicose ulcers go through a notable increase in the ratio of gelatinases (MMP-2 and MMP-9) and their inhibitors (TIMP metallopeptidase inhibitor 1 (TIMP-1) and TIMP metallopeptidase inhibitor 2 (TIMP-2)), but the ratio of MMP-2 and TIMP-2 is lowered in subjects whose ulcers have been repressed."
+    }
+   ],
+   "entries": [
+    "Marston, Crowner, Kouri (2017). Incidence of venous leg ulcer healing and recurrence after treatment with endovenous laser ablation. J Vasc Surg Venous Lymphat Disord",
+    "Labropoulos, Gasparis, Pefanis (2009). Secondary chronic venous disease progresses faster than primary. J Vasc Surg",
+    "Meer, Moneta, Burnand (2007). The hemodynamics and diagnosis of venous disease. J Vasc Surg",
+    "Labropoulos, Leon, Nicolaides (1994). Venous reflux in patients with previous deep venous thrombosis: correlation with ulceration and other symptoms. J Vasc Surg",
+    "Labropoulos, Gasparis, Tassiopoulos (2009). Prospective evaluation of the clinical deterioration in post-thrombotic limbs. J Vasc Surg",
+    "Deroo, Deatrick, Henke (2010). The vessel wall: a forgotten player in post thrombotic syndrome. Thromb Haemost",
+    "Tian, Stacey (2003). Cytokines and growth factors in keratinocytes and sweat glands in chronic venous leg ulcers. Immunohistochemical study. Wound Repair Regen",
+    "Xiao, Zhang, Wu (2019). miRNA-17-92 protects endothelial cells from erastin-induced ferroptosis through targeting the A20-ACSL4 axis. Biochem Biophys Res Commun",
+    "Qu, Wang, Bing (2020). miRNA-126-3p carried by human umbilical cord mesenchymal stem cell enhances endothelial function through exosome-mediated mechanisms in vitro and attenuates vein graft neointimal formation in vivo. Stem Cell Res Ther",
+    "Lu, Zhu, Guo (2020). RNA-seq revealed a circular RNA-microRNA-mRNA regulatory network in hantaan virus infection. Front Cell Infect Microbiol",
+    "Wang, Wu (2021). The up-regulation of miR-21 by gastrodin to promote the angiogenesis ability of human umbilical vein endothelial cells by activating the signaling pathway of PI3K/Akt. Bioengineered",
+    "Sheikh, Almaeen, Alduraywish (2022). Overexpression of miR-126 protects hypoxic-reoxygenation-exposed HUVEC cellular injury through regulating LRP6 expression. Oxid Med Cell Longev",
+    "Cui, Liu, Huang (2012). MicroRNA profiling in great saphenous vein tissues of patients with chronic venous insufficiency. Tohoku J Exp Med",
+    "Zhang, Zhang, Zhu (2019). Overexpression of miR-301a-3p promotes colorectal cancer cell proliferation and metastasis by targeting deleted in liver cancer-1 and runt-related transcription factor 3. J Cell Biochem",
+    "Xia, Zhang, Cen (2015). MicroRNA-301a-3p promotes pancreatic cancer progression via negative regulation of SMAD4. Oncotarget",
+    "Liu, Yin, Hao (2020). Down-regulation of miR-301a-3p reduces burn-induced vascular endothelial apoptosis by potentiating hMSC-Secreted IGF-1 and PI3K/Akt/FOXO3a pathway. iScience",
+    "Bach (2015). Endothelial cells and the IGF system. J Mol Endocrinol",
+    "Clemmons (2007). Modifying IGF1 activity: an approach to treat endocrine disorders, atherosclerosis and cancer. Nat Rev Drug Discov",
+    "Li, Kong, Wan (2020). Initiation of PI3K/AKT pathway by IGF-1 decreases spinal cord injury-induced endothelial apoptosis and microvascular damage. Life Sci",
+    "Zhang, Hao, Zhou (2021). Formononetin protects against ox-LDL-induced endothelial dysfunction by activating PPAR-γ signaling based on network pharmacology and experimental validation. Bioengineered",
+    "Linghu, Wu, Fu (2019). 1,8-cineole ameliorates LPS-induced vascular endothelium dysfunction in mice via PPAR-γ dependent regulation of NF-κB. Front Pharmacol",
+    "Wang, Bao, Zhang (2018). miR-186-5p promotes apoptosis by targeting IGF-1 in SH-SY5Y OGD/R model. Int J Biol Sci",
+    "Mwaura, Mahendran, Hynes (2006). The impact of differential expression of extracellular matrix metalloproteinase inducer, matrix metalloproteinase-2, tissue inhibitor of matrix metalloproteinase-2 and PDGF-AA on the chronicity of venous leg ulcers. Eur J Vasc Endovasc Surg",
+    "Meyer, Burnand, Abisi (2008). Effect of collagen turnover and matrix metalloproteinase activity on healing of venous leg ulcers. Br J Surg",
+    "Beidler, Douillet, Berndt (2008). Multiplexed analysis of matrix metalloproteinases in leg ulcer tissue of patients with chronic venous insufficiency before and after compression therapy. Wound Repair Regen",
+    "Lurie, Passman, Meisner (2020). The 2020 update of the CEAP classification system and reporting standards. J Vasc Surg Venous Lymphat Disord",
+    "Xu, Xu, Lin (2021). Interference with lysophosphatidic acid receptor 5 ameliorates oxidized low-density lipoprotein-induced human umbilical vein endothelial cell injury by inactivating NOD-like receptor family, pyrin domain containing 3 inflammasome signaling. Bioengineered",
+    "Yang, He, Li (2017). AntagomiR-451 inhibits oxygen glucose deprivation (OGD)-induced HUVEC necrosis via activating AMPK signaling. PLoS One",
+    "Zhu, Du, Zhang (2022). microRNA-10a-5p from gastric cancer cell-derived exosomes enhances viability and migration of human umbilical vein endothelial cells by targeting zinc finger MYND-type containing 11. Bioengineered",
+    "Liu, Yan, Hu (2021). Shikonin alleviates endothelial cell injury induced by ox-LDL via AMPK/Nrf2/HO-1 signaling pathway. Evid Based Complement Alternat Med",
+    "Zhao, Wu, He (2021). miR-152-3p aggravates vascular endothelial cell dysfunction by targeting DEAD-box helicase 6 (DDX6) under hypoxia. Bioengineered",
+    "Meng, Song, Yan (2021). Dendrobine suppresses endoplasmic reticulum stress-induced apoptosis through upregulating microRNA miR-381-3p to decrease caspase-4. Bioengineered",
+    "Lin, Yang, Wei (2020). Hydrogen sulfide protects against high glucose-induced human umbilical vein endothelial cell injury through activating PI3K/Akt/eNOS pathway. Drug Des Devel Ther",
+    "Raffetto (2009). Dermal pathology, cellular biology, and inflammation in chronic venous disease. Thromb Res",
+    "Santler, Goerge (2017). Chronic venous insufficiency - a review of pathophysiology, diagnosis, and treatment. J Dtsch Dermatol Ges",
+    "Marston (2007). Evaluation and treatment of leg ulcers associated with chronic venous insufficiency. Clin Plast Surg",
+    "Rosales, Slagsvold, Jørgensen (2009). Kirurgi ved kronisk venøs insuffisiens [Surgical treatment of chronic venous insufficiency]. Tidsskr Nor Laegeforen",
+    "Chang, Lochner, Wang (2021). Coronary microvascular injury in myocardial infarction: perception and knowledge for mitochondrial quality control. Theranostics",
+    "Tan, Mui, Toan (2020). SERCA overexpression improves mitochondrial quality control and attenuates cardiac microvascular ischemia-reperfusion injury. Mol Ther Nucleic Acids",
+    "Wang, Toan, Zhou (2020). New insights into the role of mitochondria in cardiac microvascular ischemia/reperfusion injury. Angiogenesis",
+    "Wang, Toan, Zhou (2020). Mitochondrial quality control in cardiac microvascular ischemia-reperfusion injury: new insights into the mechanisms and therapeutic potentials. Pharmacol Res",
+    "Zhou, Ren, Toan (2021). Role of mitochondrial quality surveillance in myocardial infarction: from bench to bedside. Ageing Res Rev",
+    "Wang, Zhou (2020). Mitochondrial quality control mechanisms as molecular targets in cardiac ischemia-reperfusion injury. Acta Pharm Sin B",
+    "Khan, Batool, Kalsoom (2020). New insights on unique therapeutic potentialities of prostacyclin and prostacyclin synthase. Mater Today Chem",
+    "Nemecz, Alexandru, Tanko (2016). Role of microRNA in endothelial dysfunction and hypertension. Curr Hypertens Rep",
+    "Zhang, Zheng, Wang (2020). MiR-34a-5p inhibition attenuates LPS-induced endothelial cell injury by targeting FOXM1. Eur Rev Med Pharmacol Sci",
+    "Chen, Li, Kong (2020). miR-101-3p induces vascular endothelial cell dysfunction by targeting tet methylcytosine dioxygenase 2. Acta Biochim Biophys Sin (Shanghai)",
+    "Xia, Wang, Ni (2020). Hypoxic gastric cancer-derived exosomes promote progression and metastasis via miR-301a-3p/PHD3/HIF-1α positive feedback loop. Oncogene",
+    "Wang, Luo, Zhang (2018). Hypoxic tumor-derived exosomal miR-301a mediates M2 macrophage polarization via PTEN/PI3Kγ to promote pancreatic cancer metastasis. Cancer Res",
+    "Dong, Wang, Du (2019). MiR-301a-3p in the pathogenesis of bacterial meningitis by targeting Cx43. Neuroreport",
+    "Jiang, Lv (2021). MicroRNA-301a-3p increases oxidative stress, inflammation and apoptosis in ox-LDL-induced HUVECs by targeting KLF7. Exp Ther Med",
+    "Hu, Deng, Song (2015). Evaluation of miR-29c inhibits endotheliocyte migration and angiogenesis of human endothelial cells by suppressing the insulin like growth factor 1. Am J Transl Res",
+    "Werner, Sarfstein, Bruchim (2019). Investigational IGF1R inhibitors in early stage clinical trials for cancer therapy. Expert Opin Investig Drugs",
+    "Huang, Khan, Wang (2021). Role of receptor tyrosine kinases mediated signal transduction pathways in tumor growth and angiogenesis-New insight and futuristic vision. Int J Biol Macromol",
+    "Zhang, Liu, Huang (2019). Ginsenoside F1 promotes angiogenesis by activating the IGF-1/IGF1R pathway. Pharmacol Res",
+    "Gerber, McMurtrey, Kowalski (1998). Vascular endothelial growth factor regulates endothelial cell survival through the phosphatidylinositol 3’-kinase/Akt signal transduction pathway. requirement for Flk-1/KDR activation. J Biol Chem",
+    "Zhao, Bilal, Raza (2021). Tyrosine kinase inhibitors and their unique therapeutic potentialities to combat cancer. Int J Biol Macromol",
+    "Lin, Zhang, Shao (2017). IGF-1 promotes angiogenesis in endothelial cells/adipose-derived stem cells co-culture system with activation of PI3K/Akt signal pathway. Cell Prolif",
+    "Kvandová, Majzúnová, Dovinová (2016). The role of PPARgamma in cardiovascular diseases. Physiol Res",
+    "Geng, Fu, Yu (2020). Ginsenoside Rg3 alleviates ox-LDL induced endothelial dysfunction and prevents atherosclerosis in ApoE-/- mice by regulating PPARγ/FAK signaling pathway. Front Pharmacol",
+    "Wang, Xu, Li (2021). HDAC3 protects against atherosclerosis through inhibition of inflammation via the microRNA-19b/PPARγ/NF-κB axis. Atherosclerosis",
+    "Liu, Liu, Du (2021). MiRNA-130a promotes inflammation to accelerate atherosclerosis via the regulation of proliferator-activated receptor γ (PPARγ) expression. Anatol J Cardiol",
+    "Cui, Hu, Khalil (2017). Biochemical and biological attributes of matrix metalloproteinases. Prog Mol Biol Transl Sci",
+    "Wang, Khalil (2018). Matrix metalloproteinases, vascular remodeling, and vascular disease. Adv Pharmacol",
+    "Lv, Zhao, Zhu (2018). Targeting intracellular MMPs efficiently inhibits tumor metastasis and angiogenesis. Theranostics",
+    "Serra, Buffone, Falcone (2013). Chronic venous leg ulcers are associated with high levels of metalloproteinases-9 and neutrophil gelatinase-associated lipocalin. Wound Repair Regen",
+    "Caimi, Ferrara, Montana (2015). Behaviour of the plasma concentration of gelatinases and their tissue inhibitors in subjects with venous leg ulcers. Clin Hemorheol Microcirc",
+    "Raffetto, Khalil (2008). Matrix metalloproteinases in venous tissue remodeling and varicose vein formation. Curr Vasc Pharmacol"
+   ]
+  },
+  "PMC11597561.1": {
+   "left out": "the repaired program does not report this paper",
+   "rows": [
+    {
+     "number": 10,
+     "means": 9,
+     "sentence": "These methods have been used in diagnosing pneumonia from patient clinical data, including symptoms, lab results, and medical history."
+    },
+    {
+     "number": 11,
+     "means": 10,
+     "sentence": "For example, they can differentiate between bacterial and viral respiratory infections based on blood test results."
+    },
+    {
+     "number": 24,
+     "means": 23,
+     "sentence": "Therefore, developing explainable AI (XAI) techniques that provide interpretable and transparent models is an ongoing area of research."
+    },
+    {
+     "number": 36,
+     "means": 35,
+     "sentence": "By identifying patterns and correlations that may not be immediately apparent to human analysts, AI can help public health officials target interventions to populations at the highest risk of infection."
+    },
+    {
+     "number": 40,
+     "means": 39,
+     "sentence": "For example, if AI models are trained on data from populations that are not representative of the broader population, they may produce biased predictions that disadvantage certain groups."
+    },
+    {
+     "number": 41,
+     "means": 40,
+     "sentence": "Ensuring that AI models are trained on diverse and representative datasets is essential for minimizing the risk of bias and promoting equitable access to healthcare."
+    }
+   ],
+   "entries": [
+    "Liu, Zhang, Huang et al. (2020). CT quantification of pneumonia lesions in early days predicts progression to severe illness in a cohort of COVID-19 patients. Theranostics",
+    "Frost, Bosward, Aquino et al. (2024). Facilitating public involvement in research about healthcare AI: A scoping review of empirical methods. Int. J. Med. Inform.",
+    "Tang, Schmitz, Persing et al. (2020). Laboratory diagnosis of COVID-19: Current issues and challenges. J. Clin. Microbiol.",
+    "Liu, Gayle, Wilder-Smith et al. (2020). The reproductive number of COVID-19 is higher compared to SARS coronavirus. J. Travel Med.",
+    "Wang, Lin, Wong (2020). COVID-Net: A tailored deep convolutional neural network design for detection of COVID-19 cases from chest X-ray images. Sci. Rep.",
+    "Rajpurkar, Irvin, Zhu et al. (2017). CheXNet: Radiologist-level pneumonia detection on chest X-rays with deep learning. arXiv",
+    "Topol (2019). High-performance medicine: The convergence of human and artificial intelligence. Nat. Med.",
+    "Wynants, Van Calster, Collins et al. (2020). Prediction models for diagnosis and prognosis of COVID-19 infection: Systematic review and critical appraisal. BMJ",
+    "Liang, Liang, Ou et al. (2020). Development and validation of a clinical risk score to predict the occurrence of critical illness in hospitalized patients with COVID-19. JAMA Intern. Med.",
+    "Banerjee, Ray, Vorselaars et al. (2020). Use of Machine Learning and Artificial Intelligence to predict SARS-CoV-2 infection from Full Blood Counts in a population. Int. J. Med. Inform.",
+    "Ardakani, Kanafi, Acharya et al. (2020). Application of deep learning technique to manage COVID-19 in routine clinical practice using CT images: Results of 10 convolutional neural networks. Comput. Biol. Med.",
+    "Borghesi, Maroldi (2020). COVID-19 outbreak in Italy: Experimental chest X-ray scoring system for quantifying and monitoring disease progression. Radiol. Med.",
+    "Chen, Asch (2017). Machine learning and prediction in medicine—Beyond the peak of inflated expectations. N. Engl. J. Med.",
+    "Callahan, Shah (2020). Machine learning in healthcare. Key considerations for successful and ethical implementation. JAMA",
+    "Khan, Shah, Bhat (2020). CoroNet: A deep neural network for detection and diagnosis of COVID-19 from chest X-ray images. Comput. Methods Programs Biomed.",
+    "Mei, Lee, Diao et al. (2020). Artificial intelligence–enabled rapid diagnosis of patients with COVID-19. Nat. Med.",
+    "Wiens, Saria, Sendak et al. (2019). Do no harm: A roadmap for responsible machine learning for health care. Nat. Med.",
+    "Wang, Kang, Ma et al. (2021). A deep learning algorithm using CT images to screen for Corona Virus Disease (COVID-19). Eur. Radiol.",
+    "Topol (2019). The potential of AI to disrupt healthcare. JAMA",
+    "Del Rio, Malani (2020). COVID-19—New insights on a rapidly changing epidemic. JAMA",
+    "Hamet, Tremblay (2017). Artificial intelligence in medicine. Metabolism",
+    "Esteva, Robicquet, Ramsundar et al. (2019). A guide to deep learning in healthcare. Nat. Med.",
+    "Kelly, Karthikesalingam, Suleyman et al. (2019). Key challenges for delivering clinical impact with artificial intelligence. BMC Med.",
+    "Caruana, Lou, Gehrke et al. (). Intelligible models for healthcare: Predicting pneumonia risk and hospital 30-day readmission. Proceedings of the 21th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+    "Ribeiro, Singh, Guestrin (). Why should I trust you? Explaining the predictions of any classifier. Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+    "Yang, Steinfeld, Zimmerman (). Unremarkable AI: Fitting intelligent decision support into critical, clinical decision-making processes. Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
+    "Rockall, Shelmerdine, Chen (2023). AI and ML in radiology: Making progress. Clin. Radiol.",
+    "Bohr, Memarzadeh (2020). The rise of artificial intelligence in healthcare applications. Artificial Intelligence in Healthcare",
+    "LeCun, Bengio, Hinton (2015). Deep learning. Nature",
+    "Miotto, Li, Kidd et al. (2016). Deep patient: An unsupervised representation to predict the future of patients from the electronic health records. Sci. Rep.",
+    "Raghupathi, Raghupathi (2014). Big data analytics in healthcare: Promise and potential. Health Inf. Sci. Syst.",
+    "Beam, Kohane (2018). Big data and machine learning in health care. JAMA",
+    "Fraser, Coiera, Wong (2018). Safety of patient-facing digital symptom checkers. Lancet",
+    "Ngiam, Khor (2019). Big data and machine learning algorithms for health-care delivery. Lancet Oncol.",
+    "Pan, Yang (2009). A survey on transfer learning. IEEE Trans. Knowl. Data Eng.",
+    "Kam, Kim (2017). Learning representations for the early detection of sepsis with deep neural networks. Comput. Biol. Med.",
+    "Goldstein, Navar, Pencina et al. (2017). Opportunities and challenges in developing risk prediction models with electronic health records data: A systematic review. J. Am. Med. Inform. Assoc.",
+    "Quinlan (1986). Induction of decision trees. Mach. Learn.",
+    "Shickel, Tighe, Bihorac et al. (2018). Deep EHR: A survey of recent advances in deep learning techniques for electronic health record (EHR) analysis. IEEE J. Biomed. Health Inform.",
+    "Hu, Melton, Arsoniadis et al. (2017). Strategies for handling missing clinical data for automated surgical site infection detection from the electronic health record. J. Biomed. Inform.",
+    "Thorsen-Meyer, Nielsen, Nielsen et al. (2020). Dynamic and explainable machine learning prediction of mortality in patients in the intensive care unit: A retrospective study of high-frequency data in electronic patient records. Lancet Digit. Health",
+    "Corbin, Mittelmark, Lie (2013). Mapping synergy and antagony in North–South partnerships for health: A case study of the Tanzanian women’s NGO KIWAKKUKI. Health Promot. Int.",
+    "Patel, Shah (2020). Towards explainable AI in healthcare: A case study. Appl. Sci.",
+    "Shortliffe, Sepúlveda (2018). Clinical decision support in the era of artificial intelligence. JAMA",
+    "Finlayson, Subbaswamy, Singh et al. (2021). The clinician and dataset shift in artificial intelligence. N. Engl. J. Med.",
+    "Wager, Athey (2018). Estimation and inference of heterogeneous treatment effects using random forests. J. Am. Stat. Assoc.",
+    "Epelde (2024). Current Status, Challenges, and Future Directions in Cardiac Rehabilitation. Medicina"
+   ]
+  },
+  "PMC7560274.1": {
+   "rows": [
+    {
+     "number": 21,
+     "means": 21,
+     "sentence": "Furthermore, the diffusion capacity of glassy plastic polymers (i.e., PET and PS), which used to have less diffusion than non-glassy or rubbery polymers (i.e., PE), will be evaluated."
+    },
+    {
+     "number": 14,
+     "means": 14,
+     "sentence": "Following the temperature program that can be seen elsewhere."
+    },
+    {
+     "number": 26,
+     "means": 24,
+     "sentence": "PE is a nonporous material, with only transient cavities with a typical size of 1 nm, which is a limitation for the adsorption of large molecules or big cluster molecules with suspended materials that are excluded by size (Table 1)."
+    },
+    {
+     "number": 26,
+     "means": 24,
+     "sentence": "The aggregates formation between the suspended matter and HOCs as PCBs is expected to happen, especially for the more non-polar compounds."
+    },
+    {
+     "number": 29,
+     "means": 27,
+     "sentence": "Different adsorption isotherms were tested, including the Brunauer–Emmett–Teller (BET), Langmuir, and Freundlich models."
+    },
+    {
+     "number": 30,
+     "means": 28,
+     "sentence": "This model assumes the presence of an infinite number of different adsorption sites."
+    },
+    {
+     "number": 29,
+     "means": 27,
+     "sentence": "Additionally, n is a value ranging from 0 to 10, where an n range between 2 and 10 indicates good capacity of adsorption, between 1 and 2 means moderate adsorption capacity, and less than 1 indicates poor adsorption capacity at high concentrations of compounds."
+    },
+    {
+     "number": 31,
+     "means": 29,
+     "sentence": "This agrees with the observations by Hüffer et al. in their investigations of the adsorption of non-polar organic compounds onto MPLs."
+    }
+   ],
+   "entries": [
+    "Wright, Thompson, Galloway (2013). The physical impacts of microplastics on marine organisms: A review. Environ. Pollut.",
+    "Pittura, Avio, Giuliani et al. (2018). Microplastics as Vehicles of Environmental PAHs to Marine Organisms: Combined Chemical and Physical Hazards to the Mediterranean Mussels, Mytilus galloprovincialis. Front. Mar. Sci.",
+    "Cole, Webb, Lindeque et al. (2014). Isolation of microplastics in biota-rich seawater samples and marine organisms. Sci. Rep.",
+    "Andrady (2011). Microplastics in the marine environment. Mar. Pollut. Bull.",
+    "Wardrop, Shimeta, Nugegoda et al. (2016). Chemical Pollutants Sorbed to Ingested Microbeads from Personal Care Products Accumulate in Fish. Environ. Sci. Technol.",
+    "Ziccardi, Edgington, Hentz et al. (2016). Microplastics as vectors for bioaccumulation of hydrophobic organic chemicals in the marine environment: A state-of-the-science review. Environ. Toxicol. Chem.",
+    "Llorca, Farré, Karapanagioti et al. (2014). Levels and fate of perfluoroalkyl substances in beached plastic pellets and sediments collected from Greece. Mar. Pollut. Bull.",
+    "Rios, Moore, Jones (2007). Persistent organic pollutants carried by synthetic polymers in the ocean environment. Mar. Pollut. Bull.",
+    "Frias, Sobral, Ferreira (2010). Organic pollutants in microplastics from two beaches of the Portuguese coast. Mar. Pollut. Bull.",
+    "Beckingham, Ghosh (2017). Differential bioavailability of polychlorinated biphenyls associated with environmental particles: Microplastic in comparison to wood, coal and biochar. Environ. Pollut.",
+    "Devriese, De Witte, Vethaak et al. (2017). Bioaccumulation of PCBs from microplastics in Norway lobster (Nephrops norvegicus): An experimental study. Chemosphere",
+    "Teuten, Rowland, Galloway et al. (2007). Potential for Plastics to Transport Hydrophobic Contaminants. Environ. Sci. Technol.",
+    "UN Environment ProgrammeStockholm Convention: Protecting Human Health and the Environment from Persistent Organic PollutantsUN Environment ProgrammeStockholm, Sweden2001",
+    "Ábalos, Barceló, Parera et al. (2019). Levels of regulated POPs in fish samples from the Sava River Basin. Comparison to legislated quality standard values. Sci. Total Environ.",
+    "Merhaby, Rabodonirina, Net et al. (2019). Overview of sediments pollution by PAHs and PCBs in mediterranean basin: Transport, fate, occurrence, and distribution. Mar. Pollut. Bull.",
+    "Yeo, Takada, Yamashita et al. (2020). PCBs and PBDEs in microplastic particles and zooplankton in open water in the Pacific Ocean and around the coast of Japan. Mar. Pollut. Bull.",
+    "Van Der Hal, Yeruham, Shukis et al. (2020). Uptake and incorporation of PCBs by eastern Mediterranean rabbitfish that consumed microplastics. Mar. Pollut. Bull.",
+    "Lin, Jiang, Wu et al. (2019). Sorption properties of hydrophobic organic chemicals to micro-sized polystyrene particles. Sci. Total Environ.",
+    "Velzeboer, Kwadijk, Koelmans (2014). Strong Sorption of PCBs to Nanoplastics, Microplastics, Carbon Nanotubes, and Fullerenes. Environ. Sci. Technol.",
+    "Redwood Plastics and RubberAmorphous vs. Semi-Crystalline ThermoplasticsRedwood Plastics and RubberLangley, BC, Canada2019",
+    "Pascall, Zabik, Zabik et al. (2005). Uptake of Polychlorinated Biphenyls (PCBs) from an Aqueous Medium by Polyethylene, Polyvinyl Chloride, and Polystyrene Films. J. Agric. Food Chem.",
+    "International Agency for Research on Cancer (IARC) Working Group on the Evaluation of Carcinogenic Risk to HumansPolychlorinated Biphenyls and Polybrominated BiphenylsIARC MonographsLyon, France2016",
+    "Liu, Ma, Zhu et al. (2018). Polystyrene Nanoplastics-Enhanced Contaminant Transport: Role of Irreversible Adsorption in Glassy Polymeric Domain. Environ. Sci. Technol.",
+    "Vrana, Mills, Greenwood et al. (2005). Performance optimisation of a passive sampler for monitoring hydrophobic organic pollutants in water. J. Environ. Monit.",
+    "Allen, Farley, Draper et al. (2018). Variations in Sorption of Organochlorine Pesticides and PCBs across Six Different Plastic Polymers. J. Environ. Toxicol. Stud.",
+    "Rochman, Hoh, Hentschel et al. (2013). Long-Term Field Measurement of Sorption of Organic Contaminants to Five Types of Plastic Pellets: Implications for Plastic Marine Debris. Environ. Sci. Technol.",
+    "Llorca, Schirinzi, Martinez et al. (2018). Adsorption of perfluoroalkyl substances on microplastics under environmental conditions. Environ. Pollut.",
+    "Jantunen, Koelmans, Jonker (2010). Modeling polychlorinated biphenyl sorption isotherms for soot and coal. Environ. Pollut.",
+    "Hüffer, Hofmann (2016). Sorption of non-polar organic compounds by micro-sized plastic particles in aqueous solution. Environ. Pollut.",
+    "PubChem U.S. National Library of Medicine/National Center for Biotechnology Information—Compounds CID: 23448; 37248; 37807; 35823; 37035; 37034; 37036Available online: https://www.ncbi.nlm.nih.gov/(accessed on 30 November 2019)",
+    "World Health Organization (WHO)Polychlorinated Biphenyls and Polybrominated BiphenylsWHOGeneva, Switzerland2018"
+   ]
+  },
+  "PMC7912610.1": {
+   "rows": [
+    {
+     "number": 1,
+     "means": 7,
+     "sentence": "Rubella-containing vaccines (RCVs) were first introduced in Europe and the USA in 1969, resulting in a decline in the number of rubella infections and cases of congenital rubella syndrome (CRS)."
+    },
+    {
+     "number": 2,
+     "means": 8,
+     "sentence": "CRS can occur in up to 90% of cases when a pregnant woman gets infected with rubella in the first trimester."
+    },
+    {
+     "number": 5,
+     "means": 11,
+     "sentence": "By the end of 2019, only 21 countries did not include RCVs in their public immunization schedules."
+    },
+    {
+     "number": 6,
+     "means": 12,
+     "sentence": "Different RCV introduction strategies and their impact on rubella and CRS elimination have been outlined by WHO."
+    },
+    {
+     "number": 9,
+     "means": 15,
+     "sentence": "SRs are deemed as providing the highest level of evidence for health care interventions."
+    },
+    {
+     "number": 22,
+     "means": 22,
+     "sentence": "A mathematical model uses mathematical statements to represent observations."
+    },
+    {
+     "number": 12,
+     "means": 18,
+     "sentence": "This systematic review follows the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) statement."
+    },
+    {
+     "number": 48,
+     "means": 48,
+     "sentence": "Without public vaccination against rubella, infections predominantly affect children 5–14 years old, which could explain why strategies targeting children in this age group lead to more rapid elimination."
+    }
+   ],
+   "entries": [
+    "Khan, Kunz, Kleijnen et al. (2003). Five steps to conducting a systematic review. J. R. Soc. Med.",
+    "Moher, Liberati, Tetzlaff et al. (2009). Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement. PLoS Med.",
+    "Stroup, Berlin, Morton et al. (2000). Meta-analysis of observational studies in epidemiology: A proposal for reporting. J. Am. Med. Assoc.",
+    "Fone, Hollinghurst, Temple et al. (2003). Systematic review of the use and value of computer simulation modelling in population health and health care delivery. J. Public Health",
+    "Harris, Sumner, Knight et al. (2016). Systematic review of mathematical models exploring the epidemiological impact of future TB vaccines. Hum. Vaccines Immunother.",
+    "Brisson, Kim, Canfell et al. (2020). Impact of HPV vaccination and cervical screening on cervical cancer elimination: A comparative modelling analysis in 78 low-income and lower-middle-income countries. Lancet",
+    "Reef, Plotkin (2018). Rubella Vaccines. Vaccines",
+    "Reef, Plotkin, Cooper et al. (2016). 29–Rubella. Remington and Klein’s Infectious Diseases of the Fetus and Newborn Infant",
+    "World Health OrganizationGlobal Vaccine Action Plan 2011–2020World Health OrganizationGeneva, Switzerland201310.1016/j.vaccine.2013.02.015",
+    "World Health OrganizationGlobal Measles and Rubella Strategic Plan2012Available online: https://apps.who.int/iris/bitstream/handle/10665/44855/9789241503396_eng.pdf?sequence=1(accessed on 3 December 2020)",
+    "World Health OrganizationRubella vaccines: WHO position paper-July 2020Wkly. Epidemiol. Rec.202027306324Available online: https://apps.who.int/iris/bitstream/handle/10665/332950/WER9527-eng-fre.pdf?ua=1(accessed on 30 November 2020)",
+    "World Health OrganizationRubella Vaccines: WHO Position PaperWorld Health OrganizationGeneva, Switzerland2011",
+    "Centre for Reviews and DisseminationCRD’s Guidance for Undertaking Reviews in Health Care2009Available online: https://www.york.ac.uk/media/crd/Systematic_Reviews.pdf(accessed on 30 November 2020)",
+    "Higgins, Green, Higgins et al. (2019). Cochrane Handbook for Systematic Reviews of Interventions. Cochrane Handbook for Systematic Reviews of Interventions",
+    "Murad, Asi, Alsawas et al. (2016). New evidence pyramid. Evid. Based Med.",
+    "Akobeng (2005). Principles of evidence based medicine. Arch. Dis. Child.",
+    "Takahashi, Metcalf, Ferrari et al. (2017). The geography of measles vaccination in the African Great Lakes region. Nat. Commun.",
+    "Wesolowski, Mensah, Brook et al. (2016). Introduction of rubella-containing-vaccine to Madagascar: Implications for roll-out and local elimination. J. R. Soc. Interface",
+    "Winter, Pramanik, Lessler et al. (2018). Rubella vaccination in India: Identifying broad consequences of vaccine introduction and key knowledge gaps. Epidemiol. Infect.",
+    "Metcalf, Cohen, Lessler et al. (2013). Implications of spatially heterogeneous vaccination coverage for the risk of congenital rubella syndrome in South Africa. J. R. Soc. Interface",
+    "Bellan, Pulliam, Scott et al. (2012). How to make epidemiological training infectious. PLoS Biol.",
+    "Elveback, Varma (1965). Simulation of mathematical models for public health problems. Public Health Rep.",
+    "Metcalf, Lessler, Klepac et al. (2012). Structured models of infectious disease: Inference with discrete data. Theor. Popul. Biol.",
+    "Caro, Eddy, Kan et al. (2014). Questionnaire to assess relevance and credibility of modeling studies for informing health care decision making: An ISPOR-AMCP-NPC good practice task force report. Value Health",
+    "Team RCR: A Language and Environment for Statistical Computing2020Available online: https://www.r-project.org(accessed on 30 November 2020)",
+    "Metcalf, Lessler, Klepac et al. (2012). Impact of birth rate, seasonality and transmission rate on minimum levels of coverage needed for rubella vaccination. Epidemiol. Infect.",
+    "Thompson, Badizadegan (2017). Modeling the Transmission of Measles and Rubella to Support Global Management Policy Analyses and Eradication Investment Cases. Risk Anal.",
+    "Thompson, Odahowski (2016). The Costs and Valuation of Health Impacts of Measles and Rubella Risk Management Policies. Risk Anal.",
+    "Thompson, Odahowski, Goodson et al. (2016). Synthesis of Evidence to Characterize National Measles and Rubella Exposure and Immunization Histories. Risk Anal.",
+    "Metcalf, Munayco, Chowell et al. (2011). Rubella metapopulation dynamics and importance of spatial coupling to the risk of congenital rubella syndrome in Peru. J. R. Soc. Interface",
+    "Reinert, Soubeyrand, Gauchoux (2003). Évaluation de 35 années de vaccination rougeole-oreillons-rubéole en France. Arch. Pediatr.",
+    "Lessler, Metcalf (2013). Balancing Evidence and Uncertainty when Considering Rubella Vaccine Introduction. PLoS ONE",
+    "Hincapié-Palacio, Ospina-Giraldo, Gómez-Arias et al. (2010). Simulating measles and rubella elimination levels according to social stratification and interaction. Rev. Salud Pública",
+    "Hachiya, Miyano, Mori et al. (2018). Evaluation of nationwide supplementary immunization in Lao people’s democratic republic: Population-based seroprevalence survey of anti-measles and anti-rubella igg in children and adults, mathematical modelling and a stability testing of the vaccine. PLoS ONE",
+    "Béraud, Abrams, Levy-Bruhl et al. (2016). Resurgence risk for measles, mumps and rubella in France in 2016. Med. Mal. Infect.",
+    "Buonomo (2011). A simple analysis of vaccination strategies for rubella. Math. Biosci. Eng.",
+    "Edmunds, Van De Heijden, Eerola et al. (2000). Modelling rubella in Europe. Epidemiol. Infect.",
+    "Feng, Feng, Glasser (2020). Influence of demographically-realistic mortality schedules on vaccination strategies in age-structured models. Theor. Popul. Biol.",
+    "Gao, Wood, Burgess et al. (2013). Models of strategies for control of rubella and congenital rubella syndrome-A 40 year experience from Australia. Vaccine",
+    "Edmunds, Gay, Kretzschmar et al. (2000). The pre-vaccination epidemiology of measles, mumps and rubella in Europe: Implications for modelling studies. Epidemiol. Infect.",
+    "Motaze, Edoka, Wiysonge et al. (2020). Rubella vaccine introduction in the South African public vaccination schedule: Mathematical modelling for decision making. Vaccines",
+    "Jazbec, Delimar, Vrzić (2004). Simulation model of rubella—The effects of vaccination strategies. Appl. Math. Comput.",
+    "Gao, Hethcote (2006). Simulations of rubella vaccination strategies in China. Math. Biosci.",
+    "Vynnycky, Yoshida, Huyen et al. (2015). Modeling the impact of rubella vaccination in Vietnam. Hum. Vaccines Immunother.",
+    "Wu, Wood, Khandaker et al. (2016). Informing rubella vaccination strategies in East Java, Indonesia through transmission modelling. Vaccine",
+    "World BankWorld Bank Country and Lending Groups2020Available online: https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups(accessed on 7 December 2020)",
+    "Panagiotopoulos, Antoniadou, Valassi-Adam (1999). Increase in congenital rubella occurrence after immunisation in Greece: Retrospective survey and systematic review. Br. Med. J.",
+    "Jiménez, Avila-Aguero, Morice et al. (2007). Estimating the burden of congenital rubella syndrome in Costa Rica, 1996–2001. Pediatr. Infect. Dis. J.",
+    "Dudgeon (1985). Selective immunization: Protection of the individual. Clin. Infect. Dis.",
+    "Hanaoka, Yamaguchi, Yamaguchi (2020). Impact of vaccination policy on changes in rubella virus antibody in Japanese pregnant women. J. Public Health",
+    "Kopec, Finès, Manuel et al. (2010). Validation of population-based disease simulation models: A review of concepts and methods. BMC Public Health"
+   ]
+  }
+ },
+ "runs": [
+  {
+   "run": "950d9323",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC12114522.1"
+  },
+  {
+   "run": "3e764018",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC12114522.1"
+  },
+  {
+   "run": "9e1d84c6",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC12114522.1"
+  },
+  {
+   "run": "c70fa9ad",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC12114522.1"
+  },
+  {
+   "run": "ac5fe175",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC12114522.1"
+  },
+  {
+   "run": "e5cf1902",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC12114522.1"
+  },
+  {
+   "run": "223c2e8c",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC10812930.1"
+  },
+  {
+   "run": "09d44895",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC10812930.1"
+  },
+  {
+   "run": "7f4b968a",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC10812930.1"
+  },
+  {
+   "run": "bb70a268",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC10812930.1"
+  },
+  {
+   "run": "85610eab",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC10812930.1"
+  },
+  {
+   "run": "da263f36",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC10812930.1"
+  },
+  {
+   "run": "6566037e",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC9456419.1"
+  },
+  {
+   "run": "2db0dc3a",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC9456419.1"
+  },
+  {
+   "run": "4f1add6e",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC9456419.1"
+  },
+  {
+   "run": "c3dcfb66",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC9456419.1"
+  },
+  {
+   "run": "852d7d55",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC9456419.1"
+  },
+  {
+   "run": "88bd6996",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC9456419.1"
+  },
+  {
+   "run": "01b46fb2",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC8962612.1"
+  },
+  {
+   "run": "6dfffb1e",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC8962612.1"
+  },
+  {
+   "run": "3c886ea8",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC8962612.1"
+  },
+  {
+   "run": "13145e4f",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC8962612.1"
+  },
+  {
+   "run": "210b7a6e",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC8962612.1"
+  },
+  {
+   "run": "09186554",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC8962612.1"
+  },
+  {
+   "run": "a4d70fab",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC12536622.1"
+  },
+  {
+   "run": "08dde733",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC12536622.1"
+  },
+  {
+   "run": "8253dc4f",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC12536622.1"
+  },
+  {
+   "run": "0d51fc69",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC12536622.1"
+  },
+  {
+   "run": "6bca0388",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC12536622.1"
+  },
+  {
+   "run": "98047a23",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC12536622.1"
+  },
+  {
+   "run": "f6ade425",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC12381539.1"
+  },
+  {
+   "run": "485d355a",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC12381539.1"
+  },
+  {
+   "run": "6041162d",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC12381539.1"
+  },
+  {
+   "run": "3cecb1a7",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC12381539.1"
+  },
+  {
+   "run": "762d3ab0",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC12381539.1"
+  },
+  {
+   "run": "7303dbbb",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC12381539.1"
+  },
+  {
+   "run": "8c98c48f",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC10264214.1"
+  },
+  {
+   "run": "afafb92f",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC10264214.1"
+  },
+  {
+   "run": "f6d09f4f",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC10264214.1"
+  },
+  {
+   "run": "d7f97945",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC10264214.1"
+  },
+  {
+   "run": "5a32c910",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC10264214.1"
+  },
+  {
+   "run": "509e3733",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC10264214.1"
+  },
+  {
+   "run": "f5a5bb8d",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC9504786.1"
+  },
+  {
+   "run": "e8f3367d",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC9504786.1"
+  },
+  {
+   "run": "07487133",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC9504786.1"
+  },
+  {
+   "run": "d67f797a",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC9504786.1"
+  },
+  {
+   "run": "5f12176d",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC9504786.1"
+  },
+  {
+   "run": "c24398e2",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC9504786.1"
+  },
+  {
+   "run": "5e8a6908",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC9342147.1"
+  },
+  {
+   "run": "c274fb20",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC9342147.1"
+  },
+  {
+   "run": "f659ecf5",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC9342147.1"
+  },
+  {
+   "run": "fe3a42ad",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC9342147.1"
+  },
+  {
+   "run": "57f48f17",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC9342147.1"
+  },
+  {
+   "run": "8f0a9cd3",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC9342147.1"
+  },
+  {
+   "run": "eb933c71",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC11597561.1"
+  },
+  {
+   "run": "09817e91",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC11597561.1"
+  },
+  {
+   "run": "f04d4b54",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC11597561.1"
+  },
+  {
+   "run": "9e8394f3",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC11597561.1"
+  },
+  {
+   "run": "a76a7089",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC11597561.1"
+  },
+  {
+   "run": "39a4161d",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC11597561.1"
+  },
+  {
+   "run": "a7f279ea",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC7560274.1"
+  },
+  {
+   "run": "e3267ac1",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC7560274.1"
+  },
+  {
+   "run": "a7a8fff5",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC7560274.1"
+  },
+  {
+   "run": "e7c82d1c",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC7560274.1"
+  },
+  {
+   "run": "1cc39c18",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC7560274.1"
+  },
+  {
+   "run": "85f17968",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC7560274.1"
+  },
+  {
+   "run": "905e6e5d",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC7912610.1"
+  },
+  {
+   "run": "aa404b8e",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC7912610.1"
+  },
+  {
+   "run": "dcbd5e77",
+   "model": "haiku",
+   "version": "printed",
+   "paper": "PMC7912610.1"
+  },
+  {
+   "run": "de2dc502",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC7912610.1"
+  },
+  {
+   "run": "50ddc1e4",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC7912610.1"
+  },
+  {
+   "run": "737d58f5",
+   "model": "haiku",
+   "version": "repaired",
+   "paper": "PMC7912610.1"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "haiku, printed": {
+  "runs": 30,
+  "answers with a warning": 26,
+  "shifted": {
+   "rows": 180,
+   "right": 45,
+   "printed number": 130,
+   "another source": 5,
+   "no source": 0
+  },
+  "healthy": {
+   "rows": 51,
+   "right": 51,
+   "printed number": 0,
+   "another source": 0,
+   "no source": 0
+  },
+  "wrong rows by paper": {
+   "PMC12114522.1": [
+    18,
+    18
+   ],
+   "PMC10812930.1": [
+    13,
+    18
+   ],
+   "PMC9456419.1": [
+    18,
+    18
+   ],
+   "PMC8962612.1": [
+    4,
+    18
+   ],
+   "PMC12536622.1": [
+    18,
+    18
+   ],
+   "PMC12381539.1": [
+    18,
+    18
+   ],
+   "PMC10264214.1": [
+    13,
+    18
+   ],
+   "PMC9342147.1": [
+    0,
+    18
+   ],
+   "PMC7560274.1": [
+    15,
+    18
+   ],
+   "PMC7912610.1": [
+    18,
+    18
+   ]
+  }
+ },
+ "haiku, repaired": {
+  "runs": 30,
+  "answers with a warning": 7,
+  "shifted": {
+   "rows": 180,
+   "right": 173,
+   "printed number": 0,
+   "another source": 7,
+   "no source": 0
+  },
+  "healthy": {
+   "rows": 51,
+   "right": 51,
+   "printed number": 0,
+   "another source": 0,
+   "no source": 0
+  },
+  "wrong rows by paper": {
+   "PMC12114522.1": [
+    0,
+    18
+   ],
+   "PMC10812930.1": [
+    0,
+    18
+   ],
+   "PMC9456419.1": [
+    0,
+    18
+   ],
+   "PMC8962612.1": [
+    0,
+    18
+   ],
+   "PMC12536622.1": [
+    0,
+    18
+   ],
+   "PMC12381539.1": [
+    0,
+    18
+   ],
+   "PMC10264214.1": [
+    1,
+    18
+   ],
+   "PMC9342147.1": [
+    0,
+    18
+   ],
+   "PMC7560274.1": [
+    0,
+    18
+   ],
+   "PMC7912610.1": [
+    6,
+    18
+   ]
+  }
+ }
+}
