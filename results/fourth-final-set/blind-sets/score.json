@@ -1,0 +1,649 @@
+{
+ "PMC8898563.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12308253.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12653454.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC9855356.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC6264001.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8199037.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC12728715.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8155304.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC9033821.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC12566188.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8227029.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12451751.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "?"
+  },
+  "confirmed": false
+ },
+ "PMC11208261.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC12866756.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "?"
+  },
+  "confirmed": false
+ },
+ "PMC9227659.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC11201268.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC11607944.1": {
+  "kind": "loop",
+  "votes": {},
+  "confirmed": false
+ },
+ "PMC9341025.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC11198860.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC12677517.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8432684.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC8470406.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC10891838.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC9424018.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC13119257.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC8835995.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC13215611.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC7037722.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC11901633.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC11897672.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC9138741.1": {
+  "kind": "program",
+  "votes": {},
+  "confirmed": false
+ },
+ "PMC6413066.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC11301683.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC11764635.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC11278083.1": {
+  "kind": "loop",
+  "votes": {},
+  "confirmed": false
+ },
+ "PMC8946942.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "?",
+   "haiku": "?"
+  },
+  "confirmed": false
+ },
+ "PMC11479946.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC11260635.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC13141888.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC11116362.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8999982.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8835959.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC7584968.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC9225363.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC10001277.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC6029569.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC13606039.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC6789475.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8143480.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC11918875.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8233792.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12277428.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC13207077.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC11881250.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC10799411.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC10134131.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC9137888.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC13510202.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC6879282.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8059965.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC6811829.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC9815568.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC8395775.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC7337292.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC7870451.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12092114.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC13752278.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC6052553.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC9781272.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12108513.1": {
+  "kind": "program",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC9314776.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC7815152.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC6854722.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC6057441.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC10048060.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC9880834.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC10178136.1": {
+  "kind": "loop",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12293732.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC8063946.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC12448335.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC8198580.1": {
+  "kind": "both",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "?"
+  },
+  "confirmed": false
+ },
+ "PMC13306209.1": {
+  "kind": "healthy",
+  "votes": {
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ }
+}
