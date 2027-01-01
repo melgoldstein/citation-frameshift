@@ -1,0 +1,362 @@
+{
+ "PMC10822928.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC7503382.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC11675226.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC6616849.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC12348214.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "?",
+   "sonnet": "?",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC10064715.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC9121190.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC13407511.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC8965401.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "?"
+  },
+  "confirmed": false
+ },
+ "PMC8588767.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC9874620.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC6210396.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC6858746.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC7933493.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC6509490.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC6096842.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC9649435.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8623849.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC8834970.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "?"
+  },
+  "confirmed": true
+ },
+ "PMC13843407.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC11136960.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC10547770.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC7461584.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC11014317.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12749404.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12525154.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC8148979.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC11779916.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC10578022.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12149220.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC10054604.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC7542448.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC7177868.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC7350070.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC13206801.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC12022941.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "printed",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC13702648.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC9037480.1": {
+  "kind": "healthy",
+  "votes": {
+   "opus": "printed",
+   "sonnet": "meant",
+   "haiku": "printed"
+  },
+  "confirmed": false
+ },
+ "PMC8333324.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ },
+ "PMC10372646.1": {
+  "kind": "reported",
+  "votes": {
+   "opus": "meant",
+   "sonnet": "meant",
+   "haiku": "meant"
+  },
+  "confirmed": true
+ }
+}
